@@ -1,0 +1,36 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated model files
+models/*.pkl
+models/*.joblib
+
+# Generated processed datasets and evaluation files
+outputs/*.csv
+outputs/*.xlsx
+
+# Keep visualizations available for Git tracking
+# Do not ignore outputs/visualizations/
