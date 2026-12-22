@@ -41,6 +41,14 @@ The baseline model-ready data contains 32,027 records: Canada (27,613), India (3
 
 The selected estimator is a Random Forest pipeline with imputation and one-hot encoding. Its grouped holdout metrics are MAE 0.6615 MPG, RMSE 1.2847 MPG, and R² 0.9817. These pooled metrics require care: the regional sources use different fuel-economy measurement methods and coverage varies substantially by region.
 
+To rerun the enhanced feature experiment and its diagnostics:
+
+```powershell
+python src/unified/build_enhanced_global_dataset.py
+python src/unified/evaluate_enhanced_global_model.py
+python src/unified/analyze_enhanced_random_forest.py
+```
+
 ## Project layout
 
 ```text
