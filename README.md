@@ -10,7 +10,7 @@ Use Python 3.10 or newer. From the project root in PowerShell:
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-streamlit run app/streamlit_app.py
+streamlit run app.py
 ```
 
 Open the local URL printed by Streamlit. The processed datasets and compressed model bundle are included, so you can launch without retraining.
@@ -22,7 +22,7 @@ To rerun the baseline evaluation and rebuild the final model:
 ```powershell
 python src/unified/train_random_forest.py
 python src/unified/build_final_model.py
-streamlit run app/streamlit_app.py
+streamlit run app.py
 ```
 
 To rebuild the datasets first, run:
@@ -52,7 +52,8 @@ python src/unified/analyze_enhanced_random_forest.py
 ## Project layout
 
 ```text
-app/                       Streamlit application
+app.py                     Root Streamlit launcher
+app/                       Streamlit application code
 dataset/                   Regional raw and processed source data
 models/final/              Saved final model and metadata
 outputs/global/            Evaluation results used by the app
