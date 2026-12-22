@@ -1,6 +1,11 @@
 """Streamlit app for the selected, saved common-feature model."""
 
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import joblib
 import matplotlib.pyplot as plt
@@ -9,7 +14,6 @@ import streamlit as st
 from src.unified.prediction_utils import predict_mpg
 
 
-ROOT = Path(__file__).resolve().parents[1]
 MODEL_PATH = ROOT / "models/final/automobile_fuel_efficiency_model.pkl"
 BASELINE_DATA = ROOT / "dataset/global/processed/global_model_ready.csv"
 ENHANCED_DATA = ROOT / "dataset/global/processed/global_enhanced.csv"
