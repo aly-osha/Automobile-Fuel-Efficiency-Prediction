@@ -24,13 +24,20 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Generated model files
-models/*.pkl
-models/*.joblib
+# Generated model files (including nested folders)
+models/**/*.pkl
+models/**/*.joblib
 
-# Generated processed datasets and evaluation files
-outputs/*.csv
-outputs/*.xlsx
+# Generated evaluation data
+outputs/**/*.csv
+outputs/**/*.xlsx
 
-# Keep visualizations available for Git tracking
-# Do not ignore outputs/visualizations/
+# Keep visualizations tracked
+!outputs/**/
+!outputs/**/*.png
+!outputs/**/*.jpg
+!outputs/**/*.jpeg
+
+# Temporary files
+*.log
+*.tmp
