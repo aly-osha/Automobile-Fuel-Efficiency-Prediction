@@ -29,21 +29,28 @@ models/**/*.pkl
 models/**/*.joblib
 !models/final/automobile_fuel_efficiency_model.pkl
 
-# Generated evaluation data
-outputs/**/*.csv
-outputs/**/*.xlsx
+# Generated results: keep only the files displayed or read by the app.
+outputs/*
+!outputs/global/
+outputs/global/*
+!outputs/global/model_comparison/
+outputs/global/model_comparison/*
 !outputs/global/model_comparison/overall_model_comparison.csv
 !outputs/global/model_comparison/regional_model_comparison.csv
+!outputs/global/random_forest/
+outputs/global/random_forest/*
 !outputs/global/random_forest/overall_metrics.csv
 !outputs/global/random_forest/regional_metrics.csv
 !outputs/global/random_forest/test_predictions.csv
+!outputs/global/enhanced_experiment/
+outputs/global/enhanced_experiment/*
 !outputs/global/enhanced_experiment/permutation_importance.csv
-
-# Keep visualizations tracked
-!outputs/**/
-!outputs/**/*.png
-!outputs/**/*.jpg
-!outputs/**/*.jpeg
+!outputs/global/enhanced_experiment/error_analysis/
+outputs/global/enhanced_experiment/error_analysis/*
+!outputs/global/enhanced_experiment/error_analysis/actual_vs_predicted.png
+!outputs/global/enhanced_experiment/error_analysis/residual_diagnostics.png
+!outputs/global/enhanced_experiment/error_analysis/regional_mae.png
+!outputs/global/enhanced_experiment/error_analysis/mae_by_model_year.png
 
 # Temporary files
 *.log

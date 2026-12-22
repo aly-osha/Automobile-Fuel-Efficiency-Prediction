@@ -1,2 +1,0 @@
-Model,Make,Model year,Fuel type,Transmission,Engine size (CC),Max power (BHP),Seats,Mileage (km/L),Explicit_Hybrid_Match,Detection_Reason,Candidate_Family
-Lexus ES 300h,Lexus,2019,Petrol,Automatic,2487.0,214.56,5.0,22.37,False,Known hybrid model family candidate,Lexus ES 300h
