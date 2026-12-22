@@ -1,0 +1,7 @@
+Metric,Value
+Total test records,1989.0
+Possible hybrid-labelled records,0.0
+Repeated prediction values,376.0
+Identical input combinations,471.0
+Mean absolute error,1.283702560924879
+Mean residual,-0.05510423923632079

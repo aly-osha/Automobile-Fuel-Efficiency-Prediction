@@ -1,0 +1,472 @@
+Model year,Engine size (L),Cylinders,Make,Vehicle class,Transmission,Fuel type,Vehicle_Count,Unique_Models,Unique_Makes,Actual_MPG_Values,Prediction,Mean_Absolute_Error,Actual MPG Variation
+2024,3.0,6,Porsche,Minicompact,AM8,Premium Gasoline,17,17,1,8,20.019605105821213,0.42480487701119013,8
+2024,3.0,6,Porsche,Minicompact,M7,Premium Gasoline,11,11,1,6,20.307479650172702,0.7783254884081061,6
+2025,3.0,6,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,10,10,1,9,20.23999159668519,1.4236615851472774,9
+2024,3.0,6,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,10,10,1,9,20.23999159668519,1.23313441032163,9
+2026,2.7,4,Chevrolet,Pickup truck: Standard,A8,Regular Gasoline,8,8,1,8,18.748489823926274,1.3930782343277532,8
+2025,3.0,6,BMW,Subcompact,AS8,Premium Gasoline,8,8,1,7,21.94141606249708,4.323142697889278,7
+2024,4.0,8,Mercedes-Benz,Sport utility vehicle: Standard,A9,Premium Gasoline,8,8,1,7,14.91554225748839,1.28442204213202,7
+2025,2.7,4,GMC,Pickup truck: Standard,A8,Regular Gasoline,8,8,1,8,18.68783397716111,1.4826036835769125,8
+2025,2.7,4,Chevrolet,Pickup truck: Standard,A8,Regular Gasoline,8,8,1,8,18.748489823926274,1.3139538302539147,8
+2026,2.7,4,GMC,Pickup truck: Standard,A8,Regular Gasoline,7,7,1,7,18.68783397716111,1.5448755997781767,7
+2024,4.0,6,Porsche,Two-seater,AM7,Premium Gasoline,7,7,1,4,18.518970486315137,2.6802205925754206,4
+2025,4.4,8,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,7,7,1,4,17.669556334681385,0.5481134356419979,4
+2024,2.5,4,Mazda,Sport utility vehicle: Small,AS6,Regular Gasoline,7,7,1,6,25.434039884535967,1.230218098322045,6
+2024,2.7,4,Chevrolet,Pickup truck: Small,A8,Regular Gasoline,7,7,1,6,19.38344604131401,1.815820699881996,6
+2026,4.4,8,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,7,7,1,5,17.669556334681385,0.6073138282726228,5
+2026,4.0,8,Mercedes-Benz,Sport utility vehicle: Standard,A9,Premium Gasoline,7,7,1,7,14.91554225748839,1.4846802509622694,7
+2025,2.5,4,Mazda,Sport utility vehicle: Small,AS6,Regular Gasoline,7,7,1,6,25.434039884535967,1.230218098322045,6
+2025,4.0,6,Porsche,Two-seater,AM7,Premium Gasoline,7,7,1,5,18.518970486315137,2.665385209415534,5
+2026,3.0,6,BMW,Subcompact,AS8,Premium Gasoline,7,7,1,6,21.94141606249708,4.432062493139223,6
+2024,3.0,6,BMW,Subcompact,AS8,Premium Gasoline,6,6,1,5,21.94141606249708,3.66654741132934,5
+2025,4.4,8,BMW,Sport utility vehicle: Standard,AS8,Premium Gasoline,6,6,1,4,16.421767566866265,1.7682191051451113,4
+2025,4.0,8,Mercedes-Benz,Sport utility vehicle: Standard,A9,Premium Gasoline,6,6,1,5,14.91554225748839,0.5549598493951065,5
+2024,2.0,4,Volkswagen,Sport utility vehicle: Small,AS8,Regular Gasoline,6,6,1,5,23.734887382896744,1.9547442164111313,5
+2024,2.7,4,Chevrolet,Pickup truck: Standard,A8,Regular Gasoline,6,6,1,6,18.748489823926274,1.1815751505056298,6
+2026,3.0,6,Mercedes-Benz,Sport utility vehicle: Standard,A9,Premium Gasoline,6,6,1,5,20.73422601084677,0.8866199055747739,5
+2026,2.0,4,Volkswagen,Sport utility vehicle: Small,AS8,Regular Gasoline,6,6,1,5,23.734887382896744,2.3616387689311487,5
+2024,3.0,6,BMW,Sport utility vehicle: Small,AS8,Premium Gasoline,6,6,1,2,19.36803781512001,2.9375889281399403,2
+2024,4.4,8,BMW,Sport utility vehicle: Standard,AS8,Premium Gasoline,6,6,1,4,16.421767566866265,1.8596162025397607,4
+2026,4.4,8,BMW,Sport utility vehicle: Standard,AS8,Premium Gasoline,6,6,1,4,16.421767566866265,1.7682191051451113,4
+2024,5.3,8,Chevrolet,Pickup truck: Standard,A10,Regular Gasoline,6,6,1,5,17.21954593794163,0.6158026031651698,5
+2025,3.0,6,Mercedes-Benz,Sport utility vehicle: Standard,A9,Premium Gasoline,6,6,1,5,20.73422601084677,0.8866199055747739,5
+2024,5.0,8,Jaguar,Two-seater,AS8,Premium Gasoline,6,6,1,2,18.613694839717024,0.33707291819985485,2
+2024,5.3,8,GMC,Pickup truck: Standard,A10,Regular Gasoline,6,6,1,5,17.177193997288644,0.5740640873123564,5
+2025,2.0,4,Audi,Sport utility vehicle: Small,AM7,Premium Gasoline,5,5,1,3,24.39414976664772,0.531528248251486,3
+2025,2.0,4,Volkswagen,Sport utility vehicle: Small,AS8,Regular Gasoline,5,5,1,4,23.734887382896744,2.5693103129893657,4
+2024,2.0,4,Cadillac,Sport utility vehicle: Small,AS9,Premium Gasoline,5,5,1,5,24.142465238396284,0.8729743473496384,5
+2025,4.0,8,Porsche,Sport utility vehicle: Standard,AS8,Premium Gasoline,5,5,1,5,16.40220215060304,1.2456636078254817,5
+2024,4.4,8,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,5,5,1,3,17.669556334681385,0.34667470527103034,3
+2024,4.0,6,Porsche,Two-seater,M6,Premium Gasoline,5,5,1,3,17.907304048070902,2.108983999958537,3
+2025,2.5,4,Subaru,Sport utility vehicle: Small,AV8,Regular Gasoline,5,5,1,4,27.654259784089813,1.0397930170167697,4
+2024,6.7,12,Rolls-Royce,Full-size,AS8,Premium Gasoline,5,5,1,2,14.004283210761029,0.1155110929657944,2
+2025,3.0,6,INEOS,Sport utility vehicle: Standard,A8,Premium Gasoline,5,5,1,2,18.263150668103776,3.170188168103776,2
+2025,3.6,6,Porsche,Minicompact,AM8,Premium Gasoline,5,5,1,4,17.400388464977357,2.206978655401623,4
+2024,3.0,6,Mercedes-Benz,Sport utility vehicle: Standard,A9,Premium Gasoline,5,5,1,4,20.73422601084677,0.6517185443780654,4
+2026,2.5,4,Hyundai,Sport utility vehicle: Small,AS8,Regular Gasoline,5,5,1,5,24.996780470368986,3.5297792240068873,5
+2024,2.7,4,GMC,Pickup truck: Small,A8,Regular Gasoline,5,5,1,5,18.48536499712679,1.5352209480046355,5
+2024,2.5,4,Subaru,Sport utility vehicle: Small,AV8,Regular Gasoline,5,5,1,5,27.654259784089813,1.1089129112277611,5
+2026,2.5,4,Mazda,Sport utility vehicle: Small,AS6,Regular Gasoline,5,5,1,4,25.434039884535967,0.5997006945840461,4
+2026,2.5,4,Subaru,Sport utility vehicle: Small,AV8,Regular Gasoline,5,5,1,5,27.654259784089813,1.08012783220027,5
+2026,6.7,12,Rolls-Royce,Full-size,AS8,Premium Gasoline,5,5,1,1,14.004283210761029,0.33809483801945994,1
+2024,2.7,4,GMC,Pickup truck: Standard,A8,Regular Gasoline,5,5,1,5,18.68783397716111,1.0485934917386508,5
+2025,6.7,12,Rolls-Royce,Full-size,AS8,Premium Gasoline,5,5,1,1,14.004283210761029,0.33809483801945994,1
+2024,3.0,6,Chevrolet,Pickup truck: Standard,A10,Diesel,5,5,1,5,23.954954652484897,1.8388571040975392,5
+2025,3.0,6,Chevrolet,Pickup truck: Standard,A10,Diesel,5,5,1,5,23.954954652484897,1.3456919581370848,5
+2025,1.5,3,Ford,Sport utility vehicle: Small,A8,Regular Gasoline,4,4,1,4,27.928940584311466,1.5296211863922595,4
+2024,5.3,8,Chevrolet,Sport utility vehicle: Standard,A10,Regular Gasoline,4,4,1,2,16.654044082542782,0.3005551788058298,2
+2024,5.7,8,Ram,Pickup truck: Standard,A8,Regular Gasoline,4,4,1,4,17.983669972621314,1.4541555602962344,4
+2025,3.0,6,Cadillac,Mid-size,AS10,Premium Gasoline,4,4,1,4,21.348100100405137,0.6476421400829828,4
+2026,1.5,3,Ford,Sport utility vehicle: Small,A8,Regular Gasoline,4,4,1,4,27.928940584311466,1.4510275616929809,4
+2026,2.0,4,Hyundai,Sport utility vehicle: Small,AV1,Regular Gasoline,4,4,1,4,24.61887808825441,4.714691022192709,4
+2024,2.3,4,Ford,Sport utility vehicle: Small,M7,Regular Gasoline,4,4,1,2,17.755962199780495,1.3464663215651242,2
+2024,2.7,6,Ford,Sport utility vehicle: Small,AS10,Regular Gasoline,4,4,1,4,17.716986305273625,0.9387005586426334,4
+2024,2.7,4,Cadillac,Compact,AS10,Premium Gasoline,4,4,1,4,23.516683858981267,0.710360888144363,4
+2024,3.0,6,Cadillac,Mid-size,AS10,Premium Gasoline,4,4,1,3,21.348100100405137,0.4607635326088042,3
+2024,3.0,6,GMC,Pickup truck: Standard,A10,Diesel,4,4,1,4,23.838604999136447,2.2624490823936787,4
+2024,3.0,6,GMC,Sport utility vehicle: Standard,A10,Diesel,4,4,1,2,22.83360978408064,0.4435926449787839,2
+2026,2.0,4,Mercedes-Benz,Compact,AM8,Premium Gasoline,4,4,1,4,23.364629404372582,3.292704076020036,4
+2026,2.5,4,Toyota,Mid-size,AV,Regular Gasoline,4,4,1,4,40.1489060963371,4.150029239998391,4
+2024,2.0,4,Mercedes-Benz,Sport utility vehicle: Small,A9,Premium Gasoline,4,4,1,3,23.942509931671275,2.658941494360903,3
+2026,2.4,4,Toyota,Sport utility vehicle: Standard,AS8,Regular Gasoline,4,4,1,4,24.31821996375072,2.3941974370935553,4
+2026,2.7,4,Cadillac,Compact,AS10,Premium Gasoline,4,4,1,4,23.516683858981267,0.6532809522095935,4
+2026,2.5,4,Toyota,Sport utility vehicle: Small,AV,Regular Gasoline,4,4,1,4,37.938144506579334,2.693067803977579,4
+2026,3.0,6,Cadillac,Mid-size,AS10,Premium Gasoline,4,4,1,4,21.348100100405137,0.6170226795610043,4
+2026,3.0,6,INEOS,Sport utility vehicle: Standard,A8,Premium Gasoline,4,4,1,2,18.263150668103776,3.0721819181037757,2
+2026,5.5,8,Chevrolet,Two-seater,AS8,Premium Gasoline,4,4,1,4,15.15955474739957,0.7443600941307427,4
+2026,3.0,6,Chevrolet,Pickup truck: Standard,A10,Diesel,4,4,1,4,23.954954652484897,1.5803154538713766,4
+2024,2.0,4,Hyundai,Sport utility vehicle: Small,AV1,Regular Gasoline,4,4,1,4,24.61887808825441,4.714691022192709,4
+2024,3.0,6,Chevrolet,Sport utility vehicle: Standard,A10,Diesel,4,4,1,3,23.00272032312582,0.621821832693473,3
+2026,3.0,6,Mercedes-Benz,Subcompact,A9,Premium Gasoline,4,4,1,4,22.517420034762413,2.0916179680696727,4
+2024,2.0,4,BMW,Sport utility vehicle: Small,AM7,Premium Gasoline,4,4,1,4,25.230785203242966,1.8286623819708945,4
+2026,5.3,8,Chevrolet,Sport utility vehicle: Standard,A10,Regular Gasoline,4,4,1,3,16.654044082542782,0.36513847988593806,3
+2026,5.3,8,Chevrolet,Pickup truck: Standard,A10,Regular Gasoline,4,4,1,4,17.21954593794163,0.5323586790737744,4
+2025,2.0,4,Hyundai,Sport utility vehicle: Small,AV1,Regular Gasoline,4,4,1,4,24.61887808825441,4.714691022192709,4
+2025,3.0,6,Porsche,Minicompact,AM8,Premium Gasoline,4,4,1,3,20.019605105821213,0.6140835092331596,3
+2025,3.0,6,BMW,Sport utility vehicle: Small,AS8,Premium Gasoline,4,4,1,3,19.36803781512001,4.2570491258156276,3
+2026,3.5,6,Ford,Pickup truck: Standard,AS10,Regular Gasoline,4,4,1,4,17.16848498698049,1.6547099301914443,4
+2026,3.0,6,Chevrolet,Sport utility vehicle: Standard,A10,Diesel,4,4,1,3,23.00272032312582,0.7134911164975755,3
+2026,3.0,6,GMC,Pickup truck: Standard,A10,Diesel,4,4,1,4,23.838604999136447,1.9599617127455096,4
+2026,3.0,6,INEOS,Pickup truck: Standard,A8,Premium Gasoline,4,4,1,1,20.71150456332687,6.010567063326869,1
+2026,3.0,6,GMC,Sport utility vehicle: Standard,A10,Diesel,4,4,1,2,22.83360978408064,0.5387919186366137,2
+2026,5.3,8,GMC,Sport utility vehicle: Standard,A10,Regular Gasoline,4,4,1,3,16.663415140235536,0.36513847988593806,3
+2025,2.7,4,Cadillac,Compact,AS10,Premium Gasoline,4,4,1,4,23.516683858981267,0.710360888144363,4
+2025,2.5,4,Hyundai,Sport utility vehicle: Small,AM8,Regular Gasoline,4,4,1,4,24.444211220465167,2.658583263664246,4
+2025,2.4,4,Toyota,Sport utility vehicle: Standard,AS8,Regular Gasoline,4,4,1,4,24.31821996375072,2.3941974370935553,4
+2025,2.5,4,Toyota,Mid-size,AV,Regular Gasoline,4,4,1,4,40.1489060963371,4.7935008068412515,4
+2024,5.2,10,Lamborghini,Two-seater,AM7,Premium Gasoline,4,4,1,2,14.840533598597721,0.1390218207939018,2
+2025,3.0,6,Mercedes-Benz,Subcompact,A9,Premium Gasoline,4,4,1,4,22.517420034762413,2.0916179680696727,4
+2025,5.3,8,Chevrolet,Sport utility vehicle: Standard,A10,Regular Gasoline,4,4,1,3,16.654044082542782,0.42265388481551547,3
+2024,3.7,6,Porsche,Minicompact,AM8,Premium Gasoline,4,4,1,3,16.987892715953464,0.6523277420583691,3
+2024,3.6,6,Ram,Pickup truck: Standard,A8,Regular Gasoline,4,4,1,4,20.307851240412752,1.1447955245734658,4
+2024,3.6,6,Jeep,Sport utility vehicle: Small,A8,Regular Gasoline,4,4,1,4,20.36990857033493,1.6455490685792133,4
+2026,5.3,8,GMC,Pickup truck: Standard,A10,Regular Gasoline,4,4,1,4,17.177193997288644,0.7599743451331147,4
+2025,3.0,6,BMW,Compact,AS8,Premium Gasoline,4,4,1,4,22.383732084994534,4.747827118763168,4
+2025,3.0,6,GMC,Pickup truck: Standard,A10,Diesel,4,4,1,4,23.838604999136447,1.8951760087707994,4
+2025,2.0,4,BMW,Sport utility vehicle: Small,AM7,Premium Gasoline,4,4,1,3,25.230785203242966,1.7463041886935837,3
+2025,2.0,4,Cadillac,Sport utility vehicle: Small,AS9,Premium Gasoline,4,4,1,4,24.142465238396284,0.6648836943355692,4
+2024,4.4,8,BMW,Subcompact,AS8,Premium Gasoline,4,4,1,2,18.25297527634516,1.0554699652985526,2
+2025,3.7,6,Porsche,Minicompact,AM8,Premium Gasoline,4,4,1,3,16.987892715953464,0.6523277420583691,3
+2025,5.3,8,Chevrolet,Pickup truck: Standard,A10,Regular Gasoline,4,4,1,3,17.21954593794163,0.5482002569210191,3
+2025,5.3,8,GMC,Pickup truck: Standard,A10,Regular Gasoline,4,4,1,4,17.177193997288644,0.5451814559482449,4
+2025,3.5,6,Ford,Pickup truck: Standard,AS10,Regular Gasoline,4,4,1,4,17.16848498698049,1.616155150490422,4
+2025,4.0,6,Porsche,Two-seater,M6,Premium Gasoline,4,4,1,3,17.907304048070902,1.851041253235549,3
+2024,5.3,8,GMC,Sport utility vehicle: Standard,A10,Regular Gasoline,4,4,1,2,16.663415140235536,0.2958696499594531,2
+2024,3.5,6,Ford,Pickup truck: Standard,AS10,Regular Gasoline,4,4,1,4,17.16848498698049,1.7350429219947223,4
+2026,2.0,4,BMW,Sport utility vehicle: Small,AM7,Premium Gasoline,4,4,1,4,25.230785203242966,1.9986452495873346,4
+2025,4.4,8,BMW,Subcompact,AS8,Premium Gasoline,4,4,1,2,18.25297527634516,1.1176764076977914,2
+2024,3.0,6,BMW,Compact,AS8,Premium Gasoline,4,4,1,4,22.383732084994534,3.632622553669316,4
+2025,5.3,8,GMC,Sport utility vehicle: Standard,A10,Regular Gasoline,4,4,1,3,16.663415140235536,0.42265388481551547,3
+2026,2.0,4,Mercedes-Benz,Station wagon: Small,AM8,Premium Gasoline,3,3,1,3,24.512244873868624,2.9263711954440303,3
+2024,2.9,6,Audi,Mid-size,AS8,Premium Gasoline,3,3,1,2,21.595106170387865,0.6977197393153354,2
+2024,2.4,4,Lexus,Sport utility vehicle: Small,AS8,Premium Gasoline,3,3,1,3,24.329102404400224,0.325905539899973,3
+2026,2.0,4,Jeep,Sport utility vehicle: Small,A8,Regular Gasoline,3,3,1,3,23.964676963920176,2.7315533684893,3
+2026,3.5,6,Nissan,Sport utility vehicle: Standard,AS9,Premium Gasoline,3,3,1,3,20.994978253770977,2.83098814576516,3
+2024,2.0,4,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,19.37039398315722,0.9233022163777681,3
+2026,3.4,6,Toyota,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,20.048804218993794,0.7654310037637563,3
+2024,2.0,4,Jeep,Sport utility vehicle: Small,A8,Regular Gasoline,3,3,1,3,23.964676963920176,3.378776607310575,3
+2026,6.2,8,Chevrolet,Pickup truck: Standard,A10,Premium Gasoline,3,3,1,2,16.065927908480468,0.9677683565119904,2
+2026,6.2,8,GMC,Pickup truck: Standard,A10,Premium Gasoline,3,3,1,3,15.743104430201695,0.8363070650150431,3
+2024,2.0,4,Audi,Sport utility vehicle: Small,AM7,Premium Gasoline,3,3,1,2,24.39414976664772,0.8142719248509541,2
+2026,3.4,6,Lexus,Sport utility vehicle: Standard,AS10,Premium Gasoline,3,3,1,3,18.93087658944909,1.0301744227432093,3
+2026,4.0,8,Audi,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.506041829413366,0.09723609510685687,3
+2026,3.6,6,Chrysler,Minivan,A9,Regular Gasoline,3,3,1,2,21.22105822514594,1.185960151366449,2
+2026,3.5,6,Honda,Sport utility vehicle: Standard,AS10,Regular Gasoline,3,3,1,3,20.651452311806118,0.5998647386062679,3
+2024,2.7,6,Ford,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,20.61065985056736,0.34639791303010864,3
+2024,2.3,4,Ford,Sport utility vehicle: Small,AS10,Regular Gasoline,3,3,1,3,18.478945261957577,1.0824662379885883,3
+2024,2.5,4,Toyota,Mid-size,AS8,Regular Gasoline,3,3,1,3,29.66253855997719,1.587269186313769,3
+2026,2.0,4,MINI,Subcompact,AM7,Premium Gasoline,3,3,1,2,31.062078394657377,0.6540468765205473,2
+2026,2.0,4,Mercedes-Benz,Compact,A9,Premium Gasoline,3,3,1,3,25.41331733505032,2.960870594574544,3
+2024,2.5,4,Mazda,Mid-size,AS6,Regular Gasoline,3,3,1,3,28.531280927979537,1.6760994602597517,3
+2024,2.5,4,Mazda,Compact,AS6,Regular Gasoline,3,3,1,3,29.197118365989738,1.7366516647314612,3
+2024,2.5,4,Kia,Sport utility vehicle: Small,AS8,Regular Gasoline,3,3,1,3,25.001508954592644,1.2003487760427944,3
+2026,2.4,4,Lexus,Sport utility vehicle: Small,AS8,Premium Gasoline,3,3,1,3,24.329102404400224,0.325905539899973,3
+2026,2.3,4,Ford,Sport utility vehicle: Small,M7,Regular Gasoline,3,3,1,3,17.755962199780495,0.6497513238098579,3
+2026,2.3,4,Ford,Sport utility vehicle: Small,AS10,Regular Gasoline,3,3,1,3,18.478945261957577,0.8585129114249112,3
+2026,2.7,6,Ford,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,20.61065985056736,0.4671231291988889,3
+2026,3.0,6,BMW,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,22.51471121720177,1.2056885372990465,3
+2026,2.5,4,Mazda,Mid-size,AS6,Regular Gasoline,3,3,1,3,28.531280927979537,1.179174416330549,3
+2026,2.5,4,Mazda,Compact,AS6,Regular Gasoline,3,3,1,3,29.197118365989738,1.195007145047602,3
+2026,2.5,4,Kia,Sport utility vehicle: Small,AS8,Regular Gasoline,3,3,1,3,25.001508954592644,1.5953845961822932,3
+2024,2.0,4,Mercedes-Benz,Compact,AM8,Premium Gasoline,3,3,1,3,23.364629404372582,2.21322731838105,3
+2026,3.8,6,Nissan,Pickup truck: Standard,AS9,Regular Gasoline,3,3,1,3,19.854504079781144,0.9763289030197188,3
+2024,2.0,4,MINI,Subcompact,M6,Premium Gasoline,3,3,1,2,26.323446694786373,0.5225533415270694,2
+2026,3.0,6,Ford,Sport utility vehicle: Standard,AS10,Regular Gasoline,3,3,1,3,18.32635604778851,1.848740441921268,3
+2024,2.0,4,Toyota,Compact,AV10,Regular Gasoline,3,3,1,2,34.7142362527997,0.21335677258965546,2
+2026,2.0,4,MINI,Minicompact,AM7,Premium Gasoline,3,3,1,2,30.068940786982434,0.35608070618741766,2
+2026,2.0,4,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,19.37039398315722,0.7030081902832505,3
+2025,6.2,8,GMC,Pickup truck: Standard,A10,Premium Gasoline,3,3,1,3,15.743104430201695,0.8363070650150431,3
+2024,2.5,4,Toyota,Sport utility vehicle: Small,AS8,Regular Gasoline,3,3,1,3,28.693440245635077,0.9367108153666143,3
+2026,2.0,4,Mercedes-Benz,Subcompact,A9,Premium Gasoline,3,3,1,3,25.156203360356095,2.4838060882926016,3
+2026,2.0,4,Nissan,Mid-size,AV,Regular Gasoline,3,3,1,2,32.67670640409201,0.30409669159374414,2
+2026,2.0,4,BMW,Subcompact,AS8,Premium Gasoline,3,3,1,3,26.443324166834074,2.039405595957117,3
+2025,3.6,6,Chrysler,Minivan,A9,Regular Gasoline,3,3,1,2,21.22105822514594,1.185960151366449,2
+2025,4.0,8,Audi,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.506041829413366,0.25759708082884697,3
+2025,4.0,8,Mercedes-Benz,Subcompact,A9,Premium Gasoline,3,3,1,1,18.466061677554542,4.210607132099996,1
+2024,5.0,8,Ford,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,17.99047712458959,0.677972216073543,3
+2024,4.0,8,Porsche,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.40220215060304,0.8521708957169393,3
+2024,4.4,8,BMW,Mid-size,AS8,Premium Gasoline,3,3,1,2,18.157021978937887,1.077945328148702,2
+2024,6.2,8,Chevrolet,Pickup truck: Standard,A10,Premium Gasoline,3,3,1,3,16.065927908480468,0.9760462017936847,3
+2025,3.4,6,Toyota,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,20.048804218993794,0.7654310037637563,3
+2025,3.5,6,Honda,Sport utility vehicle: Standard,AS10,Regular Gasoline,3,3,1,3,20.651452311806118,0.5998647386062679,3
+2024,5.0,8,Ford,Subcompact,AS10,Regular Gasoline,3,3,1,3,18.154039903570393,0.6482036963113297,3
+2024,3.5,6,Honda,Sport utility vehicle: Standard,AS10,Regular Gasoline,3,3,1,3,20.651452311806118,0.5998647386062679,3
+2024,3.8,6,Nissan,Pickup truck: Standard,AS9,Regular Gasoline,3,3,1,3,19.854504079781144,0.8249476691394868,3
+2024,3.0,6,Maserati,Full-size,A8,Premium Gasoline,3,3,1,2,19.525698592791354,0.08281206536571162,2
+2024,3.4,6,Toyota,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,20.048804218993794,0.7654310037637563,3
+2025,5.0,8,Ford,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,17.99047712458959,0.6281912636925912,3
+2024,3.0,6,BMW,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,22.51471121720177,1.5360983505983974,3
+2026,1.5,3,Nissan,Sport utility vehicle: Small,AV8,Regular Gasoline,3,3,1,3,31.374791382208464,0.9364616959187041,3
+2024,3.6,6,Chrysler,Minivan,A9,Regular Gasoline,3,3,1,2,21.22105822514594,1.185960151366449,2
+2025,5.0,8,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.31750859287791,0.4908831076073004,3
+2025,6.2,8,Chevrolet,Pickup truck: Standard,A10,Premium Gasoline,3,3,1,2,16.065927908480468,0.9280495115271883,2
+2025,3.8,6,Nissan,Pickup truck: Standard,AS9,Regular Gasoline,3,3,1,3,19.854504079781144,0.9716756606753615,3
+2024,3.0,6,Maserati,Mid-size,A8,Premium Gasoline,3,3,1,2,20.022955570268437,0.31003492485305156,2
+2025,5.5,8,Chevrolet,Two-seater,AS8,Premium Gasoline,3,3,1,3,15.15955474739957,1.0151727559463122,3
+2024,6.2,8,GMC,Pickup truck: Standard,A10,Premium Gasoline,3,3,1,3,15.743104430201695,0.8054874895433451,3
+2024,4.0,8,Audi,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.506041829413366,0.6956454740854662,3
+2024,5.0,8,Ford,Subcompact,M6,Regular Gasoline,3,3,1,3,16.905357109619604,0.5560776755049766,3
+2025,2.0,4,Audi,Subcompact,AM7,Premium Gasoline,3,3,1,3,25.820399509128208,0.9293112947737718,3
+2025,2.0,4,Audi,Mid-size,AM7,Premium Gasoline,3,3,1,3,26.71081066153653,0.4814294742611942,3
+2025,3.0,6,INEOS,Pickup truck: Standard,A8,Premium Gasoline,3,3,1,1,20.71150456332687,6.01056706332687,1
+2025,3.5,6,Nissan,Sport utility vehicle: Standard,AS9,Premium Gasoline,3,3,1,3,20.994978253770977,2.894055230707245,3
+2025,2.0,4,Mercedes-Benz,Compact,AM8,Premium Gasoline,3,3,1,3,23.364629404372582,2.253798358513779,3
+2025,2.5,4,Mazda,Compact,AS6,Regular Gasoline,3,3,1,3,29.197118365989738,1.7366516647314612,3
+2025,2.5,4,Mazda,Mid-size,AS6,Regular Gasoline,3,3,1,3,28.531280927979537,1.6760994602597517,3
+2025,3.0,6,Audi,Mid-size,AM7,Premium Gasoline,3,3,1,2,24.100367817320475,0.8337762037503195,2
+2025,2.0,4,Jeep,Sport utility vehicle: Small,A8,Regular Gasoline,3,3,1,3,23.964676963920176,2.8316618976006374,3
+2024,5.0,8,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.31750859287791,0.36136319443867987,3
+2025,2.9,6,Audi,Mid-size,AS8,Premium Gasoline,3,3,1,2,21.595106170387865,0.5620239968438897,2
+2025,2.5,4,Kia,Sport utility vehicle: Small,AS8,Regular Gasoline,3,3,1,2,25.001508954592644,1.1267914811930513,2
+2025,3.0,6,BMW,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,22.51471121720177,1.67567111428331,3
+2025,2.0,4,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,19.37039398315722,0.9233022163777681,3
+2024,6.5,12,Ferrari,Two-seater,AM7,Premium Gasoline,3,3,1,3,11.238300947645861,2.254644005422796,3
+2025,2.0,4,BMW,Subcompact,AS8,Premium Gasoline,3,3,1,3,26.443324166834074,2.039405595957117,3
+2025,2.0,4,MINI,Subcompact,AM7,Premium Gasoline,3,3,1,2,31.062078394657377,0.6540468765205473,2
+2025,2.0,4,MINI,Minicompact,AM7,Premium Gasoline,3,3,1,2,30.068940786982434,0.35608070618741766,2
+2025,2.4,4,Lexus,Sport utility vehicle: Small,AS8,Premium Gasoline,3,3,1,3,24.329102404400224,0.325905539899973,3
+2025,2.3,4,Ford,Sport utility vehicle: Small,AS10,Regular Gasoline,3,3,1,3,18.478945261957577,0.8585129114249112,3
+2025,2.3,4,Ford,Sport utility vehicle: Small,M7,Regular Gasoline,3,3,1,3,17.755962199780495,0.6930929490171552,3
+2025,2.5,4,Toyota,Sport utility vehicle: Small,AS8,Regular Gasoline,3,3,1,3,28.693440245635077,0.9367108153666143,3
+2025,2.7,6,Ford,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,20.61065985056736,0.34639791303010864,3
+2024,2.0,4,Audi,Subcompact,AM7,Premium Gasoline,3,3,1,3,25.820399509128208,1.015670608694915,3
+2026,5.0,8,Land Rover,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.31750859287791,0.45580257069454905,3
+2024,2.0,4,BMW,Subcompact,AS8,Premium Gasoline,3,3,1,2,26.443324166834074,0.9147423356289804,2
+2026,4.0,8,Mercedes-Benz,Subcompact,A9,Premium Gasoline,3,3,1,2,18.466061677554542,2.6784073013240075,2
+2026,4.0,8,Porsche,Sport utility vehicle: Standard,AS8,Premium Gasoline,3,3,1,3,16.40220215060304,0.8521708957169393,3
+2026,5.0,8,Ford,Pickup truck: Standard,AS10,Regular Gasoline,3,3,1,3,17.99047712458959,0.7285560870412849,3
+2024,1.5,3,Nissan,Sport utility vehicle: Small,AV8,Regular Gasoline,3,3,1,3,31.374791382208464,0.8489322265142363,3
+2024,1.5,3,Ford,Sport utility vehicle: Small,A8,Regular Gasoline,3,3,1,3,27.928940584311466,1.1132400433247487,3
+2024,1.5,3,MINI,Subcompact,AM7,Premium Gasoline,2,2,1,1,31.957645558691112,0.2635873180212158,1
+2024,1.5,3,MINI,Subcompact,M6,Premium Gasoline,2,2,1,1,31.135269543402433,0.22673045659756852,1
+2024,1.5,4,Chevrolet,Sport utility vehicle: Small,A6,Regular Gasoline,2,2,1,2,27.14291819191621,0.6218506278916056,2
+2024,1.5,4,GMC,Sport utility vehicle: Small,A9,Regular Gasoline,2,2,1,2,26.229255602574803,0.5157878606393194,2
+2026,5.0,8,Ford,Subcompact,M6,Regular Gasoline,2,2,1,2,16.905357109619604,0.4944607946184565,2
+2026,5.0,8,Ford,Subcompact,AS10,Regular Gasoline,2,2,1,2,18.154039903570393,0.6463379113180405,2
+2026,4.4,8,BMW,Subcompact,AS8,Premium Gasoline,2,2,1,1,18.25297527634516,1.026942756441727,1
+2026,4.0,8,Mercedes-Benz,Minicompact,A9,Premium Gasoline,2,2,1,1,16.026370997581957,0.025350589418689395,1
+2026,5.2,12,Aston Martin,Two-seater,A8,Premium Gasoline,2,2,1,2,16.540498028553934,0.7535453258512312,2
+2024,2.0,4,Cadillac,Mid-size,AS10,Premium Gasoline,2,2,1,2,25.659747808631053,0.9847517942583721,2
+2024,2.0,4,Cadillac,Compact,AS8,Premium Gasoline,2,2,1,2,25.85468338363611,0.5510454426297482,2
+2024,2.0,4,BMW,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,1,24.325054922332136,0.5659640132412278,1
+2024,2.0,4,BMW,Compact,AS8,Premium Gasoline,2,2,1,2,27.236302795963365,0.3108020613107847,2
+2024,2.0,4,Audi,Sport utility vehicle: Small,AS8,Regular Gasoline,2,2,1,2,24.129449766906365,0.8495897832817327,2
+2026,6.7,12,Rolls-Royce,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,14.029837322218564,0.31254072656192555,1
+2025,2.0,4,Mercedes-Benz,Compact,A9,Premium Gasoline,2,2,1,2,25.41331733505032,2.62852011494253,2
+2025,2.0,4,Maserati,Sport utility vehicle: Small,A8,Premium Gasoline,2,2,1,1,24.210059264050972,0.20852865180607694,1
+2025,2.0,4,MINI,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,2,29.16292387370486,2.8613965123855163,2
+2025,2.0,4,MINI,Compact,AM7,Premium Gasoline,2,2,1,2,27.46635828741016,4.537163556351409,2
+2025,2.5,4,Hyundai,Full-size,AS8,Regular Gasoline,2,2,1,2,29.83752038050709,1.8198516340521813,2
+2025,2.4,4,Toyota,Pickup truck: Small,AS8,Regular Gasoline,2,2,1,2,22.110007730639403,1.292890719361207,2
+2025,2.4,4,Subaru,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,24.82397448996266,0.799930717164326,2
+2025,2.0,4,Volvo,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,24.176239741865963,1.8151613570351373,2
+2025,2.0,4,Volkswagen,Compact,AM7,Regular Gasoline,2,2,1,2,28.63626704140621,0.9778894124168538,2
+2025,2.0,4,Toyota,Sport utility vehicle: Small,AV10,Regular Gasoline,2,2,1,2,30.456037675995383,0.8150207900207889,2
+2025,2.0,4,Toyota,Compact,AV10,Regular Gasoline,2,2,1,1,34.7142362527997,0.12379507632910958,1
+2025,2.0,4,Porsche,Two-seater,M6,Premium Gasoline,2,2,1,1,22.770548125711354,1.1911903275462166,1
+2025,2.0,4,Porsche,Two-seater,AM7,Premium Gasoline,2,2,1,1,23.710601130627655,0.18910113062765532,1
+2025,2.0,4,Porsche,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,22.16427375245058,0.7810919342687619,1
+2025,2.7,6,Ford,Sport utility vehicle: Small,AS10,Regular Gasoline,2,2,1,2,17.716986305273625,0.09763802786368281,2
+2025,2.5,4,Toyota,Minivan,AV,Regular Gasoline,2,2,1,2,35.23719123012035,0.5240975935828871,2
+2025,2.5,4,Porsche,Two-seater,M6,Premium Gasoline,2,2,1,1,21.421781704322765,0.4204424186084772,1
+2025,2.0,4,Cadillac,Mid-size,AS10,Premium Gasoline,2,2,1,2,25.659747808631053,0.8167187499999997,2
+2025,2.0,4,Cadillac,Compact,AS8,Premium Gasoline,2,2,1,2,25.85468338363611,0.5510454426297482,2
+2025,2.0,4,BMW,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,24.325054922332136,2.6398989898989917,2
+2025,2.0,4,Nissan,Sport utility vehicle: Small,AV,Regular Gasoline,2,2,1,2,26.908776211097308,4.257830493009395,2
+2025,2.0,4,Nissan,Mid-size,M6,Regular Gasoline,2,2,1,2,29.549665230110975,0.5063496813304855,2
+2025,2.0,4,Nissan,Mid-size,AV,Regular Gasoline,2,2,1,2,32.67670640409201,2.187176995117479,2
+2025,2.0,4,Mitsubishi,Sport utility vehicle: Small,AV6,Regular Gasoline,2,2,1,2,26.064508677028552,0.29042474379552985,2
+2025,2.0,4,Mercedes-Benz,Subcompact,A9,Premium Gasoline,2,2,1,2,25.156203360356095,1.4429884362194247,2
+2025,2.0,4,Mercedes-Benz,Station wagon: Small,AM8,Premium Gasoline,2,2,1,2,24.512244873868624,1.0932756842510312,2
+2025,2.0,4,Mercedes-Benz,Station wagon: Small,A9,Premium Gasoline,2,2,1,2,25.20806983291124,4.390952821633043,2
+2025,2.0,4,Mercedes-Benz,Sport utility vehicle: Small,AM8,Premium Gasoline,2,2,1,2,24.289798100503926,3.3863854543133503,2
+2025,2.0,4,Mercedes-Benz,Sport utility vehicle: Small,A9,Premium Gasoline,2,2,1,2,23.942509931671275,2.3393159110253556,2
+2025,2.5,4,Porsche,Two-seater,AM7,Premium Gasoline,2,2,1,1,21.92578022450792,0.34642242634278375,1
+2025,2.5,4,Lexus,Sport utility vehicle: Small,AV6,Premium Gasoline,2,2,1,2,37.32585842734452,1.5077884615384605,2
+2025,3.0,6,Ford,Sport utility vehicle: Standard,AS10,Regular Gasoline,2,2,1,2,18.32635604778851,2.451812880324545,2
+2025,3.0,6,Chevrolet,Sport utility vehicle: Standard,A10,Diesel,2,2,1,1,23.00272032312582,1.0200100427519878,1
+2025,3.0,6,BMW,Subcompact,M6,Premium Gasoline,2,2,1,1,20.292461703269566,1.624604560412422,1
+2025,1.5,3,Nissan,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,31.374791382208464,0.8597039473684216,2
+2024,6.7,12,Rolls-Royce,Station wagon: Mid-size,AS8,Premium Gasoline,2,2,1,1,14.170031673554707,0.08530113463254985,1
+2024,6.2,8,GMC,Sport utility vehicle: Standard,A10,Premium Gasoline,2,2,1,1,15.673784267537146,0.007215732462855229,1
+2025,2.0,4,Land Rover,Sport utility vehicle: Small,AS9,Premium Gasoline,2,2,1,2,22.65550670914942,1.228053293000352,2
+2025,2.0,4,Kia,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,28.572752353614966,1.2442967477971028,2
+2025,2.0,4,Kia,Mid-size,AV1,Regular Gasoline,2,2,1,2,35.78981188392025,2.8781240169926576,2
+2025,2.0,4,Infiniti,Sport utility vehicle: Small,AV8,Premium Gasoline,2,2,1,2,24.619998337384228,0.3869516341302912,2
+2025,2.0,4,Hyundai,Mid-size,AV1,Regular Gasoline,2,2,1,2,35.915372469415665,1.0488963210702344,2
+2025,2.0,4,Honda,Station wagon: Small,AV,Regular Gasoline,2,2,1,2,27.70375943562222,0.651474864977148,2
+2025,2.0,4,Ford,Pickup truck: Small,AS8,Regular Gasoline,2,2,1,2,23.264652440112627,0.5041390266629175,2
+2025,3.0,6,Audi,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,1,20.724345560680632,0.0914508238385281,1
+2025,3.0,6,Audi,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,20.510035100333425,1.472675180040408,1
+2025,2.9,6,Porsche,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,19.516198094384933,0.2362800615980447,1
+2025,2.9,6,Porsche,Full-size,AM8,Premium Gasoline,2,2,1,1,20.052211797918225,0.5806829389238786,1
+2025,3.0,6,Ram,Pickup truck: Standard,A8,Premium Gasoline,2,2,1,2,20.719231635796753,4.800250913893553,2
+2025,3.0,6,Porsche,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,19.3283550274225,0.048436994635611796,1
+2025,3.0,6,Porsche,Minicompact,M6,Premium Gasoline,2,2,1,2,20.33611895239182,0.4863984709789193,2
+2025,3.0,6,Nissan,Two-seater,AS9,Premium Gasoline,2,2,1,2,21.43637856844671,1.4550881534178775,2
+2025,3.0,6,Maserati,Two-seater,AS8,Premium Gasoline,2,2,1,1,18.444921237922,0.06874936292199862,1
+2025,3.0,6,Maserati,Subcompact,A8,Premium Gasoline,2,2,1,1,19.82822467136416,0.4489305010496345,1
+2025,2.0,4,BMW,Compact,AS8,Premium Gasoline,2,2,1,2,27.236302795963365,1.8070127528171245,2
+2025,2.0,4,Audi,Sport utility vehicle: Small,AS8,Regular Gasoline,2,2,1,2,24.129449766906365,0.8495897832817327,2
+2025,2.0,4,Alfa Romeo,Mid-size,A8,Premium Gasoline,2,2,1,2,26.162118961841394,0.7346795352323827,2
+2025,2.0,4,Acura,Sport utility vehicle: Small,AS10,Premium Gasoline,2,2,1,2,24.001661113104507,0.7039117750639079,2
+2025,1.6,4,Kia,Sport utility vehicle: Small,AM6,Regular Gasoline,2,2,1,2,47.201274658160465,4.029265114566808,2
+2025,1.5,4,Volkswagen,Sport utility vehicle: Small,AS8,Regular Gasoline,2,2,1,2,29.841402067173306,1.4737781954887232,2
+2025,1.5,4,Honda,Sport utility vehicle: Small,AV,Regular Gasoline,2,2,1,2,29.240194467417556,1.0769917582417587,2
+2025,3.0,6,Land Rover,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,21.157054871691138,0.42957053876605045,2
+2025,3.0,6,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,18.43231186228513,0.2367212085810131,2
+2025,3.0,6,Jeep,Sport utility vehicle: Standard,A8,Premium Gasoline,2,2,1,1,16.356343168969012,0.09225822963238528,1
+2025,3.0,6,GMC,Sport utility vehicle: Standard,A10,Diesel,2,2,1,1,22.83360978408064,0.8508995037068061,1
+2025,3.6,6,Cadillac,Sport utility vehicle: Small,AS9,Regular Gasoline,2,2,1,2,20.380514737178526,0.34689403611340097,2
+2025,3.5,6,Lexus,Subcompact,AS6,Premium Gasoline,2,2,1,1,21.66319329505838,0.11597337160828403,1
+2025,3.5,6,Lexus,Mid-size,AS8,Regular Gasoline,2,2,1,2,25.244066216899174,0.2719877428307136,2
+2025,3.5,6,Lexus,Compact,AS6,Premium Gasoline,2,2,1,1,21.698125230271412,0.08104143639525319,1
+2025,3.5,6,Honda,Pickup truck: Standard,AS9,Regular Gasoline,2,2,1,2,20.75124234434008,0.3859256276984002,2
+2025,3.5,6,Genesis,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,2,20.01569601917302,0.9546379483068783,2
+2025,3.5,6,Genesis,Full-size,AS8,Premium Gasoline,2,2,1,2,20.115717211776772,1.1713081679159885,2
+2025,3.4,6,Lexus,Sport utility vehicle: Standard,AS10,Premium Gasoline,2,2,1,2,18.93087658944909,0.95877685191628,2
+2025,3.3,6,Mazda,Sport utility vehicle: Standard,AS8,Regular Gasoline,2,2,1,1,20.16799760680222,5.1239378770687445,1
+2025,3.3,6,Mazda,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,19.97426600976587,4.785207674444656,1
+2025,3.0,6,Ram,Pickup truck: Standard,A8,Regular Gasoline,2,2,1,2,20.309083111195523,0.5071110312612284,2
+2025,4.0,8,Mercedes-Benz,Minicompact,A9,Premium Gasoline,2,2,1,1,16.026370997581957,0.44921867970116125,1
+2025,4.0,8,Mercedes-Benz,Full-size,A9,Premium Gasoline,2,2,1,1,18.624714108899674,0.9765358911003261,1
+2025,4.0,8,Bentley,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,16.89756810609989,0.7869516677437254,1
+2025,4.0,8,Audi,Station wagon: Mid-size,AS8,Premium Gasoline,2,2,1,1,17.13669975259288,0.6880983539914816,1
+2024,4.0,8,Mercedes-Benz,Full-size,A9,Premium Gasoline,2,2,1,2,18.624714108899674,2.4746201630230935,2
+2024,4.0,8,Bentley,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,16.89756810609989,0.7869516677437254,1
+2024,4.0,8,Aston Martin,Sport utility vehicle: Standard,A9,Premium Gasoline,2,2,1,2,16.37508046449674,0.3452274951076326,2
+2024,4.0,6,Toyota,Sport utility vehicle: Standard,AS5,Regular Gasoline,2,2,1,1,17.04363991628608,0.0009253011052265947,1
+2024,6.2,8,Chevrolet,Two-seater,AS8,Premium Gasoline,2,2,1,2,18.13903573260198,0.5299973382641632,2
+2024,6.2,8,Chevrolet,Subcompact,M6,Premium Gasoline,2,2,1,2,17.3444962907533,1.4408077660594447,2
+2024,6.2,8,Chevrolet,Subcompact,AS10,Premium Gasoline,2,2,1,2,17.60927471663728,2.0120488410596025,2
+2024,6.2,8,Chevrolet,Sport utility vehicle: Standard,A10,Premium Gasoline,2,2,1,1,15.706194188742948,0.025194188742947432,1
+2024,5.5,8,Chevrolet,Two-seater,AS8,Premium Gasoline,2,2,1,2,15.15955474739957,0.6736768197106437,2
+2024,3.5,6,Lexus,Subcompact,AS6,Premium Gasoline,2,2,1,1,21.66319329505838,0.11597337160828403,1
+2024,3.5,6,Lexus,Mid-size,AS8,Regular Gasoline,2,2,1,2,25.244066216899174,0.2719877428307136,2
+2024,3.5,6,Lexus,Compact,AS6,Premium Gasoline,2,2,1,1,21.698125230271412,0.08104143639525319,1
+2024,3.5,6,Honda,Pickup truck: Standard,AS9,Regular Gasoline,2,2,1,2,20.75124234434008,0.3859256276984002,2
+2024,3.5,6,Genesis,Full-size,AS8,Premium Gasoline,2,2,1,2,20.115717211776772,0.8150513522126079,2
+2024,4.0,8,Mercedes-Benz,Subcompact,A9,Premium Gasoline,2,2,1,1,18.466061677554542,2.785061677554541,1
+2024,4.0,8,Mercedes-Benz,Minicompact,A9,Premium Gasoline,2,2,1,1,16.026370997581957,0.19535314034907714,1
+2025,3.6,6,Ram,Pickup truck: Standard,A8,Regular Gasoline,2,2,1,2,20.307851240412752,1.2733230020114892,2
+2025,3.6,6,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,20.53039571166831,0.6670265502461188,2
+2025,3.6,6,Jeep,Sport utility vehicle: Small,M6,Regular Gasoline,2,2,1,2,19.6571386199768,0.6832510321547822,2
+2025,6.2,8,Chevrolet,Two-seater,AS8,Premium Gasoline,2,2,1,2,18.13903573260198,0.5299973382641632,2
+2025,6.2,8,Chevrolet,Sport utility vehicle: Standard,A10,Premium Gasoline,2,2,1,1,15.706194188742948,0.025194188742947432,1
+2025,5.0,8,Ford,Subcompact,M6,Regular Gasoline,2,2,1,2,16.905357109619604,0.41730155109489075,2
+2024,3.0,6,Maserati,Subcompact,A8,Premium Gasoline,2,2,1,1,19.82822467136416,1.3623158691763813,1
+2024,3.0,6,Maserati,Sport utility vehicle: Standard,A8,Premium Gasoline,2,2,1,1,17.813079922994895,0.006238258823287879,1
+2024,3.0,6,Land Rover,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,21.157054871691138,0.42957053876605045,2
+2024,3.8,8,Maserati,Sport utility vehicle: Standard,A8,Premium Gasoline,2,2,1,1,15.680472751091562,0.0005272489084386933,1
+2024,3.6,6,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,20.53039571166831,0.6670265502461188,2
+2024,3.6,6,Jeep,Sport utility vehicle: Small,M6,Regular Gasoline,2,2,1,2,19.6571386199768,0.6832510321547822,2
+2024,3.6,6,Cadillac,Sport utility vehicle: Small,AS9,Regular Gasoline,2,2,1,2,20.380514737178526,0.34689403611340097,2
+2025,5.0,8,Ford,Subcompact,AS10,Regular Gasoline,2,2,1,2,18.154039903570393,0.9108350163523475,2
+2025,4.4,8,BMW,Mid-size,AS8,Premium Gasoline,2,2,1,2,18.157021978937887,1.1176764076977914,2
+2026,2.0,4,Audi,Subcompact,AM7,Premium Gasoline,2,2,1,2,25.820399509128208,1.0527525575447552,2
+2026,2.0,4,Audi,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,24.39414976664772,0.14518069448276805,1
+2026,2.0,4,Alfa Romeo,Mid-size,A8,Premium Gasoline,2,2,1,2,26.162118961841394,0.7346795352323827,2
+2026,2.0,4,Acura,Sport utility vehicle: Small,AS10,Premium Gasoline,2,2,1,2,24.001661113104507,0.7039117750639079,2
+2026,1.6,4,Kia,Sport utility vehicle: Small,AM6,Regular Gasoline,2,2,1,2,47.201274658160465,4.029265114566808,2
+2026,1.5,4,Volkswagen,Sport utility vehicle: Small,AS8,Regular Gasoline,2,2,1,2,29.841402067173306,1.8920125482625476,2
+2026,1.5,4,Mitsubishi,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,25.319760272665743,0.8721357063403801,2
+2026,1.5,4,GMC,Sport utility vehicle: Small,A8,Regular Gasoline,2,2,1,2,28.058704618557375,3.033000034516629,2
+2024,3.0,6,Audi,Subcompact,AS8,Premium Gasoline,2,2,1,2,22.738758069041165,0.9237702503681895,2
+2024,3.0,6,Audi,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,2,19.89282231495215,0.5968192692474972,2
+2024,3.5,6,Ford,Sport utility vehicle: Standard,AS10,Regular Gasoline,2,2,1,2,17.471713780035202,0.4051937984496128,2
+2024,3.4,6,Lexus,Sport utility vehicle: Standard,AS10,Premium Gasoline,2,2,1,2,18.93087658944909,0.95877685191628,2
+2024,3.0,6,Porsche,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,19.3283550274225,0.048436994635611796,1
+2024,3.0,6,Nissan,Two-seater,AS9,Premium Gasoline,2,2,1,2,21.43637856844671,1.4550881534178775,2
+2024,3.0,6,Maserati,Two-seater,AS8,Premium Gasoline,2,2,1,1,18.444921237922,0.06874936292199862,1
+2025,6.7,12,Rolls-Royce,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,14.029837322218564,0.31254072656192555,1
+2025,6.5,12,Ferrari,Two-seater,AM8,Premium Gasoline,2,2,1,2,13.019022323402885,1.1091513778958166,2
+2025,6.2,8,GMC,Sport utility vehicle: Standard,A10,Premium Gasoline,2,2,1,1,15.673784267537146,0.007215732462855229,1
+2026,2.0,4,MINI,Compact,AM7,Premium Gasoline,2,2,1,2,27.46635828741016,4.537163556351409,2
+2026,2.0,4,Land Rover,Sport utility vehicle: Small,AS9,Premium Gasoline,2,2,1,2,22.65550670914942,1.228053293000352,2
+2026,2.0,4,Kia,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,28.572752353614966,1.2442967477971028,2
+2026,2.0,4,Kia,Mid-size,AV1,Regular Gasoline,2,2,1,2,35.78981188392025,2.8910002642019386,2
+2026,2.0,4,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,23.669241970689608,1.3694733689642309,2
+2026,2.0,4,Hyundai,Mid-size,AV1,Regular Gasoline,2,2,1,2,35.915372469415665,1.575586663789064,2
+2026,2.0,4,Honda,Station wagon: Small,AV,Regular Gasoline,2,2,1,2,27.70375943562222,0.651474864977148,2
+2026,2.0,4,Ford,Pickup truck: Small,AS8,Regular Gasoline,2,2,1,2,23.264652440112627,0.5041390266629175,2
+2026,2.0,4,Cadillac,Sport utility vehicle: Small,AS9,Premium Gasoline,2,2,1,2,24.142465238396284,0.48017760538940557,2
+2026,2.0,4,Cadillac,Mid-size,AS10,Premium Gasoline,2,2,1,2,25.659747808631053,0.7518393595050981,2
+2026,2.0,4,Cadillac,Compact,AS8,Premium Gasoline,2,2,1,2,25.85468338363611,0.5510454426297482,2
+2026,2.0,4,Volkswagen,Compact,AM7,Regular Gasoline,2,2,1,2,28.63626704140621,1.1549558080808104,2
+2026,2.0,4,Toyota,Sport utility vehicle: Small,AV10,Regular Gasoline,2,2,1,2,30.456037675995383,0.8150207900207889,2
+2026,2.0,4,Toyota,Compact,AV10,Regular Gasoline,2,2,1,1,34.7142362527997,0.12379507632910958,1
+2026,2.0,4,Porsche,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,22.16427375245058,0.7810919342687619,1
+2026,2.0,4,Nissan,Sport utility vehicle: Small,AV,Regular Gasoline,2,2,1,2,26.908776211097308,4.062013809692711,2
+2026,2.0,4,Mitsubishi,Sport utility vehicle: Small,AV6,Regular Gasoline,2,2,1,2,26.064508677028552,0.5810647233201554,2
+2026,2.0,4,Mercedes-Benz,Station wagon: Small,A9,Premium Gasoline,2,2,1,2,25.20806983291124,3.5288076004953375,2
+2024,2.5,4,Toyota,Minivan,AV,Regular Gasoline,2,2,1,2,35.23719123012035,0.2659599728629587,2
+2024,2.5,4,Porsche,Two-seater,M6,Premium Gasoline,2,2,1,1,21.421781704322765,0.4204424186084772,1
+2024,3.0,6,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,18.43231186228513,0.2367212085810131,2
+2024,3.0,6,Jeep,Sport utility vehicle: Standard,A8,Premium Gasoline,2,2,1,1,16.356343168969012,0.09225822963238528,1
+2024,3.0,6,Infiniti,Mid-size,AS7,Premium Gasoline,2,2,1,2,21.61526857974686,0.29431306306306126,2
+2024,3.0,6,Ford,Sport utility vehicle: Standard,AS10,Regular Gasoline,2,2,1,2,18.32635604778851,2.2799725822532393,2
+2024,3.0,6,BMW,Subcompact,M6,Premium Gasoline,2,2,1,2,20.292461703269566,1.4740573253893814,2
+2024,2.4,4,Subaru,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,24.82397448996266,0.799930717164326,2
+2024,2.0,4,Volvo,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,24.176239741865963,1.1420415081340387,2
+2024,3.0,6,Audi,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,1,20.724345560680632,0.0914508238385281,1
+2024,3.0,6,Audi,Mid-size,AM7,Premium Gasoline,2,2,1,1,24.100367817320475,0.4011946826795274,1
+2024,2.9,6,Porsche,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,19.516198094384933,0.2362800615980447,1
+2026,2.0,4,Mercedes-Benz,Sport utility vehicle: Small,AM8,Premium Gasoline,2,2,1,2,24.289798100503926,3.3863854543133503,2
+2026,2.0,4,Mercedes-Benz,Sport utility vehicle: Small,A9,Premium Gasoline,2,2,1,2,23.942509931671275,2.3393159110253556,2
+2026,2.0,4,MINI,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,2,29.16292387370486,2.8613965123855163,2
+2026,2.5,4,Lexus,Sport utility vehicle: Small,AV6,Premium Gasoline,2,2,1,2,37.32585842734452,1.5077884615384605,2
+2026,2.4,4,Toyota,Pickup truck: Small,AS8,Regular Gasoline,2,2,1,2,22.110007730639403,1.292890719361207,2
+2024,2.0,4,Mercedes-Benz,Subcompact,A9,Premium Gasoline,2,2,1,2,25.156203360356095,1.7334131800149546,2
+2024,2.0,4,Mercedes-Benz,Station wagon: Small,AM8,Premium Gasoline,2,2,1,2,24.512244873868624,1.32428595778471,2
+2024,2.0,4,Mercedes-Benz,Sport utility vehicle: Small,AM8,Premium Gasoline,2,2,1,2,24.289798100503926,2.9035960454463563,2
+2024,2.0,4,Mercedes-Benz,Compact,A9,Premium Gasoline,2,2,1,2,25.41331733505032,1.9462847528684897,2
+2024,2.5,4,Porsche,Two-seater,AM7,Premium Gasoline,2,2,1,1,21.92578022450792,0.34642242634278375,1
+2024,2.5,4,Lexus,Sport utility vehicle: Small,AV6,Premium Gasoline,2,2,1,2,37.32585842734452,1.5077884615384605,2
+2024,2.5,4,Hyundai,Sport utility vehicle: Small,AM8,Regular Gasoline,2,2,1,2,24.444211220465167,2.459580717320513,2
+2024,2.5,4,Hyundai,Full-size,AS8,Regular Gasoline,2,2,1,2,29.83752038050709,1.8198516340521813,2
+2024,2.4,4,Toyota,Sport utility vehicle: Standard,AS8,Regular Gasoline,2,2,1,2,24.31821996375072,1.5661148235638045,2
+2024,2.4,4,Toyota,Pickup truck: Small,AS8,Regular Gasoline,2,2,1,2,22.110007730639403,1.292890719361207,2
+2026,2.4,4,Subaru,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,24.82397448996266,1.1693428950566531,2
+2026,2.0,4,Volvo,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,24.176239741865963,1.8151613570351373,2
+2026,3.0,6,BMW,Subcompact,M6,Premium Gasoline,2,2,1,1,20.292461703269566,1.624604560412422,1
+2026,3.0,6,BMW,Compact,AS8,Premium Gasoline,2,2,1,2,22.383732084994534,5.154292111280489,2
+2026,3.0,6,Audi,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,2,19.89282231495215,0.3322949777495232,2
+2026,3.0,6,Audi,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,20.510035100333425,2.7785787610527137,1
+2026,3.0,6,Audi,Mid-size,AM7,Premium Gasoline,2,2,1,1,24.100367817320475,1.040073699673414,1
+2026,2.9,6,Porsche,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,19.516198094384933,0.2362800615980447,1
+2026,2.9,6,Porsche,Full-size,AM8,Premium Gasoline,2,2,1,1,20.052211797918225,0.5806829389238786,1
+2026,2.5,4,Toyota,Minivan,AV,Regular Gasoline,2,2,1,2,35.23719123012035,0.5240975935828871,2
+2026,3.0,6,Ram,Pickup truck: Standard,A8,Regular Gasoline,2,2,1,2,20.309083111195523,0.17481605351170515,2
+2026,3.0,6,Ram,Pickup truck: Standard,A8,Premium Gasoline,2,2,1,2,20.719231635796753,4.800250913893553,2
+2026,3.0,6,Porsche,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,19.3283550274225,0.048436994635611796,1
+2026,3.0,6,Porsche,Minicompact,AM8,Premium Gasoline,2,2,1,2,20.019605105821213,0.7045856254316973,2
+2026,3.0,6,Nissan,Two-seater,AS9,Premium Gasoline,2,2,1,2,21.43637856844671,1.4550881534178775,2
+2026,3.0,6,Land Rover,Sport utility vehicle: Small,AS8,Premium Gasoline,2,2,1,2,21.157054871691138,0.42957053876605045,2
+2026,3.0,6,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,18.43231186228513,0.36186923076922994,2
+2024,2.0,4,Hyundai,Mid-size,AV1,Regular Gasoline,2,2,1,2,35.915372469415665,0.7982409502262442,2
+2024,2.0,4,Honda,Station wagon: Small,AV,Regular Gasoline,2,2,1,2,27.70375943562222,0.651474864977148,2
+2024,2.0,4,Ford,Sport utility vehicle: Small,AS8,Regular Gasoline,2,2,1,2,23.609155652991287,0.4347016634746872,2
+2024,2.0,4,Ford,Sport utility vehicle: Small,A8,Regular Gasoline,2,2,1,2,24.222899019683435,1.1631510989010998,2
+2024,2.0,4,Ford,Pickup truck: Small,A8,Regular Gasoline,2,2,1,2,22.872033374296144,1.5591903409090921,2
+2024,2.0,4,Volkswagen,Compact,M6,Regular Gasoline,2,2,1,2,28.403537144937122,0.8845408395184027,2
+2024,2.0,4,Volkswagen,Compact,AM7,Regular Gasoline,2,2,1,2,28.63626704140621,1.5225366800920597,2
+2024,2.0,4,Toyota,Sport utility vehicle: Small,AV10,Regular Gasoline,2,2,1,2,30.456037675995383,0.8150207900207889,2
+2024,2.0,4,Porsche,Two-seater,M6,Premium Gasoline,2,2,1,1,22.770548125711354,1.1911903275462166,1
+2024,2.0,4,Porsche,Two-seater,AM7,Premium Gasoline,2,2,1,1,23.710601130627655,0.18910113062765532,1
+2024,2.0,4,Porsche,Sport utility vehicle: Small,AM7,Premium Gasoline,2,2,1,1,22.16427375245058,0.7810919342687619,1
+2024,2.0,4,Nissan,Mid-size,M6,Regular Gasoline,2,2,1,2,29.549665230110975,0.5063496813304855,2
+2024,2.0,4,Nissan,Mid-size,AV,Regular Gasoline,2,2,1,2,32.67670640409201,2.1718723930985107,2
+2024,2.0,4,Mitsubishi,Sport utility vehicle: Small,AV6,Regular Gasoline,2,2,1,2,26.064508677028552,0.29042474379552985,2
+2026,3.6,6,Ram,Pickup truck: Standard,A8,Regular Gasoline,2,2,1,2,20.307851240412752,1.2733230020114892,2
+2026,3.6,6,Jeep,Sport utility vehicle: Standard,A8,Regular Gasoline,2,2,1,2,20.53039571166831,0.6670265502461188,2
+2026,3.6,6,Jeep,Sport utility vehicle: Small,M6,Regular Gasoline,2,2,1,2,19.6571386199768,0.6832510321547822,2
+2026,3.5,6,Hyundai,Sport utility vehicle: Standard,AS8,Regular Gasoline,2,2,1,2,20.527973743467822,1.3845574793243696,2
+2026,3.5,6,Honda,Sport utility vehicle: Small,AS10,Regular Gasoline,2,2,1,2,21.261956982280324,0.5731359649122805,2
+2026,3.5,6,Honda,Pickup truck: Standard,AS9,Regular Gasoline,2,2,1,2,20.75124234434008,0.3859256276984002,2
+2026,3.5,6,Genesis,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,2,20.01569601917302,1.1972916412928356,2
+2026,4.0,8,Mercedes-Benz,Full-size,A9,Premium Gasoline,2,2,1,1,18.624714108899674,0.9765358911003261,1
+2026,4.0,8,Bentley,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,16.89756810609989,0.7869516677437254,1
+2026,4.0,8,Aston Martin,Sport utility vehicle: Standard,A9,Premium Gasoline,2,2,1,2,16.37508046449674,0.2896736453201978,2
+2026,4.0,8,Aston Martin,Minicompact,A8,Premium Gasoline,2,2,1,2,20.443059482531606,3.2704215928433573,2
+2024,2.0,4,Maserati,Sport utility vehicle: Small,A8,Premium Gasoline,2,2,1,1,24.210059264050972,0.8128130763745602,1
+2024,2.0,4,MINI,Subcompact,AM7,Premium Gasoline,2,2,1,1,31.062078394657377,0.29992160534262524,1
+2024,2.0,4,MINI,Mid-size,AS8,Premium Gasoline,2,2,1,2,26.07797796801938,0.14359890109890117,2
+2024,2.0,4,Land Rover,Sport utility vehicle: Small,AS9,Premium Gasoline,2,2,1,2,22.65550670914942,1.228053293000352,2
+2024,2.0,4,Kia,Sport utility vehicle: Small,AV8,Regular Gasoline,2,2,1,2,28.572752353614966,1.2442967477971028,2
+2024,2.0,4,Jaguar,Mid-size,AS8,Premium Gasoline,2,2,1,2,26.4662329062062,1.541566501182654,2
+2024,2.0,4,Infiniti,Sport utility vehicle: Small,AV8,Premium Gasoline,2,2,1,2,24.619998337384228,0.3869516341302912,2
+2026,3.5,6,Genesis,Full-size,AS8,Premium Gasoline,2,2,1,2,20.115717211776772,1.0321194585249014,2
+2026,3.3,6,Mazda,Sport utility vehicle: Standard,AS8,Regular Gasoline,2,2,1,2,20.16799760680222,4.989406305346028,2
+2026,3.3,6,Mazda,Sport utility vehicle: Standard,AS8,Premium Gasoline,2,2,1,1,19.97426600976587,4.785207674444656,1
+2024,1.5,4,Honda,Sport utility vehicle: Small,AV,Regular Gasoline,2,2,1,2,29.240194467417556,1.0769917582417587,2
+2026,6.5,12,Ferrari,Two-seater,AM8,Premium Gasoline,2,2,1,2,13.019022323402885,1.1091513778958166,2
+2026,6.2,8,GMC,Sport utility vehicle: Standard,A10,Premium Gasoline,2,2,1,1,15.673784267537146,0.007215732462855229,1
+2026,6.2,8,Chevrolet,Two-seater,AS8,Premium Gasoline,2,2,1,2,18.13903573260198,0.5299973382641632,2
+2026,6.2,8,Chevrolet,Sport utility vehicle: Standard,A10,Premium Gasoline,2,2,1,1,15.706194188742948,0.025194188742947432,1
+2026,5.7,8,Ram,Pickup truck: Standard,A8,Regular Gasoline,2,2,1,2,17.983669972621314,0.5659308270676693,2
+2024,2.0,4,Audi,Mid-size,AM7,Premium Gasoline,2,2,1,2,26.71081066153653,0.2969886363636345,2
+2024,2.0,4,Alfa Romeo,Sport utility vehicle: Small,A8,Premium Gasoline,2,2,1,2,24.231232933343893,0.6655160585915905,2
+2024,2.0,4,Alfa Romeo,Mid-size,A8,Premium Gasoline,2,2,1,2,26.162118961841394,0.7346795352323827,2
+2024,2.0,4,Acura,Sport utility vehicle: Small,AS10,Premium Gasoline,2,2,1,2,24.001661113104507,0.7039117750639079,2
+2024,1.6,4,Kia,Sport utility vehicle: Small,AM6,Regular Gasoline,2,2,1,2,47.201274658160465,4.029265114566808,2
+2024,1.5,4,Volkswagen,Compact,AS8,Regular Gasoline,2,2,1,2,33.814488404247484,0.4801285976729943,2

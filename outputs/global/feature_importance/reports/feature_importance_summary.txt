@@ -1,0 +1,29 @@
+GLOBAL FEATURE IMPORTANCE ANALYSIS
+============================================================
+
+RANDOM FOREST FEATURE IMPORTANCE
+
+      feature  total_importance  importance_percentage
+       region          0.615203              61.520292
+engine_size_l          0.252694              25.269414
+        model          0.047787               4.778675
+   model_year          0.037439               3.743930
+         make          0.028439               2.843913
+    fuel_type          0.016353               1.635283
+ transmission          0.002085               0.208494
+
+PERMUTATION FEATURE IMPORTANCE
+
+      feature  mean_importance  std_importance
+engine_size_l         0.794385        0.003956
+       region         0.300485        0.005850
+   model_year         0.124949        0.004237
+    fuel_type         0.094642        0.001542
+         make         0.067845        0.000615
+        model         0.045904        0.000534
+ transmission         0.007085        0.000091
+
+NOTE:
+Random Forest importance is aggregated across one-hot encoded categories.
+Permutation importance measures the change in model performance when a feature is shuffled.
+Importance values describe predictive contribution, not causal relationships.

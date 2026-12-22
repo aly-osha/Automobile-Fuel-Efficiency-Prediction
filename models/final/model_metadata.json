@@ -1,0 +1,81 @@
+{
+  "model_name": "Random Forest Regressor, common-feature global model",
+  "model_type": "sklearn.pipeline.Pipeline",
+  "features": [
+    "model_year",
+    "engine_size_l",
+    "make",
+    "model",
+    "transmission",
+    "fuel_type",
+    "region"
+  ],
+  "numeric_features": [
+    "model_year",
+    "engine_size_l"
+  ],
+  "categorical_features": [
+    "make",
+    "model",
+    "transmission",
+    "fuel_type",
+    "region"
+  ],
+  "target": "combined_mpg",
+  "target_unit": "US MPG",
+  "training_dataset": "dataset\\global\\processed\\global_model_ready.csv",
+  "training_rows": 32027,
+  "training_region_counts": {
+    "Canada": 27613,
+    "India": 3651,
+    "USA": 763
+  },
+  "dataset_sha256": "2226ec1f939983aa1b1976f073b532ce6e2c7e0198692cb1c54b9dce252440ed",
+  "training_configuration": {
+    "n_estimators": 200,
+    "max_features": 1.0,
+    "random_state": 42,
+    "final_fit": "refit on all model-ready rows after grouped holdout evaluation"
+  },
+  "evaluation_protocol": {
+    "split": "GroupShuffleSplit",
+    "test_size": 0.2,
+    "random_state": 42,
+    "configuration_overlap": 0,
+    "note": "Metrics describe the 20% grouped holdout before the final full-data refit."
+  },
+  "holdout_metrics": {
+    "MAE": 0.6615108715900219,
+    "MSE": 1.6503573356779293,
+    "RMSE": 1.2846623430605917,
+    "R2": 0.9816828901457405,
+    "Test_Records": 6391.0
+  },
+  "regional_holdout_metrics": [
+    {
+      "MAE": 0.5343497050290915,
+      "MSE": 0.9272549006599605,
+      "RMSE": 0.9629407565681082,
+      "R2": 0.9671660924111256,
+      "Test_Records": 5512,
+      "Region": "Canada"
+    },
+    {
+      "MAE": 1.5538963386924585,
+      "MSE": 6.969763362527876,
+      "RMSE": 2.6400309396914037,
+      "R2": 0.9160984456590984,
+      "Test_Records": 741,
+      "Region": "India"
+    },
+    {
+      "MAE": 0.948863907538879,
+      "MSE": 1.9696381757013486,
+      "RMSE": 1.4034379842733873,
+      "R2": 0.9222311362941581,
+      "Test_Records": 138,
+      "Region": "USA"
+    }
+  ],
+  "measurement_limitation": "India claimed mileage, Canada NRCan ratings, and USA EPA ratings use different methods; conversion to US MPG does not make them equivalent."
+}

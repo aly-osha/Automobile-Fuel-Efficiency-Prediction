@@ -1,0 +1,57 @@
+GLOBAL DATASET INFORMATION
+============================================================
+
+Shape: (32027, 11)
+
+DATA TYPES
+model_year                 int64
+make                         str
+model                        str
+engine_size_l            float64
+transmission                 str
+fuel_type                    str
+combined_mpg             float64
+region                       str
+source                       str
+original_transmission        str
+original_fuel_type           str
+dtype: object
+
+MISSING VALUES
+model_year               0
+make                     0
+model                    0
+engine_size_l            0
+transmission             0
+fuel_type                0
+combined_mpg             0
+region                   0
+source                   0
+original_transmission    0
+original_fuel_type       0
+dtype: int64
+
+NUMERICAL SUMMARY
+         model_year  engine_size_l  combined_mpg
+count  32027.000000   32027.000000  32027.000000
+mean    2011.602773       3.077616     23.733140
+std        8.465000       1.378296      9.465981
+min     1994.000000       0.624000      8.553273
+25%     2005.000000       2.000000     17.955344
+50%     2012.000000       2.900000     21.190541
+75%     2018.000000       3.800000     26.135000
+max     2026.000000       8.400000     66.801060
+
+CATEGORICAL SUMMARY
+             make    model transmission fuel_type  region  source original_transmission original_fuel_type
+count       32027    32027        32027     32027   32027   32027                 32027              32027
+unique         76     6604            2         3       3       3                    37                 10
+top     Chevrolet  Mustang    Automatic  Gasoline  Canada  Canada                    A4   Regular Gasoline
+freq         2539      142        22517     29459   27613   27613                  5093              15385
+
+REGIONAL COUNTS
+region
+Canada    27613
+India      3651
+USA         763
+Name: count, dtype: int64

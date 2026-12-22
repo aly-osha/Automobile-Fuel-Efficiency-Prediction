@@ -27,10 +27,17 @@ Thumbs.db
 # Generated model files (including nested folders)
 models/**/*.pkl
 models/**/*.joblib
+!models/final/automobile_fuel_efficiency_model.pkl
 
 # Generated evaluation data
 outputs/**/*.csv
 outputs/**/*.xlsx
+!outputs/global/model_comparison/overall_model_comparison.csv
+!outputs/global/model_comparison/regional_model_comparison.csv
+!outputs/global/random_forest/overall_metrics.csv
+!outputs/global/random_forest/regional_metrics.csv
+!outputs/global/random_forest/test_predictions.csv
+!outputs/global/enhanced_experiment/permutation_importance.csv
 
 # Keep visualizations tracked
 !outputs/**/

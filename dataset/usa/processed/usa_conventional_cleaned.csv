@@ -1,0 +1,873 @@
+model_year,make,model,engine_size_l,horsepower,cylinders,transmission,drive_system,fuel_type,vehicle_class,combined_mpg,region,source
+2024,Acura,MDX AWD,3.5,290.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Acura,MDX AWD Type-S,3.0,355.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Acura,MDX FWD,3.5,290.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Acura,RDX AWD,2.0,272.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,Acura,RDX AWD A-SPEC,2.0,272.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Honda,CR-V AWD,1.5,190.0,4.0,Continuously Variable,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",29,USA,EPA_2024
+2024,Honda,ODYSSEY FWD,3.5,280.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,Honda,ODYSSEY FWD,3.5,280.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,Honda,PASSPORT AWD,3.5,280.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Honda,PILOT AWD,3.5,285.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,Honda,Pilot AWD Touring/Elite/Black,3.5,285.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,Honda,Pilot AWD TRAILSPORT,3.5,285.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,Honda,PILOT FWD,3.5,285.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,Honda,RIDGELINE AWD,3.5,280.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Honda,RIDGELINE AWD TrailSport,3.5,280.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Acura,INTEGRA,1.5,200.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,Acura,INTEGRA,2.0,320.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Acura,INTEGRA A-SPEC,1.5,200.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,Acura,INTEGRA A-SPEC,1.5,200.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Acura,TLX AWD A-SPEC,2.0,272.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Acura,TLX FWD,2.0,272.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,Acura,TLX Type-S,3.0,355.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,Honda,ACCORD,1.5,192.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,Honda,CIVIC 4Dr,1.5,180.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,36,USA,EPA_2024
+2024,Honda,CIVIC 4Dr,1.5,180.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,Honda,CIVIC 4Dr,1.5,200.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Honda,CIVIC 4Dr,2.0,158.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,35,USA,EPA_2024
+2024,Honda,CIVIC 4Dr,2.0,158.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,1.5,180.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,35,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,1.5,180.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,1.5,180.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,2.0,158.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,2.0,158.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,2.0,158.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,Honda,CIVIC 5Dr,2.0,315.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Honda,CR-V FWD,1.5,190.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",30,USA,EPA_2024
+2024,Honda,CR-V FWD,1.5,190.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",30,USA,EPA_2024
+2024,Honda,HR-V AWD,2.0,158.0,4.0,Continuously Variable,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Honda,HR-V FWD,2.0,158.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,AM,DBX 707,4.0,707.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,AM,DBX V8,4.0,550.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,AM,DB12 V8,4.0,680.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,AM,Valour,5.2,715.0,12.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,BMW,X1 M35i,2.0,312.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,BMW,X1 xDrive28i,2.0,241.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,X2 M35i,2.0,312.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,BMW,X2 xDrive28i,2.0,241.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,X3 M,3.0,473.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,BMW,X3 M Competition,3.0,503.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,BMW,X3 xDrive30i,2.0,248.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,X4 M,3.0,473.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,BMW,X4 M Competition,3.0,503.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,BMW,X4 xDrive30i,2.0,248.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,228i Gran Coupe,2.0,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,228i xDrive Gran Coupe,2.0,228.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,BMW,230i Coupe,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,BMW,230i xDrive Coupe,2.0,255.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,330i Sedan,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,BMW,330i xDrive Sedan,2.0,255.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,BMW,430i Convertible,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,430i Coupe,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,430i Gran Coupe,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,BMW,430i xDrive Convertible,2.0,255.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,BMW,430i xDrive Coupe,2.0,255.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,BMW,430i xDrive Gran Coupe,2.0,255.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,BMW,840i Convertible,3.0,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,840i Coupe,3.0,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,840i Gran Coupe,3.0,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,840i xDrive Convertible,3.0,335.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,840i xDrive Coupe,3.0,335.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,840i xDrive Gran Coupe,3.0,335.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,BMW,ALPINA B8 Gran Coupe,4.4,612.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M2 Coupe,3.0,453.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M2 Coupe,3.0,453.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M235i xDrive Gran Coupe,2.0,302.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,BMW,M240i Coupe,3.0,382.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,BMW,M240i xDrive Coupe,3.0,382.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,BMW,M3 Competition M xDrive Sedan,3.0,503.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,BMW,M3 Competition Sedan,3.0,503.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M3 CS Sedan,3.0,543.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,BMW,M3 Sedan,3.0,473.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M4 Competition Coupe,3.0,503.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M4 Competition M xDrive Coupe,3.0,503.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,BMW,M4 Coupe,3.0,473.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M4CompetitionMxDriveConvertible,3.0,503.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,BMW,M8 Competition Convertible,4.4,617.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,BMW,M8 Competition Coupe,4.4,617.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,BMW,M8 Competition Gran Coupe,4.4,617.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,BMW,M850i xDrive Convertible,4.4,523.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M850i xDrive Coupe,4.4,523.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,M850i xDrive Gran Coupe,4.4,523.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,BMW,X3 sDrive30i,2.0,248.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,BMW,Z4 M40i,3.0,382.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,BMW,Z4 sDrive30i,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,Mini,COOPER CONVERTIBLE,1.5,134.0,3.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,Mini,COOPER CONVERTIBLE,1.5,134.0,3.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Mini,COOPER COUNTRYMAN,1.5,134.0,3.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,Mini,COOPER COUNTRYMAN ALL4,1.5,134.0,3.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Mini,COOPER HARDTOP 2 DOOR,1.5,134.0,3.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,Mini,COOPER HARDTOP 2 DOOR,1.5,134.0,3.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Mini,COOPER HARDTOP 4 DOOR,1.5,134.0,3.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,Mini,COOPER HARDTOP 4 DOOR,1.5,134.0,3.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Mini,COOPER S CLUBMAN,2.0,189.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Mini,COOPER S CLUBMAN ALL4,2.0,189.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Mini,COOPER S CONVERTIBLE,2.0,189.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,Mini,COOPER S CONVERTIBLE,2.0,189.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Mini,COOPER S COUNTRYMAN,2.0,189.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,Mini,COOPER S COUNTRYMAN ALL4,2.0,189.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Mini,COOPER S HARDTOP 2 DOOR,2.0,189.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Mini,COOPER S HARDTOP 2 DOOR,2.0,189.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Mini,COOPER S HARDTOP 4 DOOR,2.0,189.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Mini,COOPER S HARDTOP 4 DOOR,2.0,189.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Mini,JCW COUNTRYMAN ALL4,2.0,302.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Mini,JOHN COOPER WORKS CLUBMAN ALL4,2.0,302.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Mini,JOHN COOPER WORKS CONVERTIBLE,2.0,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,Mini,JOHN COOPER WORKS HARDTOP 2 DOOR,2.0,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Mini,JOHN COOPER WORKS HARDTOP 2 DOOR,2.0,228.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Rolls-Royce,Cullinan,6.7,563.0,12.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Rolls-Royce,Cullinan Black Badge,6.7,591.0,12.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Rolls-Royce,Ghost,6.7,563.0,12.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Rolls-Royce,Ghost Black Badge,6.7,591.0,12.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Rolls-Royce,Ghost Extended,6.7,563.0,12.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Rolls-Royce,Phantom,6.7,563.0,12.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Rolls-Royce,Phantom Extended,6.7,563.0,12.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,ALFA ROMEO,Stelvio AWD,2.0,280.0,4.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,ALFA ROMEO,Stelvio AWD,2.9,505.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,Chrysler,Pacifica,3.6,285.0,6.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Chrysler,Pacifica AWD,3.6,285.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chrysler,Voyager,3.6,285.0,6.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Dodge,Durango AWD,3.6,295.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Dodge,Durango AWD,5.7,357.0,8.0,Automatic,All Wheel Drive,Gasoline (Mid Grade Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Dodge,Durango RWD,3.6,295.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Dodge,Durango RWD,5.7,357.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Mid Grade Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Dodge,Durango SRT AWD,6.2,710.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",13,USA,EPA_2024
+2024,Dodge,Durango SRT AWD,6.2,710.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",13,USA,EPA_2024
+2024,Dodge,Durango SRT AWD,6.4,475.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,Dodge,Durango SRT AWD,6.4,475.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,Dodge,Hornet AWD,2.0,200.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,Jeep,Compass 4X4,2.0,270.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,Jeep,Gladiator 4X4,3.6,285.0,6.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",19,USA,EPA_2024
+2024,Jeep,Gladiator 4X4,3.6,285.0,6.0,Manual,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,Jeep,Grand Cherokee 4X2,3.6,295.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Jeep,Grand Cherokee 4X4,3.6,295.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Jeep,Grand Cherokee L 4X2,3.6,295.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Jeep,Grand Cherokee L 4X4,3.6,295.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Jeep,Grand Cherokee L 4X4,5.7,357.0,8.0,Automatic,All Wheel Drive,Gasoline (Mid Grade Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Jeep,Grand Wagoneer 4x4,3.0,510.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Jeep,Grand Wagoneer L 4x4,3.0,510.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Jeep,Wagoneer 4x2,3.0,420.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Jeep,Wagoneer 4x4,3.0,420.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Jeep,Wagoneer L 4x2,3.0,420.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Jeep,Wagoneer L 4x4,3.0,420.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Jeep,Wrangler 2dr 4X4,2.0,270.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Jeep,Wrangler 2dr 4X4,3.6,285.0,6.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Jeep,Wrangler 2dr 4X4,3.6,285.0,6.0,Manual,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",19,USA,EPA_2024
+2024,Jeep,Wrangler 4dr 4X4,2.0,270.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Jeep,Wrangler 4dr 4X4,3.6,285.0,6.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Jeep,Wrangler 4dr 4X4,3.6,285.0,6.0,Manual,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",19,USA,EPA_2024
+2024,Jeep,Wrangler 4dr 4X4,6.4,470.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",14,USA,EPA_2024
+2024,Jeep,Wrangler 4dr 4X4,6.4,470.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",14,USA,EPA_2024
+2024,Jeep,Wrangler Rubicon 2dr 4X4,3.6,285.0,6.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,Jeep,Wrangler Rubicon 4dr 4X4,3.6,285.0,6.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,RAM,1500 Classic 4X2,3.6,305.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,RAM,1500 Classic 4X2,5.7,395.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Mid Grade Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,RAM,1500 Classic 4X4,3.6,305.0,6.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,RAM,1500 Classic 4X4,5.7,395.0,8.0,Automatic,4-Wheel Drive,Gasoline (Mid Grade Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,RAM,1500 TRX 4x4,6.2,702.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,RAM,1500 TRX 4x4,6.2,702.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,RAM,1500 TRX 4x4,6.2,702.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,MASERATI,Grecale Trofeo,3.0,523.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,MASERATI,Levante GT,3.0,345.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,MASERATI,Levante Modena,3.0,424.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,MASERATI,Levante Trofeo,3.8,572.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Levante Trofeo,3.8,572.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,ALFA ROMEO,Giulia,2.0,280.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,ALFA ROMEO,Giulia,2.9,505.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,ALFA ROMEO,Giulia AWD,2.0,280.0,4.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,ALFA ROMEO,Stelvio,2.0,280.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,MASERATI,Ghibli Modena AWD,3.0,424.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,MASERATI,Ghibli Trofeo,3.8,572.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Ghibli Trofeo,3.8,572.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Grancabrio Trofeo,3.0,542.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,MASERATI,Granturismo Modena,3.0,483.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,MASERATI,Granturismo Trofeo,3.0,542.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,MASERATI,MC20,3.0,621.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,MASERATI,MC20 Spyder,3.0,621.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,MASERATI,Quattroporte Modena AWD,3.0,424.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ferrari,812 Competizione,6.5,814.0,12.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,14,USA,EPA_2024
+2024,Ferrari,812 Competizione A,6.5,814.0,12.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,14,USA,EPA_2024
+2024,Ferrari,Ferrari Daytona SP3,6.5,823.0,12.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,13,USA,EPA_2024
+2024,Ferrari,Purosangue,6.5,709.0,12.0,Automated Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,12,USA,EPA_2024
+2024,Ferrari,Roma,3.9,612.0,8.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Ferrari,Roma Spider,3.9,612.0,8.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Ford,BRONCO 4WD,2.3,275.0,4.0,Manual,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO 4WD,2.3,275.0,4.0,Manual,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO 4WD,2.3,275.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO 4WD,2.3,275.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Ford,BRONCO BADLANDS 4WD,2.3,275.0,4.0,Manual,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Ford,BRONCO BADLANDS 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,Ford,BRONCO BADLANDS 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,Ford,BRONCO BLACK DIAMOND 4WD,2.3,275.0,4.0,Manual,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO BLACK DIAMOND 4WD,2.3,275.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO BLACK DIAMOND 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Ford,BRONCO RAPTOR 4WD,3.0,418.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,Ford,BRONCO SASQUATCH 4WD,2.3,275.0,4.0,Manual,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO SASQUATCH 4WD,2.3,275.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO SASQUATCH 4WD,2.3,275.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,BRONCO SASQUATCH 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,Ford,BRONCO SASQUATCH 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,Ford,BRONCO SPORT 4WD,1.5,175.0,3.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,Ford,BRONCO SPORT 4WD,2.0,250.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Ford,EDGE AWD,2.7,335.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Ford,EDGE AWD,2.0,250.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Ford,EDGE AWD,2.0,250.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Ford,ESCAPE AWD,1.5,170.0,3.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",29,USA,EPA_2024
+2024,Ford,ESCAPE AWD,2.0,250.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,Ford,EXPEDITION 2WD,3.5,380.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,EXPEDITION 4WD,3.5,380.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Ford,EXPEDITION 4WD,3.5,380.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Ford,EXPEDITION TIMBERLINE 4WD,3.5,380.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Ford,EXPLORER AWD,2.3,300.0,4.0,Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Ford,EXPLORER AWD,3.0,400.0,6.0,Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,EXPLORER AWD,3.0,400.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,EXPLORER FFV AWD,3.3,282.0,6.0,Automatic,Part-time 4-Wheel Drive,Ethanol (E85),"LDT2 (LVW 3751-5750, GVW 0-6000)",15,USA,EPA_2024
+2024,Ford,EXPLORER FFV AWD,3.3,282.0,6.0,Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Ford,EXPLORER RWD,2.3,300.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,Ford,EXPLORER RWD,3.0,400.0,6.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Ford,EXPLORER RWD,3.0,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,EXPLORER TIMBERLINE AWD,2.3,300.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Ford,F150 PICKUP 2WD,5.0,400.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,F150 PICKUP 2WD,5.0,400.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,F150 PICKUP 2WD,3.5,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,F150 PICKUP 2WD,3.5,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,F150 PICKUP 2WD,2.7,325.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Ford,F150 PICKUP 2WD,2.7,325.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Ford,F150 PICKUP 4WD,2.7,325.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Ford,F150 PICKUP 4WD,5.0,400.0,8.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,F150 PICKUP 4WD,5.0,400.0,8.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,F150 PICKUP 4WD,3.5,400.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,F150 PICKUP TREMOR 4WD,3.5,400.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Ford,F150 PICKUP TREMOR 4WD,5.0,400.0,8.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Ford,F150 RAPTOR 4WD,3.5,450.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Ford,F150 RAPTOR R 4WD,5.2,700.0,8.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,Ford,MAVERICK AWD,2.0,250.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,Ford,MAVERICK FWD,2.0,250.0,4.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,Ford,MAVERICK TREMOR AWD,2.0,250.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Ford,RANGER 2WD,2.3,275.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Ford,RANGER 4WD,2.7,315.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Ford,RANGER 4WD,2.3,275.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,Ford,RANGER RAPTOR 4WD,3.0,418.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Lincoln,AVIATOR AWD,3.0,400.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Lincoln,AVIATOR RWD,3.0,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Lincoln,CORSAIR AWD,2.0,250.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,Lincoln,NAUTILUS AWD,2.0,250.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,Lincoln,NAVIGATOR 4WD,3.5,380.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Ford,ESCAPE FWD,1.5,170.0,3.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",30,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,Ford,MUSTANG,2.3,300.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Ford,MUSTANG,5.0,480.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Ford,MUSTANG DARK HORSE,5.0,486.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,Ford,MUSTANG DARK HORSE,5.0,486.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,Ford,MUSTANG PERFORMANCE PACK,2.3,300.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Lincoln,CORSAIR FWD,2.0,250.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,Buick,ENCLAVE AWD,3.6,310.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Buick,ENCLAVE FWD,3.6,310.0,6.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Buick,ENCORE GX AWD,1.3,155.0,3.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Buick,ENVISION AWD,2.0,228.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,Cadillac,ESCALADE 2WD,6.2,420.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Cadillac,ESCALADE 2WD,6.2,420.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Cadillac,ESCALADE 2WD,3.0,277.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Cadillac,ESCALADE 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Cadillac,ESCALADE 4WD,3.0,277.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Cadillac,ESCALADE V AWD,6.2,682.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",13,USA,EPA_2024
+2024,Cadillac,ESCALADE V AWD,6.2,682.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",13,USA,EPA_2024
+2024,Cadillac,XT4 AWD,2.0,235.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,Cadillac,XT5 AWD,2.0,237.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Cadillac,XT5 AWD,3.6,310.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT5 FWD,2.0,237.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",25,USA,EPA_2024
+2024,Cadillac,XT5 FWD,3.6,310.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT5 HEARSE AWD,2.0,237.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT5 HEARSE FWD,2.0,237.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT5 LIMO AWD,2.0,237.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT5 LIMO FWD,2.0,237.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT6 AWD,2.0,237.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Cadillac,XT6 AWD,3.6,310.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Cadillac,XT6 FWD,2.0,237.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Cadillac,XT6 FWD,3.6,310.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Chevrolet,BLAZER AWD,2.0,237.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Chevrolet,BLAZER AWD,3.6,308.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Chevrolet,BLAZER FWD,2.0,237.0,4.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",25,USA,EPA_2024
+2024,Chevrolet,BLAZER FWD,3.6,308.0,6.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,Chevrolet,COLORADO 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Chevrolet,COLORADO 2WD,2.7,237.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Chevrolet,COLORADO 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chevrolet,COLORADO 4WD,2.7,237.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chevrolet,COLORADO 4WD MUD TERRAIN TIRES,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,Chevrolet,COLORADO ZR2 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,Chevrolet,COLORADO ZR2 BISON 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",16,USA,EPA_2024
+2024,Chevrolet,EQUINOX AWD,1.5,175.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",13,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,3.0,305.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",26,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",19,USA,EPA_2024
+2024,Chevrolet,SILVERADO 2WD CAB CHASSIS,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD MUD TERRAIN TIRES,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",16,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD ZR2,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,Chevrolet,SILVERADO 4WD ZR2,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Chevrolet,SUBURBAN 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SUBURBAN 2WD,6.2,420.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,SUBURBAN 2WD,3.0,277.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Chevrolet,SUBURBAN 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SUBURBAN 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,SUBURBAN 4WD,3.0,277.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Chevrolet,TAHOE 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,TAHOE 2WD,6.2,420.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,TAHOE 2WD,3.0,277.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,Chevrolet,TAHOE 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Chevrolet,TAHOE 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,TAHOE 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Chevrolet,TAHOE 4WD,3.0,277.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Chevrolet,TRAILBLAZER AWD,1.3,155.0,3.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,Chevrolet,TRAVERSE AWD,2.5,328.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Chevrolet,TRAVERSE FWD,2.5,328.0,4.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Chevrolet,TRAVERSE LIMITED AWD,3.6,310.0,6.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Chevrolet,TRAVERSE LIMITED FWD,3.6,310.0,6.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,GMC,ACADIA AWD,2.5,328.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,GMC,ACADIA FWD,2.5,328.0,4.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,GMC,CANYON 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,GMC,CANYON 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,GMC,CANYON 4WD MUD TERRAIN TIRES,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,GMC,CANYON AT4X 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,GMC,CANYON AT4X AEV 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",16,USA,EPA_2024
+2024,GMC,SIERRA 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",13,USA,EPA_2024
+2024,GMC,SIERRA 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,GMC,SIERRA 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,GMC,SIERRA 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,GMC,SIERRA 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,GMC,SIERRA 2WD,3.0,305.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",25,USA,EPA_2024
+2024,GMC,SIERRA 2WD,3.0,305.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",25,USA,EPA_2024
+2024,GMC,SIERRA 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,GMC,SIERRA 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,GMC,SIERRA 2WD,2.7,310.0,4.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",19,USA,EPA_2024
+2024,GMC,SIERRA 2WD CAB CHASSIS,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,GMC,SIERRA 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,GMC,SIERRA 4WD,2.7,310.0,4.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",18,USA,EPA_2024
+2024,GMC,SIERRA 4WD AT4X,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,GMC,SIERRA 4WD AT4X,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,GMC,SIERRA 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Ethanol (E85),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",12,USA,EPA_2024
+2024,GMC,SIERRA 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,SIERRA 4WD MUD TERRAIN TIRES,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,GMC,SIERRA 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,SIERRA 4WD MUD TERRAIN TIRES,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,SIERRA 4WD MUD TERRAIN TIRES,3.0,305.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",22,USA,EPA_2024
+2024,GMC,TERRAIN AWD,1.5,175.0,4.0,Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,GMC,YUKON 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,YUKON 2WD,6.2,420.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,YUKON 2WD,3.0,277.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,GMC,YUKON 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,YUKON 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,YUKON 4WD,3.0,277.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,GMC,YUKON XL 2WD,5.3,355.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,GMC,YUKON XL 2WD,6.2,420.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,YUKON XL 2WD,3.0,277.0,6.0,Automatic,"2-Wheel Drive, Rear","Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",24,USA,EPA_2024
+2024,GMC,YUKON XL 4WD,5.3,355.0,8.0,Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,YUKON XL 4WD,6.2,420.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,GMC,YUKON XL 4WD,3.0,277.0,6.0,Automatic,4-Wheel Drive,"Diesel, ultra low sulfur (15 ppm, maximum)","LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",23,USA,EPA_2024
+2024,Buick,ENCORE GX FWD,1.2,137.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Buick,ENCORE GX FWD,1.3,155.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Buick,ENVISTA,1.2,137.0,3.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Cadillac,CT4,2.7,310.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,25,USA,EPA_2024
+2024,Cadillac,CT4,2.0,237.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,26,USA,EPA_2024
+2024,Cadillac,CT4 AWD,2.0,237.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,25,USA,EPA_2024
+2024,Cadillac,CT4 AWD,2.7,310.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,Cadillac,CT4 V,3.6,472.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Cadillac,CT4 V,3.6,472.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,Cadillac,CT4 V,2.7,325.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,23,USA,EPA_2024
+2024,Cadillac,CT4 V AWD,2.7,325.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,23,USA,EPA_2024
+2024,Cadillac,CT5,3.0,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Cadillac,CT5,2.0,237.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,27,USA,EPA_2024
+2024,Cadillac,CT5 AWD,3.0,335.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Cadillac,CT5 AWD,2.0,237.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,25,USA,EPA_2024
+2024,Cadillac,CT5 V,3.0,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Cadillac,CT5 V,6.2,668.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Cadillac,CT5 V,6.2,668.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Cadillac,CT5 V AWD,3.0,335.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Cadillac,XT4 FWD,2.0,235.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,Chevrolet,CAMARO,3.6,335.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,Chevrolet,CAMARO,3.6,335.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,Chevrolet,CAMARO,6.2,650.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Chevrolet,CAMARO,6.2,650.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Chevrolet,CAMARO,6.2,650.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Chevrolet,CAMARO,6.2,650.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Chevrolet,CAMARO,6.2,455.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Chevrolet,CAMARO,6.2,455.0,8.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Chevrolet,CAMARO,3.6,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,Chevrolet,CAMARO,3.6,335.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,Chevrolet,CORVETTE,6.2,495.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Chevrolet,CORVETTE Z06,5.5,670.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Chevrolet,CORVETTE Z06 CARBON AERO,5.5,670.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,14,USA,EPA_2024
+2024,Chevrolet,EQUINOX FWD,1.5,175.0,4.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",28,USA,EPA_2024
+2024,Chevrolet,MALIBU,1.5,163.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Chevrolet,TRAILBLAZER FWD,1.2,137.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Chevrolet,TRAILBLAZER FWD,1.3,155.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Chevrolet,TRAX,1.2,137.0,3.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,GMC,TERRAIN FWD,1.5,175.0,4.0,Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,GENESIS,GV80 AWD,2.5,300.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,GENESIS,GV80 AWD,3.5,375.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,HYUNDAI,Kona AWD,1.6,190.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",26,USA,EPA_2024
+2024,HYUNDAI,Kona AWD,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",27,USA,EPA_2024
+2024,HYUNDAI,Kona AWD,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",28,USA,EPA_2024
+2024,HYUNDAI,Palisade AWD,3.8,291.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,HYUNDAI,Palisade FWD,3.8,291.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,HYUNDAI,Santa Cruz AWD,2.5,191.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,HYUNDAI,Santa Cruz AWD,2.5,281.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,HYUNDAI,Santa Cruz FWD,2.5,191.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,HYUNDAI,Santa Fe AWD,2.5,281.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,HYUNDAI,Santa Fe AWD XRT,2.5,281.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,HYUNDAI,Santa Fe FWD,2.5,281.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,HYUNDAI,Tucson AWD,2.5,188.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",25,USA,EPA_2024
+2024,HYUNDAI,Tucson AWD,2.5,188.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",25,USA,EPA_2024
+2024,GENESIS,G70 AWD,3.3,368.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,GENESIS,G70 AWD,2.5,300.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,GENESIS,G70 RWD,3.3,368.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,GENESIS,G70 RWD,2.5,300.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,GENESIS,G80 AWD,2.5,300.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,GENESIS,G80 AWD,3.5,375.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,GENESIS,G90 AWD,3.5,375.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,GENESIS,GV70 AWD,2.5,300.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,GENESIS,GV70 AWD,2.5,300.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,GENESIS,GV70 AWD,3.5,375.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,HYUNDAI,Elantra,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,HYUNDAI,Elantra,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,36,USA,EPA_2024
+2024,HYUNDAI,Elantra,1.6,195.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,HYUNDAI,Elantra N,2.0,280.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,HYUNDAI,Elantra N,2.0,280.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,HYUNDAI,Kona FWD,1.6,190.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",28,USA,EPA_2024
+2024,HYUNDAI,Kona FWD,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",31,USA,EPA_2024
+2024,HYUNDAI,Kona FWD,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",31,USA,EPA_2024
+2024,HYUNDAI,Sonata AWD,2.5,191.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,HYUNDAI,Sonata FWD,2.5,191.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,HYUNDAI,Sonata FWD,2.5,290.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,HYUNDAI,Tucson FWD,2.5,188.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",28,USA,EPA_2024
+2024,HYUNDAI,Venue,1.6,121.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,IAL,Grenadier Fieldmaster Edition,2.998,286.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,IAL,Grenadier Quartermaster,2.998,286.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",14,USA,EPA_2024
+2024,IAL,Grenadier Station Wagon,2.998,286.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",15,USA,EPA_2024
+2024,IAL,Grenadier Trialmaster Edition,2.998,286.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",14,USA,EPA_2024
+2024,Jaguar,E-PACE,2.0,249.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Jaguar,F-PACE,2.0,250.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Jaguar,F-PACE SVR,5.0,550.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,Land Rover,Defender 110,2.0,400.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Land Rover,Defender 110,5.0,525.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Land Rover,Defender 130,5.0,500.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Land Rover,Defender 90,2.0,400.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Land Rover,Defender 90,5.0,525.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Land Rover,Discovery,2.0,400.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Land Rover,Discovery Sport,2.0,249.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Land Rover,Range Rover Evoque,2.0,249.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Land Rover,Range Rover Velar,2.0,250.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,Jaguar,F-TYPE P450 AWD R-Dynamic Conv,5.0,450.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Jaguar,F-TYPE P450 AWD R-Dynamic Coupe,5.0,450.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Jaguar,F-TYPE P450 RWD Convertible,5.0,450.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,Jaguar,F-TYPE P450 RWD Coupe,5.0,450.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,Jaguar,F-TYPE R AWD Convertible,5.0,575.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Jaguar,F-TYPE R AWD Coupe,5.0,575.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,18,USA,EPA_2024
+2024,Jaguar,XF P250,2.0,250.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Jaguar,XF P300 AWD,2.0,300.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,KIA,Carnival,3.5,290.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,KIA,Carnival,3.5,290.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,KIA,Seltos AWD,1.6,195.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",26,USA,EPA_2024
+2024,KIA,Seltos AWD,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",29,USA,EPA_2024
+2024,KIA,Sorento AWD,2.5,191.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,KIA,Sorento AWD,2.5,281.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,KIA,Sorento FWD,2.5,191.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,KIA,Sorento FWD,2.5,281.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,KIA,Sportage AWD,2.5,188.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",25,USA,EPA_2024
+2024,KIA,Sportage X-pro,2.5,188.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",26,USA,EPA_2024
+2024,KIA,Telluride AWD,3.8,291.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,KIA,Telluride FWD,3.8,291.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,KIA,Forte,1.6,201.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,KIA,Forte,1.6,201.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,KIA,Forte,2.0,147.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,KIA,Forte FE,2.0,147.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,KIA,K5,1.6,180.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,KIA,K5,2.5,290.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,KIA,K5 AWD,1.6,180.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,KIA,Seltos FWD,2.0,147.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",31,USA,EPA_2024
+2024,KIA,Soul,2.0,147.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,KIA,Soul Eco dynamics,2.0,147.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,KIA,Sportage FWD,2.5,188.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",28,USA,EPA_2024
+2024,KIA,Sportage FWD,2.5,188.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",28,USA,EPA_2024
+2024,MASERATI,Grecale Trofeo,3.0,523.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,MASERATI,Levante GT,3.0,345.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,MASERATI,Levante Modena,3.0,424.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,MASERATI,Levante Trofeo,3.8,572.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Levante Trofeo,3.8,572.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Ghibli Modena AWD,3.0,424.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,MASERATI,Ghibli Trofeo,3.8,572.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Ghibli Trofeo,3.8,572.0,8.0,Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,MASERATI,Grancabrio Trofeo,3.0,542.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,MASERATI,Granturismo Modena,3.0,483.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,MASERATI,Granturismo Trofeo,3.0,542.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,MASERATI,MC20,3.0,621.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,MASERATI,MC20 Spyder,3.0,621.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,MASERATI,Quattroporte Modena AWD,3.0,424.0,6.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,MAZDA,CX-30 4WD,2.5,191.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,MAZDA,CX-30 4WD,2.5,227.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,MAZDA,CX-5 4WD,2.5,187.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,MAZDA,CX-5 4WD,2.5,187.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",28,USA,EPA_2024
+2024,MAZDA,CX-5 4WD,2.5,227.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,MAZDA,MAZDA CX-50 4WD,2.5,187.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,MAZDA,MAZDA CX-50 4WD,2.5,227.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,MAZDA,MAZDA3 4-Door 2WD,2.5,191.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,MAZDA,MAZDA3 4-Door 4WD,2.5,191.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,MAZDA,MAZDA3 4-Door 4WD,2.5,227.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,MAZDA,MAZDA3 5-Door 2WD,2.5,191.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,MAZDA,MAZDA3 5-Door 2WD,2.5,191.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,MAZDA,MAZDA3 5-Door 4WD,2.5,191.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,MAZDA,MAZDA3 5-Door 4WD,2.5,227.0,4.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,MAZDA,MX-5,2.0,181.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,MAZDA,MX-5,2.0,181.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,McLaren,750S Coupe,4.0,740.0,8.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,McLaren,750S Spider,4.0,740.0,8.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,17,USA,EPA_2024
+2024,MBX,AMG G 63,3.982,577.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",14,USA,EPA_2024
+2024,MBX,AMG G 63 4x4 Squared,3.982,577.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",11,USA,EPA_2024
+2024,MBX,G 550,3.982,416.0,8.0,Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",14,USA,EPA_2024
+2024,MBX,AMG CLA 45 S 4MATIC,1.991,416.0,4.0,Automated Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,23,USA,EPA_2024
+2024,MBX,AMG GT 55 4MATIC+ (coupe),3.982,469.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,MBX,AMG GT 63 4MATIC+,3.982,577.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,MBX,AMG GT 63 4MATIC+ (coupe),3.982,577.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,MBX,AMG SL 55 4MATIC+,3.982,469.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,MBX,AMG SL 63 4MATIC+,3.982,577.0,8.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,MBX,Maybach S 680 4Matic,5.98,621.0,12.0,Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,MTX,ECLIPSE CROSS 4WD,1.5,152.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",26,USA,EPA_2024
+2024,MTX,ECLIPSE CROSS ES 4WD,1.5,152.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",27,USA,EPA_2024
+2024,MTX,Outlander Sport 4WD,2.0,148.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",26,USA,EPA_2024
+2024,MTX,Outlander Sport 4WD,2.4,168.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",25,USA,EPA_2024
+2024,MITSUBISHI,Outlander 2WD,2.5,181.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,MITSUBISHI,Outlander 4WD,2.5,181.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,MTX,ECLIPSE CROSS 2WD,1.5,152.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",27,USA,EPA_2024
+2024,MTX,MIRAGE,1.2,78.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,39,USA,EPA_2024
+2024,MTX,MIRAGE,1.2,78.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,39,USA,EPA_2024
+2024,MTX,MIRAGE G4,1.2,78.0,3.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,37,USA,EPA_2024
+2024,MTX,Outlander Sport 2WD,2.0,148.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",27,USA,EPA_2024
+2024,INFINITI,QX50 AWD,2.0,268.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,INFINITI,QX50 AWD,2.0,268.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,INFINITI,QX55 AWD,2.0,268.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,INFINITI,QX55 AWD,2.0,268.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,INFINITI,QX60 AWD,3.5,295.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,INFINITI,QX60 FWD,3.5,295.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,INFINITI,QX80 2WD,5.6,400.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,INFINITI,QX80 4WD,5.6,400.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,NISSAN,ARMADA 2WD,5.6,400.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,NISSAN,ARMADA 4WD,5.6,400.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,NISSAN,ARMADA 4WD,5.6,400.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,NISSAN,FRONTIER 2WD,3.8,310.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,NISSAN,FRONTIER 2WD,3.8,310.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,NISSAN,FRONTIER 4WD,3.8,310.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,NISSAN,FRONTIER 4WD PRO-4X,3.8,310.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,NISSAN,PATHFINDER 2WD,3.5,284.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,NISSAN,PATHFINDER 4WD,3.5,284.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,NISSAN,PATHFINDER 4WD PLATINUM,3.5,284.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,NISSAN,PATHFINDER 4WD ROCK CREEK,3.5,295.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,NISSAN,ROGUE AWD,1.5,201.0,3.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",33,USA,EPA_2024
+2024,NISSAN,ROGUE AWD SL/PLATINUM,1.5,201.0,3.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",32,USA,EPA_2024
+2024,NISSAN,TITAN 2WD,5.6,400.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,NISSAN,TITAN 4WD,5.6,400.0,8.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,NISSAN,TITAN 4WD PRO-4X,5.6,400.0,8.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,INFINITI,Q50,3.0,300.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,INFINITI,Q50 AWD,3.0,300.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,INFINITI,Q50 AWD RED SPORT,3.0,400.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,INFINITI,Q50 RED SPORT,3.0,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,INFINITI,QX50,2.0,268.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,NISSAN,ALTIMA,2.5,188.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,NISSAN,ALTIMA AWD,2.5,182.0,4.0,Continuously Variable,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,NISSAN,ALTIMA SL/SR,2.5,188.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,NISSAN,ALTIMA SR,2.0,239.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,NISSAN,GT-R,3.8,565.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,NISSAN,KICKS,1.6,122.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,NISSAN,MURANO AWD,3.5,260.0,6.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,NISSAN,MURANO FWD,3.5,260.0,6.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,NISSAN,ROGUE FWD,1.5,201.0,3.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",34,USA,EPA_2024
+2024,NISSAN,ROGUE FWD,1.5,201.0,3.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",34,USA,EPA_2024
+2024,NISSAN,ROGUE FWD SL/PLATINUM,1.5,201.0,3.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",34,USA,EPA_2024
+2024,NISSAN,SENTRA,2.0,149.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,36,USA,EPA_2024
+2024,NISSAN,SENTRA,2.0,149.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,36,USA,EPA_2024
+2024,NISSAN,SENTRA SR,2.0,149.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,NISSAN,SENTRA SR,2.0,149.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,NISSAN,VERSA,1.6,122.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,35,USA,EPA_2024
+2024,NISSAN,VERSA,1.6,122.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,NISSAN,Z,3.0,400.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,NISSAN,Z,3.0,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,23,USA,EPA_2024
+2024,NISSAN,Z NISMO,3.0,420.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,CERT,Pagani Huayra Roaster BC,6.0,791.0,12.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,13,USA,EPA_2024
+2024,CERT,Pagani Imola,6.0,791.0,12.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,13,USA,EPA_2024
+2024,Pagani,Pagani Utopia,6.0,864.0,12.0,Automated Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Subaru,ASCENT AWD,2.4,260.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Subaru,ASCENT LIMITED/TOURING/ONYX EDITION AWD,2.4,260.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Subaru,CROSSTREK AWD,2.0,152.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Subaru,CROSSTREK AWD,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Subaru,CROSSTREK WILDERNESS AWD,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Subaru,FORESTER AWD,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Subaru,FORESTER AWD,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Subaru,FORESTER WILDERNESS AWD,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Subaru,OUTBACK AWD,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,Subaru,OUTBACK AWD,2.4,260.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,Subaru,OUTBACK WILDERNESS AWD,2.4,260.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,Subaru,BRZ,2.4,228.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Subaru,BRZ,2.4,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,25,USA,EPA_2024
+2024,Subaru,IMPREZA,2.0,152.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,Subaru,IMPREZA,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,Subaru,LEGACY,2.5,182.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,Subaru,LEGACY,2.4,260.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Subaru,WRX,2.4,271.0,4.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,Subaru,WRX,2.4,271.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,LEXUS,GX 550,3.445,349.0,6.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,LEXUS,LX 600,3.445,409.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,LEXUS,NX 250 AWD,2.487,203.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",28,USA,EPA_2024
+2024,LEXUS,NX 350 AWD,2.393,275.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,LEXUS,RX 350 AWD,2.393,275.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,LEXUS,TX 350,2.393,275.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,LEXUS,TX 350,2.393,275.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,LEXUS,TX 350 AWD,2.393,275.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,4RUNNER 2WD,3.956,270.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,TOYOTA,4RUNNER 4WD,3.956,270.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,TOYOTA,4RUNNER 4WD,3.956,270.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,TOYOTA,COROLLA CROSS AWD,1.987,169.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",31,USA,EPA_2024
+2024,TOYOTA,GRAND HIGHLANDER AWD LE/XLE,2.393,265.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,GRAND HIGHLANDER AWD LIMITED/PLATINUM,2.393,265.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,GRAND HIGHLANDER LE/XLE,2.393,265.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,TOYOTA,GRAND HIGHLANDER LIMITED,2.393,265.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,TOYOTA,HIGHLANDER,2.393,265.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,TOYOTA,HIGHLANDER,2.393,265.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,TOYOTA,HIGHLANDER AWD,2.393,265.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,TOYOTA,RAV4 AWD,2.487,203.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,TOYOTA,RAV4 AWD,2.487,203.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,TOYOTA,RAV4 AWD LE,2.487,203.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,30,USA,EPA_2024
+2024,TOYOTA,RAV4 AWD TRD OFFROAD,2.487,203.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,28,USA,EPA_2024
+2024,TOYOTA,TACOMA 2WD,2.393,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,TACOMA 2WD,2.393,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,TACOMA 4WD,2.393,228.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA 4WD,2.393,228.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA 4WD MT,2.393,270.0,4.0,Manual,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/OFFROAD/LIMITED 4WD,2.393,278.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/OFFROAD/LIMITED 4WD,2.393,278.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/OFFROAD/LIMITED 4WD,2.393,278.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/OFFROAD/LIMITED 4WD,2.393,278.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/OFFROAD/LIMITED 4WD,2.393,278.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/OFFROAD/LIMITED 4WD,2.393,278.0,4.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/PRERUNNER 2WD,2.393,278.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/PRERUNNER 2WD,2.393,278.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/PRERUNNER 2WD,2.393,278.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,TACOMA SR5/SPORT/PRERUNNER 2WD,2.393,278.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,TOYOTA,TUNDRA 2WD,3.445,358.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,TOYOTA,TUNDRA 2WD,3.445,358.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,TOYOTA,TUNDRA 2WD,3.445,389.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,TOYOTA,TUNDRA 2WD,3.445,389.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,TOYOTA,TUNDRA 4WD,3.445,358.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,TOYOTA,TUNDRA 4WD,3.445,389.0,6.0,Semi-Automatic,Part-time 4-Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",19,USA,EPA_2024
+2024,Toyota,Supra 2.0,2.0,255.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Toyota,Supra 3.0,3.0,382.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,Toyota,Supra 3.0,3.0,382.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,LEXUS,ES 250 AWD,2.487,202.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,LEXUS,ES 350,3.456,301.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,LEXUS,ES 350 F SPORT,3.456,301.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,LEXUS,IS 300,1.998,241.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,25,USA,EPA_2024
+2024,LEXUS,IS 300 AWD,3.456,260.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,LEXUS,IS 350,3.456,311.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,23,USA,EPA_2024
+2024,LEXUS,IS 350 AWD,3.456,311.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,LEXUS,IS 500,4.969,472.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,LEXUS,LC 500,4.969,471.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,LEXUS,LC 500 CONVERTIBLE,4.969,471.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,18,USA,EPA_2024
+2024,LEXUS,LS 500,3.445,416.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,LEXUS,LS 500 AWD,3.445,416.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,LEXUS,NX 250,2.487,203.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",28,USA,EPA_2024
+2024,LEXUS,NX 350 AWD F SPORT,2.393,275.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,LEXUS,RC 300,1.998,241.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,25,USA,EPA_2024
+2024,LEXUS,RC 300 AWD,3.456,260.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,LEXUS,RC 350,3.456,311.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,23,USA,EPA_2024
+2024,LEXUS,RC 350 AWD,3.456,311.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,LEXUS,RC F,4.969,472.0,8.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,LEXUS,RX 350,2.393,275.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,TOYOTA,CAMRY,3.456,301.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,TOYOTA,CAMRY AWD LE/SE,2.487,202.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,TOYOTA,CAMRY AWD LE/SE,2.487,202.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,TOYOTA,CAMRY AWD XLE/XSE,2.487,202.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,29,USA,EPA_2024
+2024,TOYOTA,CAMRY LE/SE,2.487,203.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,TOYOTA,CAMRY LE/SE,2.487,203.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,TOYOTA,CAMRY TRD,3.456,301.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,TOYOTA,CAMRY XLE/XSE,2.487,203.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,32,USA,EPA_2024
+2024,TOYOTA,CAMRY XSE,3.456,301.0,6.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,26,USA,EPA_2024
+2024,TOYOTA,COROLLA,1.987,169.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,36,USA,EPA_2024
+2024,TOYOTA,COROLLA,1.987,169.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,TOYOTA,COROLLA,1.987,169.0,4.0,Continuously Variable,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,TOYOTA,COROLLA CROSS,1.987,169.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",32,USA,EPA_2024
+2024,TOYOTA,COROLLA HATCHBACK,1.987,169.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,36,USA,EPA_2024
+2024,TOYOTA,COROLLA HATCHBACK XSE,1.987,169.0,4.0,Selectable Continuously Variable (e.g. CVT with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,TOYOTA,GR COROLLA,1.618,300.0,3.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,TOYOTA,GR86,2.4,228.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,TOYOTA,GR86,2.4,228.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,TOYOTA,RAV4,2.487,203.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT1 (LVW-3750, GVW 0-6000)",30,USA,EPA_2024
+2024,Porsche,Cayenne,3.0,348.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Porsche,Cayenne Coupe,3.0,348.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Porsche,Cayenne S,4.0,468.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Porsche,Cayenne S Coupe,4.0,468.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",18,USA,EPA_2024
+2024,Porsche,Cayenne Turbo GT,4.0,650.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Porsche,Macan,2.0,261.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Porsche,Macan GTS,2.9,434.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Porsche,Macan S,2.9,375.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",20,USA,EPA_2024
+2024,Porsche,Macan T,2.0,261.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Audi,Q3 quattro,2.0,184.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,Audi,Q3 S line quattro,2.0,228.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Audi,Q7 quattro,2.0,261.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT3 (ALVW 3751-5750, LVW 0-3750, GVW > 6000)",21,USA,EPA_2024
+2024,Audi,SQ5,3.0,349.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,Audi,SQ5 Sportback,3.0,349.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,Audi,SQ7,4.0,500.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Audi,SQ7,4.0,500.0,8.0,Semi-Automatic,4-Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Audi,SQ8,4.0,500.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Audi,SQ8,4.0,500.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",17,USA,EPA_2024
+2024,Bentley,Bentayga,4.0,542.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Bentley,Bentayga EWB,4.0,542.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Lamborghini,Urus S,4.0,591.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Volkswagen,Atlas,2.0,269.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Volkswagen,Atlas 4Motion Peak Edition,2.0,269.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",20,USA,EPA_2024
+2024,Volkswagen,Atlas Cross Sport 4Motion,2.0,269.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Volkswagen,Atlas SE 4Motion,2.0,269.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Volkswagen,Atlas SE 4Motion,2.0,269.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",22,USA,EPA_2024
+2024,Volkswagen,Atlas SEL 4Motion,2.0,269.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",21,USA,EPA_2024
+2024,Volkswagen,Taos 4Motion,1.5,158.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Volkswagen,Taos 4Motion,1.5,158.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Volkswagen,Tiguan,2.0,184.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",26,USA,EPA_2024
+2024,Volkswagen,Tiguan 4Motion,2.0,184.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",25,USA,EPA_2024
+2024,Volkswagen,Tiguan R-Line 4Motion,2.0,184.0,4.0,Semi-Automatic,All Wheel Drive,Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",24,USA,EPA_2024
+2024,Volkswagen,Tiguan S,2.0,184.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",27,USA,EPA_2024
+2024,Porsche,718 Boxster,2.0,300.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Porsche,718 Boxster,2.0,300.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,Porsche,718 Boxster GTS 4.0,4.0,414.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,718 Boxster GTS 4.0,4.0,414.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,718 Boxster S,2.5,350.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,718 Boxster S,2.5,350.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Porsche,718 Cayman,2.0,300.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Porsche,718 Cayman,2.0,300.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,24,USA,EPA_2024
+2024,Porsche,718 Cayman GTS 4.0,4.0,414.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,718 Cayman GTS 4.0,4.0,414.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,718 Cayman S,2.5,350.0,4.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,718 Cayman S,2.5,350.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Porsche,718 GT4 RS,4.0,493.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,718 Spyder RS,4.0,493.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,911 Carrera,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera 4,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera 4 Cabriolet,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera 4 GTS,3.0,473.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera 4 GTS,3.0,473.0,6.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera 4 GTS Cabriolet,3.0,473.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,911 Carrera 4 GTS Cabriolet,3.0,473.0,6.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,911 Carrera 4S,3.0,443.0,6.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera 4S,3.0,443.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera 4S Cabriolet,3.0,443.0,6.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera 4S Cabriolet,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera Cabriolet,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera GTS,3.0,473.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera GTS,3.0,473.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera GTS Cabriolet,3.0,473.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera GTS Cabriolet,3.0,473.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera S,3.0,443.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera S,3.0,443.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera S Cabriolet,3.0,443.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera S Cabriolet,3.0,443.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Carrera T,3.0,379.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Carrera T,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Dakar,3.0,473.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,911 GT3,4.0,502.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,911 GT3,4.0,502.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Porsche,911 GT3 RS,4.0,518.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,911 GT3 Touring,4.0,502.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,911 GT3 Touring,4.0,502.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Porsche,911 S/T,4.0,518.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Porsche,911 Targa 4,3.0,379.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Targa 4 GTS,3.0,473.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,911 Targa 4 GTS,3.0,473.0,6.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,19,USA,EPA_2024
+2024,Porsche,911 Targa 4S,3.0,443.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,911 Targa 4S,3.0,443.0,6.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,20,USA,EPA_2024
+2024,Porsche,911 Turbo,3.745,572.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,Porsche,911 Turbo Cabriolet,3.745,572.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,911 Turbo S,3.745,640.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,Porsche,911 Turbo S Cabriolet,3.745,640.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Porsche,Panamera,2.9,348.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,21,USA,EPA_2024
+2024,Porsche,Panamera 4,2.9,348.0,6.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,22,USA,EPA_2024
+2024,Audi,RS 3,2.5,401.0,5.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,Audi,RS 5 Coupe,2.9,444.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,Audi,RS 5 Sportback,2.9,444.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,Audi,RS 5 Sportback,2.9,444.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,20,USA,EPA_2024
+2024,Audi,S4,3.0,349.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Audi,S5 Cabriolet,3.0,349.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,22,USA,EPA_2024
+2024,Audi,S5 Coupe,3.0,349.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024
+2024,Audi,S5 Sportback,3.0,349.0,6.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,Bentley,Continental GT,6.0,650.0,12.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,15,USA,EPA_2024
+2024,Bentley,Continental GT,4.0,542.0,8.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,Bentley,Continental GTC,6.0,650.0,12.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,14,USA,EPA_2024
+2024,Bentley,Continental GTC,4.0,542.0,8.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,16,USA,EPA_2024
+2024,Bentley,Flying Spur,6.0,626.0,12.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,15,USA,EPA_2024
+2024,Bentley,Flying Spur,4.0,542.0,8.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,17,USA,EPA_2024
+2024,Bugatti,Chiron Super Sport,8.0,1600.0,16.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,9,USA,EPA_2024
+2024,Lamborghini,Huracan Coupe 2WD,5.2,630.0,10.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Lamborghini,Huracan Coupe 2WD,5.2,630.0,10.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Rear",Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Lamborghini,Huracan Spyder,5.2,630.0,10.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Lamborghini,Huracan Sterrato,5.2,602.0,10.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Required),LDV/Passenger Car,15,USA,EPA_2024
+2024,Lamborghini,Urus Performante,4.0,591.0,8.0,Semi-Automatic,All Wheel Drive,Gasoline (Premium Unleaded Recommended),"LDT4 (ALVW > 5750, LVW 0-3750, GVW > 6000)",16,USA,EPA_2024
+2024,Volkswagen,Atlas Cross Sport,2.0,269.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",23,USA,EPA_2024
+2024,Volkswagen,GLI,2.0,228.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",30,USA,EPA_2024
+2024,Volkswagen,GLI,2.0,228.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),"LDT2 (LVW 3751-5750, GVW 0-6000)",28,USA,EPA_2024
+2024,Volkswagen,Golf R,2.0,315.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,25,USA,EPA_2024
+2024,Volkswagen,Golf R,2.0,315.0,4.0,Manual,All Wheel Drive,Gasoline (Premium Unleaded Recommended),LDV/Passenger Car,23,USA,EPA_2024
+2024,Volkswagen,GTI,2.0,241.0,4.0,Automated Manual- Selectable (e.g. Automated Manual with paddles),"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Volkswagen,GTI,2.0,241.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,27,USA,EPA_2024
+2024,Volkswagen,Jetta,1.5,158.0,4.0,Manual,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,Volkswagen,Jetta,1.5,158.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,34,USA,EPA_2024
+2024,Volkswagen,Jetta Sport/SE/SEL,1.5,158.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,33,USA,EPA_2024
+2024,Volkswagen,Taos,1.5,158.0,4.0,Semi-Automatic,"2-Wheel Drive, Front",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,31,USA,EPA_2024
+2024,Lotus,Emira,3.5,400.0,6.0,Manual,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,19,USA,EPA_2024
+2024,Lotus,Emira,3.5,400.0,6.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,21,USA,EPA_2024
+2024,Lotus,Emira,2.0,400.0,4.0,Semi-Automatic,"2-Wheel Drive, Rear",Gasoline (Regular Unleaded Recommended),LDV/Passenger Car,24,USA,EPA_2024

@@ -1,0 +1,869 @@
+Model,Fuel type,Transmission,Engine size (CC),Max power (BHP),Seats,Records,Year_Count,First_Year,Last_Year,Mean_Mileage
+Audi A3 35 TDI Premium Plus,Diesel,Automatic,1968.0,143.0,5.0,2,2,2017,2018,20.38
+Audi A4 35 TDI Premium Plus,Diesel,Automatic,1968.0,187.74,5.0,4,3,2015,2018,18.25
+Audi Q3 2.0 TDI Quattro Premium Plus,Diesel,Automatic,1968.0,174.33,5.0,3,3,2014,2017,15.729999999999999
+Audi Q7 3.0 TDI Quattro,Diesel,Automatic,2967.0,241.4,7.0,4,3,2009,2014,12.07
+BMW 3 Series 320d Highline,Diesel,Automatic,1995.0,181.0,5.0,2,2,2009,2012,16.07
+BMW 3 Series 320d Sedan,Diesel,Automatic,1995.0,181.0,5.0,2,2,2007,2011,16.07
+BMW 5 Series 520d Luxury Line,Diesel,Automatic,1995.0,190.0,5.0,3,2,2016,2019,18.12
+BMW 5 Series 520d Sport Line,Diesel,Automatic,1995.0,187.74,5.0,4,2,2009,2018,22.48
+BMW 7 Series 730Ld,Diesel,Automatic,2993.0,258.0,5.0,2,2,2007,2010,14.49
+BMW X1 sDrive20d M Sport,Diesel,Automatic,1998.0,190.0,5.0,3,3,2011,2018,19.62
+Chevrolet Aveo U-VA 1.2,Petrol,Manual,1150.0,76.0,5.0,2,2,2007,2010,14.7
+Chevrolet Aveo U-VA 1.2 LS,Petrol,Manual,1150.0,74.9,5.0,4,3,2007,2010,15.26
+Chevrolet Beat Diesel,Diesel,Manual,936.0,57.6,5.0,6,3,2011,2013,25.44
+Chevrolet Beat Diesel LS,Diesel,Manual,936.0,56.3,5.0,2,2,2014,2016,25.44
+Chevrolet Beat Diesel LS,Diesel,Manual,936.0,57.6,5.0,4,2,2012,2013,25.44
+Chevrolet Beat Diesel LT,Diesel,Manual,936.0,56.3,5.0,6,3,2012,2015,25.44
+Chevrolet Beat Diesel LT,Diesel,Manual,936.0,57.6,5.0,13,3,2011,2013,25.44
+Chevrolet Beat Diesel LT Option,Diesel,Manual,936.0,56.3,5.0,2,2,2014,2016,25.44
+Chevrolet Beat LS,Petrol,Manual,1199.0,79.4,5.0,8,4,2010,2013,18.6
+Chevrolet Beat LT,Petrol,Manual,1199.0,76.8,5.0,6,4,2014,2017,18.46666666666667
+Chevrolet Beat LT,Petrol,Manual,1199.0,79.4,5.0,12,3,2010,2012,18.6
+Chevrolet Captiva LT,Diesel,Manual,1991.0,147.9,7.0,3,3,2008,2011,11.5
+Chevrolet Cruze LTZ,Diesel,Manual,1991.0,147.9,5.0,7,2,2010,2011,18.3
+Chevrolet Cruze LTZ AT,Diesel,Automatic,1998.0,163.7,5.0,2,2,2015,2016,14.81
+Chevrolet Enjoy TCDi LS 8 Seater,Diesel,Manual,1248.0,73.8,8.0,4,2,2014,2015,18.2
+Chevrolet Enjoy TCDi LT 7 Seater,Diesel,Manual,1248.0,73.8,7.0,3,2,2013,2014,18.2
+Chevrolet Enjoy TCDi LTZ 7 Seater,Diesel,Manual,1248.0,73.8,7.0,5,2,2013,2014,18.2
+Chevrolet Optra Magnum 1.6 LT Petrol,Petrol,Manual,1598.0,102.5,5.0,2,2,2009,2010,12.9
+Chevrolet Optra Magnum 2.0 LS,Diesel,Manual,1991.0,123.7,5.0,4,2,2007,2011,16.52
+Chevrolet Optra Magnum 2.0 LT,Diesel,Manual,1991.0,123.7,5.0,3,3,2008,2012,16.52
+Chevrolet Sail 1.2 LS ABS,Petrol,Manual,1199.0,82.4,5.0,7,3,2014,2016,18.2
+Chevrolet Sail 1.3 LS,Diesel,Manual,1248.0,74.0,5.0,2,2,2013,2016,22.1
+Chevrolet Sail LT ABS,Diesel,Manual,1248.0,74.0,5.0,2,2,2014,2015,22.1
+Chevrolet Spark 1.0,Petrol,Manual,995.0,62.0,5.0,4,3,2008,2010,18.0
+Chevrolet Spark 1.0 LS,Petrol,Manual,995.0,62.0,5.0,13,5,2007,2011,18.0
+Chevrolet Spark 1.0 LT,Petrol,Manual,995.0,62.0,5.0,10,5,2007,2012,18.0
+Chevrolet Spark 1.0 LT,Petrol,Manual,995.0,62.1,5.0,7,3,2011,2016,16.2
+Chevrolet Spark 1.0 PS,Petrol,Manual,995.0,63.0,5.0,3,3,2008,2011,16.0
+Chevrolet Tavera B1-10 seats BSII,Diesel,Manual,2499.0,80.0,10.0,2,2,2009,2010,14.8
+Chevrolet Tavera Neo 3 10 Seats BSIII,Diesel,Manual,2499.0,72.4,10.0,3,2,2014,2015,13.58
+Chevrolet Tavera Neo 3 9 Str BSIII,Diesel,Manual,2499.0,72.4,9.0,2,2,2014,2015,13.58
+Chevrolet Tavera Neo 3 LS 10 Seats BSIII,Diesel,Manual,2499.0,72.4,10.0,3,3,2013,2016,13.58
+Chevrolet Tavera Neo 3 LS 9 Str BSIII,Diesel,Manual,2499.0,72.4,9.0,2,2,2009,2015,13.58
+Chevrolet Tavera Neo 3 LT 9 Seats BSIII,Diesel,Manual,2499.0,72.4,9.0,4,3,2013,2016,13.58
+Daewoo Matiz SD,Petrol,Manual,796.0,53.0,5.0,2,2,2000,2001,18.5
+Datsun GO Plus A,Petrol,Manual,1198.0,67.0,7.0,2,2,2015,2016,20.62
+Datsun GO Plus Anniversary Edition,Petrol,Manual,1198.0,67.0,7.0,3,2,2017,2018,20.62
+Datsun GO Plus T BSIV,Petrol,Manual,1198.0,67.0,7.0,2,2,2015,2016,19.44
+Datsun GO T BSIV,Petrol,Manual,1198.0,67.0,5.0,6,4,2014,2017,20.63
+Datsun GO T Option BSIV,Petrol,Manual,1198.0,67.0,5.0,4,3,2015,2018,20.63
+Datsun GO T Petrol,Petrol,Manual,1198.0,67.0,5.0,2,2,2018,2019,19.83
+Datsun RediGO 1.0 S,Petrol,Manual,999.0,67.0,5.0,7,3,2017,2020,22.5
+Datsun RediGO 1.0 T Option,Petrol,Manual,999.0,67.0,5.0,3,2,2017,2019,22.5
+Datsun RediGO S,Petrol,Manual,799.0,53.64,5.0,2,2,2017,2018,22.7
+Datsun RediGO T Option,Petrol,Manual,799.0,53.64,5.0,5,3,2016,2018,22.7
+Fiat Grande Punto 1.3 Dynamic (Diesel),Diesel,Manual,1248.0,75.0,5.0,3,3,2011,2013,20.3
+Fiat Grande Punto 1.3 Emotion (Diesel),Diesel,Manual,1248.0,75.0,5.0,4,2,2011,2013,20.3
+Fiat Grande Punto Active (Diesel),Diesel,Manual,1248.0,75.0,5.0,2,2,2012,2013,20.3
+Fiat Grande Punto Sport 90BHP,Diesel,Manual,1248.0,92.0,5.0,2,2,2012,2013,20.3
+Fiat Linea 1.3 Active,Diesel,Manual,1248.0,91.2,5.0,2,2,2010,2011,20.4
+Fiat Linea Emotion (Diesel),Diesel,Manual,1248.0,91.7,5.0,4,2,2010,2012,20.4
+Force One SX ABS 7 Seating,Diesel,Manual,2200.0,139.01,7.0,2,2,2014,2018,17.0
+Ford Aspire Titanium Diesel BSIV,Diesel,Manual,1498.0,99.23,5.0,2,2,2016,2017,26.1
+Ford Classic 1.4 Duratorq CLXI,Diesel,Manual,1399.0,67.0,5.0,3,2,2013,2014,19.68
+Ford Classic 1.6 Duratec Titanium,Petrol,Manual,1596.0,99.6,5.0,2,2,2013,2014,14.09
+Ford EcoSport 1.5 Diesel Titanium BSIV,Diesel,Manual,1498.0,98.96,5.0,12,3,2016,2019,23.0
+Ford EcoSport 1.5 Diesel Titanium Plus BSIV,Diesel,Manual,1498.0,98.96,5.0,13,3,2017,2019,23.0
+Ford EcoSport 1.5 Diesel Trend BSIV,Diesel,Manual,1498.0,98.96,5.0,2,2,2014,2019,23.0
+Ford EcoSport 1.5 Diesel Trend Plus BSIV,Diesel,Manual,1498.0,98.96,5.0,3,3,2017,2019,23.0
+Ford EcoSport 1.5 Petrol Titanium BSIV,Petrol,Manual,1497.0,121.31,5.0,2,2,2017,2019,17.0
+Ford EcoSport 1.5 TDCi Titanium BSIV,Diesel,Manual,1498.0,98.59,5.0,12,6,2013,2018,22.77
+Ford EcoSport 1.5 TDCi Titanium Plus BSIV,Diesel,Manual,1498.0,98.59,5.0,8,3,2013,2016,22.77
+Ford EcoSport 1.5 TDCi Trend Plus BSIV,Diesel,Manual,1498.0,98.59,5.0,3,2,2015,2017,22.77
+Ford EcoSport 1.5 Ti VCT MT Titanium BSIV,Petrol,Manual,1499.0,110.4,5.0,4,2,2013,2015,15.85
+Ford Ecosport 1.0 Ecoboost Titanium Optional,Petrol,Manual,999.0,123.37,5.0,2,2,2013,2014,18.88
+Ford Ecosport 1.5 DV5 MT Titanium,Diesel,Manual,1498.0,89.84,5.0,3,3,2014,2017,22.7
+Ford Ecosport 1.5 DV5 MT Titanium Optional,Diesel,Manual,1498.0,89.84,5.0,2,2,2014,2017,22.7
+Ford Ecosport 1.5 DV5 MT Trend,Diesel,Manual,1498.0,89.84,5.0,2,2,2016,2018,22.7
+Ford Ecosport 1.5 Diesel Titanium,Diesel,Manual,1498.0,98.96,5.0,4,4,2014,2019,21.7
+Ford Endeavour 2.5L 4X2,Diesel,Manual,2499.0,141.0,7.0,2,2,2011,2013,13.1
+Ford Endeavour 2.5L 4X2 MT,Diesel,Manual,2499.0,141.0,7.0,5,5,2004,2014,13.1
+Ford Endeavour 3.0L 4X4 AT,Diesel,Automatic,2953.0,153.86,7.0,2,2,2011,2015,11.4
+Ford Endeavour 3.2 Titanium AT 4X4,Diesel,Automatic,3198.0,197.0,7.0,4,2,2016,2018,10.91
+Ford Fiesta 1.4 Duratorq ZXI,Diesel,Manual,1399.0,68.0,5.0,2,2,2006,2007,17.8
+Ford Fiesta 1.4 SXi TDCi ABS,Diesel,Manual,1399.0,68.0,5.0,4,2,2008,2010,17.8
+Ford Fiesta 1.4 ZXi TDCi ABS,Diesel,Manual,1399.0,68.0,5.0,2,2,2008,2011,17.8
+Ford Fiesta 1.4 ZXi TDCi LE,Diesel,Manual,1399.0,68.0,5.0,2,2,2008,2010,17.8
+Ford Fiesta 1.5 TDCi Titanium,Diesel,Manual,1498.0,89.75,5.0,3,2,2014,2015,25.01
+Ford Fiesta Classic 1.4 Duratorq CLXI,Diesel,Manual,1399.0,67.0,5.0,9,2,2012,2014,17.8
+Ford Fiesta Classic 1.4 Duratorq LXI,Diesel,Manual,1388.0,67.0,5.0,3,3,2011,2013,18.6
+Ford Fiesta Classic 1.4 SXI Duratorq,Diesel,Manual,1399.0,67.0,5.0,2,2,2008,2009,17.8
+Ford Fiesta EXi 1.4 TDCi Ltd,Diesel,Manual,1399.0,68.0,5.0,6,2,2010,2011,17.8
+Ford Figo 1.2P Ambiente MT,Petrol,Manual,1196.0,86.8,5.0,2,2,2011,2017,18.16
+Ford Figo 1.2P Titanium MT,Petrol,Manual,1196.0,86.8,5.0,6,3,2016,2019,18.16
+Ford Figo 1.5D Base MT,Diesel,Manual,1498.0,99.0,5.0,2,2,2015,2017,25.83
+Ford Figo 1.5D Titanium MT,Diesel,Manual,1498.0,99.0,5.0,6,3,2015,2017,25.83
+Ford Figo 1.5D Trend MT,Diesel,Manual,1498.0,99.0,5.0,6,3,2015,2017,25.83
+Ford Figo 1.5P Titanium AT,Petrol,Automatic,1499.0,110.4,5.0,2,2,2015,2016,17.01
+Ford Figo Aspire 1.2 Ti-VCT Titanium,Petrol,Manual,1196.0,86.8,5.0,3,2,2017,2018,18.16
+Ford Figo Aspire 1.2 Ti-VCT Trend,Petrol,Manual,1196.0,86.8,5.0,4,2,2017,2018,18.16
+Ford Figo Aspire 1.5 TDCi Titanium,Diesel,Manual,1498.0,99.0,5.0,8,3,2015,2018,25.83
+Ford Figo Aspire 1.5 TDCi Trend,Diesel,Manual,1498.0,99.0,5.0,5,3,2015,2018,25.829999999999995
+Ford Figo Diesel EXI,Diesel,Manual,1399.0,68.0,5.0,13,3,2010,2012,20.0
+Ford Figo Diesel EXI,Diesel,Manual,1399.0,68.05,5.0,2,2,2014,2015,20.0
+Ford Figo Diesel EXI Option,Diesel,Manual,1399.0,68.0,5.0,3,3,2010,2012,18.5
+Ford Figo Diesel LXI,Diesel,Manual,1399.0,68.0,5.0,6,3,2010,2012,20.0
+Ford Figo Diesel Titanium,Diesel,Manual,1399.0,68.0,5.0,25,3,2010,2012,20.0
+Ford Figo Diesel Titanium,Diesel,Manual,1399.0,68.05,5.0,2,2,2012,2014,20.0
+Ford Figo Diesel ZXI,Diesel,Manual,1399.0,68.0,5.0,11,3,2010,2012,20.0
+Ford Figo Petrol EXI,Petrol,Manual,1196.0,70.0,5.0,5,3,2010,2012,15.6
+Ford Figo Petrol LXI,Petrol,Manual,1196.0,70.0,5.0,2,2,2010,2012,15.6
+Ford Figo Petrol Titanium,Petrol,Manual,1196.0,70.0,5.0,2,2,2010,2011,15.6
+Ford Freestyle Titanium Petrol BSIV,Petrol,Manual,1194.0,94.68,5.0,4,3,2018,2020,19.0
+Ford Ikon 1.6 Nxt,Petrol,Manual,1597.0,92.0,5.0,2,2,2004,2009,14.2
+Honda Accord V6 AT,Petrol,Automatic,2997.0,218.0,5.0,2,2,2004,2005,9.0
+Honda Amaze E i-Dtech,Diesel,Manual,1498.0,98.6,5.0,2,2,2014,2016,25.8
+Honda Amaze S Diesel,Diesel,Manual,1498.0,98.63,5.0,3,2,2013,2015,24.7
+Honda Amaze S i-DTEC,Diesel,Manual,1498.0,98.6,5.0,3,2,2016,2017,25.8
+Honda Amaze S i-Dtech,Diesel,Manual,1498.0,98.6,5.0,11,3,2013,2015,25.8
+Honda Amaze S i-VTEC,Petrol,Manual,1198.0,86.7,5.0,2,2,2018,2019,17.8
+Honda Amaze SX i-DTEC,Diesel,Manual,1498.0,98.6,5.0,2,2,2016,2017,25.8
+Honda Amaze V Petrol BSIV,Petrol,Manual,1199.0,88.76,5.0,2,2,2018,2019,19.5
+Honda Amaze VX Diesel BSIV,Diesel,Manual,1498.0,98.63,5.0,2,2,2018,2019,27.4
+Honda Amaze VX i-DTEC,Diesel,Manual,1498.0,98.6,5.0,10,5,2013,2018,25.8
+Honda Amaze i-VTEC Privilege Edition,Petrol,Manual,1198.0,86.7,5.0,3,2,2017,2018,17.8
+Honda BRV i-DTEC V MT,Diesel,Manual,1498.0,98.6,7.0,4,3,2016,2019,21.9
+Honda Brio 1.2 S MT,Petrol,Manual,1198.0,86.8,5.0,3,3,2012,2017,18.5
+Honda Brio 1.2 VX MT,Petrol,Manual,1198.0,86.8,5.0,5,4,2012,2017,18.5
+Honda Brio Exclusive Edition,Petrol,Manual,1198.0,86.8,5.0,2,2,2013,2014,19.4
+Honda Brio S MT,Petrol,Manual,1198.0,86.8,5.0,6,4,2012,2016,19.4
+Honda CR-V 2.4 4WD AT,Petrol,Automatic,2354.0,152.0,5.0,2,2,2004,2007,10.1
+Honda CR-V 2.4L 4WD AT,Petrol,Automatic,2354.0,158.8,5.0,2,2,2009,2012,11.1
+Honda City 1.3 EXI,Petrol,Manual,1343.0,90.0,5.0,3,2,2004,2005,13.0
+Honda City 1.5 E MT,Petrol,Manual,1497.0,118.0,5.0,3,3,2008,2011,17.0
+Honda City 1.5 EXI,Petrol,Manual,1493.0,100.0,5.0,3,2,2002,2005,13.0
+Honda City 1.5 S MT,Petrol,Manual,1497.0,118.0,5.0,7,4,2009,2017,17.0
+Honda City 1.5 V MT,Petrol,Manual,1497.0,118.0,5.0,6,4,2009,2013,17.0
+Honda City 2017-2020 EXi,Petrol,Manual,1497.0,78.0,5.0,7,3,2006,2008,17.7
+Honda City 2017-2020 GXi,Petrol,Manual,1497.0,78.0,5.0,19,3,2006,2008,17.7
+Honda City Corporate Edition,Petrol,Manual,1497.0,116.3,5.0,2,2,2012,2013,16.8
+Honda City S,Petrol,Manual,1497.0,116.4,5.0,2,2,2011,2012,16.8
+Honda City V AT,Petrol,Automatic,1497.0,116.3,5.0,3,2,2010,2017,15.6
+Honda City V MT,Petrol,Manual,1497.0,116.3,5.0,8,4,2009,2013,16.8
+Honda City i DTEC S,Diesel,Manual,1498.0,98.6,5.0,4,2,2014,2015,26.0
+Honda City i DTEC SV,Diesel,Manual,1498.0,98.6,5.0,5,2,2014,2015,26.0
+Honda City i DTEC V,Diesel,Manual,1498.0,98.6,5.0,6,2,2014,2015,26.0
+Honda City i DTEC VX,Diesel,Manual,1498.0,98.6,5.0,12,2,2014,2015,25.100000000000005
+Honda City i DTec SV,Diesel,Manual,1498.0,98.6,5.0,3,2,2016,2017,26.0
+Honda City i VTEC CVT VX,Petrol,Automatic,1497.0,117.3,5.0,3,3,2014,2017,18.0
+Honda City i VTEC SV,Petrol,Manual,1497.0,117.3,5.0,2,2,2015,2016,17.8
+Honda City i VTEC V,Petrol,Manual,1497.0,117.3,5.0,10,3,2015,2017,17.64
+Honda City i VTEC VX,Petrol,Manual,1497.0,117.3,5.0,8,5,2014,2018,17.55
+Honda City i VTEC VX Option,Petrol,Manual,1497.0,117.3,5.0,3,2,2015,2016,17.53333333333333
+Honda City i-DTEC VX,Diesel,Manual,1498.0,97.9,5.0,6,3,2017,2019,25.600000000000005
+Honda City i-VTEC CVT ZX,Petrol,Automatic,1497.0,117.6,5.0,3,2,2017,2019,18.0
+Honda City i-VTEC V,Petrol,Manual,1497.0,117.6,5.0,2,2,2011,2018,17.4
+Honda City i-VTEC VX,Petrol,Manual,1497.0,117.6,5.0,3,2,2017,2018,17.4
+Honda Civic 1.8 S MT,Petrol,Manual,1799.0,130.0,5.0,2,2,2006,2007,13.5
+Honda Civic 1.8 V AT,Petrol,Automatic,1799.0,130.0,5.0,3,2,2007,2009,12.9
+Honda Civic 1.8 V MT,Petrol,Manual,1799.0,130.0,5.0,4,2,2008,2009,13.5
+Honda Jazz 1.2 V i VTEC,Petrol,Manual,1199.0,88.7,5.0,4,3,2016,2018,18.7
+Honda Jazz 1.2 VX i VTEC,Petrol,Manual,1199.0,88.7,5.0,5,3,2015,2018,18.7
+Honda Jazz 1.5 S i DTEC,Diesel,Manual,1498.0,98.6,5.0,2,2,2017,2018,27.3
+Honda Jazz 1.5 V i DTEC,Diesel,Manual,1498.0,98.6,5.0,3,2,2015,2016,27.3
+Honda Jazz 1.5 VX i DTEC,Diesel,Manual,1498.0,98.6,5.0,2,2,2015,2016,27.3
+Honda Jazz V CVT,Petrol,Automatic,1199.0,88.7,5.0,2,2,2017,2018,18.2
+Honda Mobilio S i DTEC,Diesel,Manual,1498.0,98.6,7.0,2,2,2015,2016,24.2
+Honda WR-V i-DTEC VX,Diesel,Manual,1498.0,98.6,5.0,9,3,2017,2019,25.5
+Honda WR-V i-VTEC S,Petrol,Manual,1199.0,88.7,5.0,2,2,2017,2018,17.5
+Honda WR-V i-VTEC VX,Petrol,Manual,1199.0,88.7,5.0,7,3,2017,2019,17.5
+Hyundai Accent CRDi,Diesel,Manual,1493.0,82.0,5.0,4,2,2005,2006,13.1
+Hyundai Accent Executive,Petrol,Manual,1495.0,93.7,5.0,5,3,2011,2013,16.36
+Hyundai Accent GLE,Petrol,Manual,1495.0,94.0,5.0,8,6,2003,2009,13.2
+Hyundai Accent GLS,Petrol,Manual,1495.0,94.0,5.0,2,2,2002,2009,13.2
+Hyundai Accent GLS 1.6 ABS,Petrol,Manual,1599.0,94.0,5.0,3,3,2003,2006,14.4
+Hyundai Accent VIVA CRDi,Diesel,Manual,1493.0,82.0,5.0,2,2,2003,2004,13.1
+Hyundai Creta 1.4 CRDi S,Diesel,Manual,1396.0,88.7,5.0,6,4,2016,2019,21.38
+Hyundai Creta 1.4 CRDi S Plus,Diesel,Manual,1396.0,88.7,5.0,3,3,2016,2018,21.38
+Hyundai Creta 1.4 E Plus,Diesel,Manual,1396.0,88.7,5.0,3,2,2018,2019,22.100000000000005
+Hyundai Creta 1.4 EX Diesel,Diesel,Manual,1396.0,88.7,5.0,2,2,2019,2020,22.1
+Hyundai Creta 1.6 CRDi AT SX Plus,Diesel,Automatic,1582.0,126.2,5.0,7,5,2015,2020,17.01
+Hyundai Creta 1.6 CRDi Anniversary Edition,Diesel,Manual,1582.0,126.2,5.0,2,2,2015,2016,19.67
+Hyundai Creta 1.6 CRDi SX,Diesel,Manual,1582.0,126.2,5.0,16,4,2015,2018,19.67
+Hyundai Creta 1.6 CRDi SX Option,Diesel,Manual,1582.0,126.2,5.0,11,3,2015,2017,19.67
+Hyundai Creta 1.6 CRDi SX Plus,Diesel,Manual,1582.0,126.2,5.0,5,3,2015,2017,19.67
+Hyundai Creta 1.6 CRDi SX Plus Dual Tone,Diesel,Manual,1582.0,126.2,5.0,2,2,2015,2017,19.67
+Hyundai Creta 1.6 SX Automatic,Petrol,Automatic,1591.0,121.3,5.0,3,2,2016,2018,14.800000000000002
+Hyundai Creta 1.6 SX Option,Petrol,Manual,1591.0,121.3,5.0,2,2,2018,2019,15.8
+Hyundai Creta 1.6 VTVT E Plus,Petrol,Manual,1591.0,121.3,5.0,2,2,2016,2017,15.29
+Hyundai EON 1.0 Era Plus,Petrol,Manual,998.0,68.05,5.0,8,3,2016,2018,20.3
+Hyundai EON 1.0 Kappa Magna Plus,Petrol,Manual,998.0,68.05,5.0,2,2,2014,2015,20.3
+Hyundai EON D Lite,Petrol,Manual,814.0,55.2,5.0,3,2,2012,2013,21.1
+Hyundai EON D Lite Plus,Petrol,Manual,814.0,55.2,5.0,10,5,2012,2017,21.1
+Hyundai EON Era,Petrol,Manual,814.0,55.2,5.0,7,4,2011,2014,21.1
+Hyundai EON Era Plus,Petrol,Manual,814.0,55.2,5.0,44,8,2011,2018,21.1
+Hyundai EON Magna Plus,Petrol,Manual,814.0,55.2,5.0,30,7,2012,2018,21.1
+Hyundai EON Sportz,Petrol,Manual,814.0,55.2,5.0,11,6,2011,2018,21.1
+Hyundai Elantra SX,Petrol,Manual,1797.0,147.5,5.0,3,2,2012,2013,16.3
+Hyundai Elite i20 Asta Option Diesel,Diesel,Manual,1396.0,88.76,5.0,3,2,2018,2019,22.540000000000003
+Hyundai Elite i20 Diesel Sportz,Diesel,Manual,1396.0,88.76,5.0,2,2,2018,2019,22.54
+Hyundai Elite i20 Petrol Asta,Petrol,Manual,1197.0,81.86,5.0,2,2,2014,2019,18.6
+Hyundai Elite i20 Petrol Asta Option,Petrol,Manual,1197.0,81.86,5.0,3,2,2018,2019,18.6
+Hyundai Elite i20 Petrol Sportz,Petrol,Manual,1197.0,81.86,5.0,2,2,2018,2019,18.6
+Hyundai Elite i20 Sportz Plus BSIV,Petrol,Manual,1197.0,81.86,5.0,3,2,2019,2020,18.6
+Hyundai Elite i20 Sportz Plus Diesel,Diesel,Manual,1396.0,88.76,5.0,2,2,2018,2019,22.54
+Hyundai Getz 1.5 CRDi GVS,Diesel,Manual,1493.0,110.0,5.0,2,2,2008,2009,17.1
+Hyundai Getz GLX,Petrol,Manual,1341.0,83.0,5.0,2,2,2005,2007,15.3
+Hyundai Grand i10 1.2 CRDi Asta,Diesel,Manual,1186.0,73.97,5.0,7,3,2017,2019,24.0
+Hyundai Grand i10 1.2 CRDi Sportz,Diesel,Manual,1186.0,73.97,5.0,6,2,2017,2018,24.0
+Hyundai Grand i10 1.2 CRDi Sportz Option,Diesel,Manual,1186.0,73.97,5.0,3,2,2017,2018,24.0
+Hyundai Grand i10 1.2 Kappa Asta,Petrol,Manual,1197.0,81.86,5.0,5,3,2013,2018,18.9
+Hyundai Grand i10 1.2 Kappa Magna AT,Petrol,Automatic,1197.0,81.86,5.0,7,4,2016,2019,18.9
+Hyundai Grand i10 1.2 Kappa Magna BSIV,Petrol,Manual,1197.0,81.86,5.0,6,2,2017,2018,18.9
+Hyundai Grand i10 1.2 Kappa Sportz AT,Petrol,Automatic,1197.0,81.86,5.0,2,2,2017,2018,18.9
+Hyundai Grand i10 1.2 Kappa Sportz BSIV,Petrol,Manual,1197.0,81.86,5.0,16,3,2017,2019,18.9
+Hyundai Grand i10 1.2 Kappa Sportz Dual Tone,Petrol,Manual,1197.0,81.86,5.0,4,3,2017,2019,18.9
+Hyundai Grand i10 1.2 Kappa Sportz Option,Petrol,Manual,1197.0,81.86,5.0,5,2,2017,2018,18.9
+Hyundai Grand i10 Asta,Petrol,Manual,1197.0,82.0,5.0,7,3,2014,2016,18.9
+Hyundai Grand i10 Asta Option,Petrol,Manual,1197.0,82.0,5.0,4,3,2014,2017,18.9
+Hyundai Grand i10 CRDi Asta Option,Diesel,Manual,1120.0,70.0,5.0,2,2,2013,2014,24.0
+Hyundai Grand i10 CRDi Magna,Diesel,Manual,1120.0,70.0,5.0,6,3,2014,2016,24.0
+Hyundai Grand i10 CRDi Sportz,Diesel,Manual,1120.0,70.0,5.0,12,3,2014,2016,24.0
+Hyundai Grand i10 Magna,Petrol,Manual,1197.0,82.0,5.0,15,5,2013,2017,18.9
+Hyundai Grand i10 Nios Sportz,Petrol,Manual,1197.0,81.86,5.0,2,2,2019,2020,20.7
+Hyundai Grand i10 SportZ Edition,Petrol,Manual,1197.0,81.86,5.0,3,2,2014,2015,18.9
+Hyundai Grand i10 Sportz,Petrol,Manual,1197.0,82.0,5.0,23,4,2014,2017,18.9
+Hyundai Santro Magna,Petrol,Manual,1086.0,68.07,5.0,2,2,2019,2020,20.3
+Hyundai Santro Sportz AMT BSIV,Petrol,Automatic,1086.0,68.0,5.0,3,2,2018,2019,20.3
+Hyundai Santro Sportz BSIV,Petrol,Manual,1086.0,68.0,5.0,5,2,2018,2019,20.3
+Hyundai Santro Xing GL Plus,Petrol,Manual,1086.0,62.1,5.0,7,4,2009,2013,17.92
+Hyundai Santro Xing GLS,Petrol,Manual,1086.0,62.1,5.0,24,8,2007,2014,17.92
+Hyundai Verna 1.4 CRDi,Diesel,Manual,1396.0,88.7,5.0,6,5,2012,2017,24.8
+Hyundai Verna 1.4 VTVT,Petrol,Manual,1396.0,105.5,5.0,4,3,2014,2016,17.43
+Hyundai Verna 1.6 CRDI,Diesel,Manual,1582.0,126.3,5.0,11,4,2011,2014,22.32
+Hyundai Verna 1.6 CRDi S,Diesel,Manual,1582.0,126.2,5.0,5,3,2015,2017,23.9
+Hyundai Verna 1.6 CRDi S Option,Diesel,Manual,1582.0,126.32,5.0,2,2,2015,2016,23.9
+Hyundai Verna 1.6 CRDi SX,Diesel,Manual,1582.0,126.2,5.0,4,3,2015,2017,23.9
+Hyundai Verna 1.6 SX,Diesel,Manual,1582.0,126.32,5.0,29,4,2011,2014,22.32
+Hyundai Verna 1.6 SX CRDI (O) AT,Diesel,Automatic,1582.0,126.32,5.0,2,2,2012,2014,22.32
+Hyundai Verna 1.6 SX CRDi (O),Diesel,Manual,1582.0,126.32,5.0,23,5,2011,2017,22.32
+Hyundai Verna 1.6 SX VTVT (O),Petrol,Manual,1591.0,121.3,5.0,2,2,2013,2014,17.1
+Hyundai Verna 1.6 SX VTVT AT,Petrol,Automatic,1591.0,121.3,5.0,2,2,2012,2013,15.74
+Hyundai Verna 1.6 VGT CRDi,Diesel,Manual,1582.0,126.32,5.0,3,2,2011,2012,22.320000000000004
+Hyundai Verna 1.6 VTVT AT SX,Petrol,Automatic,1591.0,121.3,5.0,2,2,2016,2017,17.01
+Hyundai Verna 1.6 VTVT S,Petrol,Manual,1591.0,121.3,5.0,3,3,2015,2017,17.01
+Hyundai Verna 1.6 VTVT S Option,Petrol,Manual,1591.0,121.4,5.0,3,2,2015,2016,17.01
+Hyundai Verna 1.6 VTVT SX,Petrol,Manual,1591.0,121.3,5.0,2,2,2015,2016,17.01
+Hyundai Verna 1.6 Xi ABS,Petrol,Manual,1599.0,103.2,5.0,3,2,2006,2008,13.9
+Hyundai Verna CRDi,Diesel,Manual,1493.0,110.0,5.0,3,2,2007,2008,16.8
+Hyundai Verna CRDi 1.6 AT SX Option,Diesel,Automatic,1582.0,126.2,5.0,2,2,2018,2019,22.0
+Hyundai Verna CRDi 1.6 SX Option,Diesel,Manual,1582.0,126.2,5.0,4,3,2017,2019,22.0
+Hyundai Verna CRDi SX,Diesel,Manual,1493.0,110.0,5.0,9,5,2006,2010,16.8
+Hyundai Verna CRDi SX ABS,Diesel,Manual,1493.0,110.0,5.0,8,3,2007,2009,18.1
+Hyundai Verna SX Opt,Petrol,Manual,1497.0,113.42,5.0,2,2,2012,2015,17.7
+Hyundai Verna Transform CRDi VGT SX ABS,Diesel,Manual,1493.0,110.0,5.0,4,2,2010,2011,16.2
+Hyundai Verna Transform SX VGT CRDi,Diesel,Manual,1493.0,110.0,5.0,3,2,2010,2011,16.2
+Hyundai Verna Transform SX VTVT,Petrol,Manual,1599.0,103.2,5.0,2,2,2010,2011,16.2
+Hyundai Verna VTVT 1.6 AT SX Option,Petrol,Automatic,1591.0,121.3,5.0,2,2,2017,2019,17.0
+Hyundai Verna VTVT 1.6 SX,Petrol,Manual,1591.0,121.3,5.0,5,3,2017,2019,17.0
+Hyundai Verna VTVT 1.6 SX Option,Petrol,Manual,1591.0,121.3,5.0,4,2,2018,2019,17.0
+Hyundai Verna Xi (Petrol),Petrol,Manual,1599.0,103.2,5.0,4,3,2006,2008,13.9
+Hyundai Xcent 1.1 CRDi Base,Diesel,Manual,1120.0,71.0,5.0,4,2,2014,2015,24.4
+Hyundai Xcent 1.1 CRDi S,Diesel,Manual,1120.0,71.0,5.0,8,3,2014,2016,24.4
+Hyundai Xcent 1.1 CRDi S Option,Diesel,Manual,1120.0,71.01,5.0,4,2,2014,2015,24.4
+Hyundai Xcent 1.1 CRDi SX,Diesel,Manual,1120.0,71.0,5.0,4,2,2015,2016,24.4
+Hyundai Xcent 1.1 CRDi SX Option,Diesel,Manual,1120.0,71.0,5.0,4,3,2015,2018,24.4
+Hyundai Xcent 1.2 CRDi E,Diesel,Manual,1186.0,73.97,5.0,3,2,2017,2018,25.399999999999995
+Hyundai Xcent 1.2 CRDi E Plus,Diesel,Manual,1186.0,73.97,5.0,4,2,2017,2018,25.4
+Hyundai Xcent 1.2 CRDi S,Diesel,Manual,1186.0,73.97,5.0,3,2,2018,2019,25.399999999999995
+Hyundai Xcent 1.2 CRDi SX,Diesel,Manual,1186.0,73.97,5.0,3,2,2017,2018,25.399999999999995
+Hyundai Xcent 1.2 Kappa AT SX Option,Petrol,Automatic,1197.0,82.0,5.0,2,2,2015,2016,16.9
+Hyundai Xcent 1.2 Kappa Base,Petrol,Manual,1197.0,82.0,5.0,2,2,2015,2016,19.1
+Hyundai Xcent 1.2 Kappa S,Petrol,Manual,1197.0,82.0,5.0,4,3,2014,2016,19.1
+Hyundai Xcent 1.2 Kappa S Option,Petrol,Manual,1197.0,81.86,5.0,4,2,2014,2015,19.1
+Hyundai Xcent 1.2 Kappa SX Option,Petrol,Manual,1197.0,82.0,5.0,4,3,2014,2017,19.1
+Hyundai Xcent 1.2 VTVT E,Petrol,Manual,1197.0,81.86,5.0,3,2,2019,2020,20.14
+Hyundai Xcent 1.2 VTVT E Plus,Petrol,Manual,1197.0,81.86,5.0,2,2,2017,2018,20.14
+Hyundai Xcent 1.2 VTVT S,Petrol,Manual,1197.0,81.86,5.0,8,3,2017,2019,20.14
+Hyundai Xcent 1.2 VTVT S AT,Petrol,Automatic,1197.0,81.86,5.0,2,2,2017,2018,17.36
+Hyundai Xcent 1.2 VTVT SX,Petrol,Manual,1197.0,81.86,5.0,2,2,2019,2020,20.14
+Hyundai i10 Asta,Petrol,Manual,1197.0,78.9,5.0,4,2,2008,2012,20.36
+Hyundai i10 Era,Petrol,Manual,1086.0,68.05,5.0,20,7,2007,2013,19.81
+Hyundai i10 Era 1.1,Petrol,Manual,1086.0,68.05,5.0,3,3,2008,2012,19.81
+Hyundai i10 Magna,Petrol,Manual,1197.0,78.9,5.0,26,8,2008,2015,20.36
+Hyundai i10 Magna 1.1L,Petrol,Manual,1086.0,68.05,5.0,17,10,2008,2017,19.81
+Hyundai i10 Magna 1.2 iTech SE,Petrol,Manual,1197.0,78.9,5.0,11,6,2008,2014,20.36
+Hyundai i10 Sportz,Petrol,Manual,1197.0,78.9,5.0,24,6,2009,2014,20.36
+Hyundai i10 Sportz 1.1L,Petrol,Manual,1086.0,68.05,5.0,8,5,2008,2016,19.81
+Hyundai i10 Sportz 1.2,Petrol,Manual,1197.0,78.9,5.0,2,2,2009,2013,20.36
+Hyundai i10 Sportz AT,Petrol,Automatic,1197.0,78.9,5.0,5,3,2010,2013,16.95
+Hyundai i10 Sportz Option,Petrol,Manual,1197.0,78.9,5.0,4,3,2009,2012,20.36
+Hyundai i20 1.2 Asta,Petrol,Manual,1197.0,80.0,5.0,5,2,2010,2011,17.0
+Hyundai i20 1.2 Asta,Petrol,Manual,1197.0,81.83,5.0,8,3,2017,2019,18.6
+Hyundai i20 1.2 Asta Option,Petrol,Manual,1197.0,81.83,5.0,8,2,2017,2018,18.6
+Hyundai i20 1.2 Magna,Petrol,Manual,1197.0,80.0,5.0,5,2,2011,2012,18.5
+Hyundai i20 1.2 Magna Executive,Petrol,Manual,1197.0,81.83,5.0,7,3,2014,2018,18.6
+Hyundai i20 1.2 Sportz,Petrol,Manual,1197.0,80.0,5.0,7,4,2011,2014,17.0
+Hyundai i20 1.2 Spotz,Petrol,Manual,1197.0,81.83,5.0,11,2,2017,2018,18.6
+Hyundai i20 1.4 Asta,Diesel,Manual,1396.0,88.73,5.0,2,2,2017,2018,22.54
+Hyundai i20 1.4 Asta Option,Diesel,Manual,1396.0,88.73,5.0,8,2,2017,2018,22.54
+Hyundai i20 1.4 CRDi Asta,Diesel,Manual,1396.0,90.0,5.0,13,3,2010,2012,23.0
+Hyundai i20 1.4 CRDi Era,Diesel,Manual,1396.0,90.0,5.0,3,2,2010,2012,23.0
+Hyundai i20 1.4 CRDi Magna,Diesel,Manual,1396.0,90.0,5.0,7,3,2011,2017,21.9
+Hyundai i20 1.4 CRDi Sportz,Diesel,Manual,1396.0,90.0,5.0,7,3,2010,2012,23.0
+Hyundai i20 1.4 Sportz,Diesel,Manual,1396.0,88.73,5.0,5,2,2017,2018,22.54
+Hyundai i20 2015-2017 Asta 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,6,2,2016,2017,22.540000000000003
+Hyundai i20 2015-2017 Asta Option 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,5,2,2016,2017,22.54
+Hyundai i20 2015-2017 Magna 1.2,Petrol,Manual,1197.0,81.83,5.0,4,2,2016,2017,18.6
+Hyundai i20 2015-2017 Magna 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,2,2,2016,2017,22.54
+Hyundai i20 2015-2017 Sportz 1.2,Petrol,Manual,1197.0,81.83,5.0,5,2,2016,2017,18.6
+Hyundai i20 2015-2017 Sportz 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,4,2,2014,2017,22.54
+Hyundai i20 2015-2017 Sportz Option 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,2,2,2012,2015,22.54
+Hyundai i20 Active 1.2,Petrol,Manual,1197.0,81.86,5.0,2,2,2015,2018,17.19
+Hyundai i20 Active 1.2 S,Petrol,Manual,1197.0,81.86,5.0,7,3,2015,2017,17.19
+Hyundai i20 Active 1.2 SX,Petrol,Manual,1197.0,81.86,5.0,3,3,2015,2018,17.19
+Hyundai i20 Active 1.4,Diesel,Manual,1396.0,88.73,5.0,2,2,2015,2016,21.19
+Hyundai i20 Active 1.4 SX,Diesel,Manual,1396.0,88.73,5.0,5,3,2015,2017,21.19
+Hyundai i20 Active 1.4 SX Dual Tone,Diesel,Manual,1396.0,88.73,5.0,2,2,2015,2016,21.19
+Hyundai i20 Active 1.4 SX with AVN,Diesel,Manual,1396.0,88.73,5.0,5,3,2015,2017,21.19
+Hyundai i20 Active SX Diesel,Diesel,Manual,1396.0,88.76,5.0,2,2,2016,2018,21.19
+Hyundai i20 Asta (o),Petrol,Manual,1197.0,80.0,5.0,2,2,2010,2017,17.0
+Hyundai i20 Asta 1.2,Petrol,Manual,1197.0,81.83,5.0,10,4,2007,2018,18.6
+Hyundai i20 Asta 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,11,4,2012,2016,22.54
+Hyundai i20 Asta 1.4 CRDi,Diesel,Manual,1396.0,88.76,5.0,4,2,2012,2013,21.27
+Hyundai i20 Asta 1.4 CRDi (Diesel),Diesel,Manual,1396.0,90.0,5.0,4,2,2009,2010,23.0
+Hyundai i20 Asta Option 1.2,Petrol,Manual,1197.0,81.83,5.0,6,4,2015,2019,18.6
+Hyundai i20 Asta Option 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,7,2,2015,2016,22.54
+Hyundai i20 Magna,Petrol,Manual,1197.0,80.0,5.0,6,2,2009,2010,18.5
+Hyundai i20 Magna,Petrol,Manual,1197.0,82.85,5.0,8,3,2012,2014,18.5
+Hyundai i20 Magna 1.2,Petrol,Manual,1197.0,81.83,5.0,10,3,2014,2016,18.6
+Hyundai i20 Magna 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,2,2,2014,2016,22.54
+Hyundai i20 Magna 1.4 CRDi (Diesel),Diesel,Manual,1396.0,88.76,5.0,5,2,2012,2013,21.9
+Hyundai i20 Sportz 1.2,Petrol,Manual,1197.0,81.83,5.0,6,3,2014,2016,18.6
+Hyundai i20 Sportz 1.2,Petrol,Manual,1197.0,82.85,5.0,7,3,2012,2014,18.5
+Hyundai i20 Sportz 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,8,3,2014,2016,22.54
+Hyundai i20 Sportz 1.4 CRDi,Diesel,Manual,1396.0,88.76,5.0,8,3,2012,2014,21.9
+Hyundai i20 Sportz Option 1.2,Petrol,Manual,1197.0,81.83,5.0,3,2,2014,2015,18.6
+Hyundai i20 Sportz Option 1.4 CRDi,Diesel,Manual,1396.0,88.73,5.0,4,2,2015,2016,22.54
+Jaguar XF 2.2 Litre Luxury,Diesel,Automatic,2179.0,187.7,5.0,2,2,2013,2015,16.36
+Jaguar XF 3.0 Litre S Premium Luxury,Diesel,Automatic,2993.0,270.9,5.0,2,2,2014,2016,14.74
+Jeep Compass 2.0 Limited,Diesel,Manual,1956.0,170.0,5.0,4,2,2017,2018,17.1
+Jeep Compass 2.0 Longitude Option BSIV,Diesel,Manual,1956.0,170.0,5.0,5,3,2017,2019,17.1
+Kia Seltos HTX Plus AT D,Diesel,Automatic,1493.0,113.4,5.0,2,2,2019,2020,17.8
+Mahindra Bolero 2011-2019 DI - AC BS III,Diesel,Manual,2523.0,63.0,9.0,10,4,2013,2017,15.960000000000003
+Mahindra Bolero 2011-2019 DI NON AC BS III White,Diesel,Manual,2523.0,63.0,9.0,4,4,2011,2016,15.96
+Mahindra Bolero 2011-2019 EX NON AC,Diesel,Manual,2523.0,62.1,7.0,3,2,2013,2014,15.96
+Mahindra Bolero 2011-2019 Plus - AC BSIII,Diesel,Manual,2523.0,63.0,9.0,3,3,2011,2015,15.96
+Mahindra Bolero 2011-2019 Plus AC,Diesel,Manual,2523.0,62.1,9.0,7,5,2012,2016,15.959999999999999
+Mahindra Bolero 2011-2019 Plus Non AC,Diesel,Manual,2523.0,62.1,9.0,2,2,2011,2013,15.96
+Mahindra Bolero 2011-2019 SLE,Diesel,Manual,2523.0,62.1,7.0,13,6,2011,2019,15.96
+Mahindra Bolero 2011-2019 SLE BSIII,Diesel,Manual,2523.0,62.1,7.0,5,3,2014,2016,15.960000000000003
+Mahindra Bolero 2011-2019 SLX,Diesel,Manual,2523.0,62.1,7.0,23,8,2011,2019,15.960000000000003
+Mahindra Bolero 2011-2019 SLX 2WD BSIII,Diesel,Manual,2523.0,62.1,7.0,4,3,2013,2016,15.96
+Mahindra Bolero 2011-2019 ZLX,Diesel,Manual,2523.0,62.1,7.0,17,6,2012,2017,15.959999999999999
+Mahindra Bolero 2011-2019 ZLX BSIII,Diesel,Manual,2523.0,62.1,7.0,6,3,2013,2016,15.96
+Mahindra Bolero DI,Diesel,Manual,2523.0,63.0,7.0,6,4,2004,2011,13.6
+Mahindra Bolero DI BSIII,Diesel,Manual,2523.0,63.0,7.0,2,2,2006,2011,13.6
+Mahindra Bolero DI DX 7 Seater,Diesel,Manual,2523.0,63.0,7.0,2,2,2007,2009,13.6
+Mahindra Bolero DI DX 8 Seater,Diesel,Manual,2523.0,63.0,8.0,3,3,2008,2011,13.6
+Mahindra Bolero Power Plus Plus AC BSIV PS,Diesel,Manual,2523.0,63.0,9.0,3,3,2015,2019,15.96
+Mahindra Bolero Power Plus Plus Non AC BSIV PS,Diesel,Manual,2523.0,63.0,9.0,2,2,2015,2017,15.96
+Mahindra Bolero Power Plus SLE,Diesel,Manual,1493.0,70.0,7.0,7,3,2017,2019,16.5
+Mahindra Bolero Power Plus SLX,Diesel,Manual,1493.0,70.0,7.0,4,2,2017,2018,16.5
+Mahindra Bolero Power Plus ZLX,Diesel,Manual,1493.0,70.0,7.0,6,4,2016,2019,16.5
+Mahindra Bolero SLE,Diesel,Manual,2523.0,63.0,7.0,3,2,2009,2010,13.6
+Mahindra Bolero SLX,Diesel,Manual,2523.0,63.0,7.0,12,5,2007,2011,13.6
+Mahindra Bolero SLX 2WD,Diesel,Manual,2523.0,63.0,7.0,3,2,2010,2011,13.6
+Mahindra Bolero SLX 2WD BSIII,Diesel,Manual,2523.0,63.0,7.0,3,2,2009,2011,13.6
+Mahindra Bolero SLX 4WD BSIII,Diesel,Manual,2523.0,63.0,7.0,2,2,2008,2011,13.6
+Mahindra KUV 100 D75 K8,Diesel,Manual,1198.0,77.0,6.0,3,3,2017,2020,25.320000000000004
+Mahindra KUV 100 G80 K2,Petrol,Manual,1198.0,82.0,6.0,3,2,2018,2019,18.15
+Mahindra KUV 100 mFALCON D75 K6,Diesel,Manual,1198.0,77.0,6.0,2,2,2016,2017,25.32
+Mahindra KUV 100 mFALCON D75 K8,Diesel,Manual,1198.0,77.0,6.0,7,2,2016,2017,25.32
+Mahindra KUV 100 mFALCON G80 K2,Petrol,Manual,1198.0,82.0,6.0,3,2,2016,2017,18.15
+Mahindra KUV 100 mFALCON G80 K6 AW,Petrol,Manual,1198.0,82.0,6.0,2,2,2016,2017,18.15
+Mahindra Marazzo M6 8Str,Diesel,Manual,1497.0,121.0,8.0,2,2,2018,2019,17.3
+Mahindra NuvoSport N8 AMT,Diesel,Automatic,1493.0,100.0,7.0,2,2,2016,2017,17.45
+Mahindra Quanto C4,Diesel,Manual,1493.0,100.0,7.0,2,2,2013,2016,17.21
+Mahindra Quanto C6,Diesel,Manual,1493.0,100.0,7.0,3,2,2012,2013,17.21
+Mahindra Quanto C8,Diesel,Manual,1493.0,100.0,7.0,2,2,2012,2013,17.21
+Mahindra Renault Logan 1.5 DLE Diesel,Diesel,Manual,1461.0,65.0,5.0,3,2,2007,2009,19.2
+Mahindra Scorpio 1.99 S10,Diesel,Manual,1997.0,120.0,7.0,5,4,2014,2017,15.4
+Mahindra Scorpio 1.99 S10 4WD,Diesel,Manual,1997.0,120.0,7.0,3,2,2008,2016,15.4
+Mahindra Scorpio 1.99 S4,Diesel,Manual,1997.0,120.0,7.0,5,2,2015,2016,15.4
+Mahindra Scorpio 1.99 S6 Plus,Diesel,Manual,1997.0,120.0,7.0,6,2,2015,2016,15.4
+Mahindra Scorpio 2.6 CRDe,Diesel,Manual,2179.0,120.0,8.0,4,3,2003,2006,10.5
+Mahindra Scorpio 2.6 DX,Diesel,Manual,2609.0,116.6,8.0,2,2,2003,2006,12.7
+Mahindra Scorpio 2.6 SLX Turbo 7 Seater,Diesel,Manual,2179.0,120.0,7.0,4,3,2003,2006,10.5
+Mahindra Scorpio 2.6 Turbo 7 Str,Diesel,Manual,2609.0,116.6,8.0,2,2,2007,2008,12.7
+Mahindra Scorpio 2.6 Turbo 9 Str,Diesel,Manual,2609.0,116.6,9.0,2,2,2006,2008,12.7
+Mahindra Scorpio 2006-2009 LX 2.6 Turbo 9 Str,Diesel,Manual,2609.0,120.0,9.0,2,2,2007,2008,10.5
+Mahindra Scorpio 2009-2014 SLE 7S BSIII,Diesel,Manual,2179.0,120.0,7.0,2,2,2009,2014,12.05
+Mahindra Scorpio 2009-2014 SLE 7S BSIV,Diesel,Manual,2179.0,120.0,7.0,3,2,2013,2014,12.050000000000002
+Mahindra Scorpio EX,Diesel,Manual,2523.0,75.0,8.0,7,4,2011,2014,14.0
+Mahindra Scorpio LX,Diesel,Manual,2179.0,120.0,9.0,9,4,2011,2014,12.05
+Mahindra Scorpio LX 2.6 Turbo,Diesel,Manual,2609.0,120.0,7.0,2,2,2007,2008,10.5
+Mahindra Scorpio LX BSIV,Diesel,Manual,2179.0,120.0,9.0,3,3,2011,2014,12.050000000000002
+Mahindra Scorpio M2DI,Diesel,Manual,2179.0,115.0,5.0,9,3,2010,2012,13.5
+Mahindra Scorpio S10 7 Seater,Diesel,Manual,2179.0,120.0,7.0,10,2,2015,2016,15.4
+Mahindra Scorpio S2 7 Seater,Diesel,Manual,2523.0,75.0,7.0,4,4,2014,2017,15.4
+Mahindra Scorpio S4 7 Seater,Diesel,Manual,2179.0,120.0,7.0,2,2,2014,2017,15.4
+Mahindra Scorpio S4 Plus,Diesel,Manual,2179.0,120.0,7.0,2,2,2016,2017,15.4
+Mahindra Scorpio S4 Plus 4WD,Diesel,Manual,2179.0,120.0,7.0,2,2,2015,2017,15.4
+Mahindra Scorpio S7 120,Diesel,Manual,2179.0,120.0,7.0,2,2,2018,2019,16.36
+Mahindra Scorpio SLE BSIII,Diesel,Manual,2179.0,120.0,8.0,4,2,2011,2013,12.05
+Mahindra Scorpio SLE BSIV,Diesel,Manual,2179.0,120.0,8.0,3,3,2010,2013,12.050000000000002
+Mahindra Scorpio VLS 2.2 mHawk,Diesel,Manual,2179.0,120.0,7.0,2,2,2008,2009,12.05
+Mahindra Scorpio VLS AT 2.2 mHAWK,Diesel,Automatic,2179.0,120.0,8.0,5,4,2009,2012,11.79
+Mahindra Scorpio VLX 2WD ABS AT BSIII,Diesel,Automatic,2179.0,120.0,8.0,2,2,2011,2014,11.79
+Mahindra Scorpio VLX 2WD AIRBAG BSIII,Diesel,Manual,2179.0,120.0,8.0,3,3,2011,2013,12.050000000000002
+Mahindra Scorpio VLX 2WD AIRBAG BSIV,Diesel,Manual,2179.0,120.0,8.0,5,3,2011,2014,12.05
+Mahindra Scorpio VLX 2WD BSIII,Diesel,Manual,2179.0,120.0,8.0,2,2,2008,2012,12.05
+Mahindra Scorpio VLX 2WD BSIV,Diesel,Manual,2179.0,120.0,8.0,3,2,2011,2012,12.050000000000002
+Mahindra Scorpio VLX AT AIRBAG BSIV,Diesel,Automatic,2179.0,120.0,8.0,2,2,2010,2014,11.79
+Mahindra TUV 300 T4,Diesel,Manual,1493.0,100.0,7.0,3,2,2016,2017,18.49
+Mahindra TUV 300 T4 Plus,Diesel,Manual,1493.0,100.0,7.0,3,2,2017,2018,18.49
+Mahindra TUV 300 T6 Plus,Diesel,Manual,1493.0,100.0,7.0,7,4,2015,2019,18.49
+Mahindra TUV 300 T8,Diesel,Manual,1493.0,100.0,7.0,18,3,2015,2017,18.49
+Mahindra TUV 300 T8 AMT,Diesel,Automatic,1493.0,100.0,7.0,4,3,2015,2017,18.49
+Mahindra TUV 300 mHAWK100 T8,Diesel,Manual,1493.0,100.0,7.0,9,3,2016,2018,18.49
+Mahindra TUV 300 mHAWK100 T8 Dual Tone,Diesel,Manual,1493.0,100.0,7.0,2,2,2017,2018,18.49
+Mahindra Thar 4X4,Diesel,Manual,2498.0,105.0,7.0,2,2,2013,2015,16.55
+Mahindra Thar CRDe,Diesel,Manual,2498.0,105.0,6.0,9,4,2016,2019,16.55
+Mahindra Thar CRDe ABS,Diesel,Manual,2498.0,105.0,6.0,2,2,2018,2019,16.55
+Mahindra Thar CRDe AC,Diesel,Manual,2498.0,105.0,6.0,5,2,2014,2018,16.55
+Mahindra Thar DI 4X4,Diesel,Manual,2523.0,63.0,7.0,2,2,2014,2019,18.06
+Mahindra Thar DI 4X4 PS,Diesel,Manual,2523.0,63.0,7.0,2,2,2015,2016,18.06
+Mahindra Verito 1.5 D4 BSIII,Diesel,Manual,1461.0,65.0,5.0,3,2,2012,2014,20.8
+Mahindra Verito 1.5 D4 BSIV,Diesel,Manual,1461.0,65.0,5.0,5,4,2012,2018,21.03
+Mahindra Verito Vibe 1.5 dCi D4,Diesel,Manual,1461.0,64.1,5.0,2,2,2013,2014,20.8
+Mahindra XUV500 AT W6 2WD,Diesel,Automatic,2179.0,140.0,7.0,4,2,2016,2017,16.0
+Mahindra XUV500 W10 1.99 mHawk,Diesel,Manual,1997.0,140.0,7.0,2,2,2016,2018,16.0
+Mahindra XUV500 W10 2WD,Diesel,Manual,2179.0,140.0,7.0,20,4,2015,2018,16.0
+Mahindra XUV500 W4,Diesel,Manual,2179.0,140.0,7.0,9,5,2013,2018,15.299999999999999
+Mahindra XUV500 W6 2WD,Diesel,Manual,2179.0,140.0,7.0,26,7,2011,2017,15.273076923076921
+Mahindra XUV500 W8 2WD,Diesel,Manual,2179.0,140.0,7.0,22,6,2011,2016,15.140909090909089
+Mahindra XUV500 W8 4WD,Diesel,Manual,2179.0,140.0,7.0,14,5,2011,2015,15.164285714285713
+Mahindra XUV500 W8 AWD,Diesel,Manual,2179.0,140.0,7.0,7,4,2012,2015,15.1
+Mahindra XUV500 W9 BSIV,Diesel,Manual,2179.0,152.87,7.0,3,2,2018,2019,15.1
+Mahindra Xylo D2,Diesel,Manual,2489.0,95.0,8.0,10,3,2009,2011,13.0
+Mahindra Xylo D2 BS IV,Diesel,Manual,2489.0,95.0,8.0,3,2,2010,2011,14.0
+Mahindra Xylo D2 BSIV,Diesel,Manual,2489.0,95.0,8.0,3,2,2012,2014,14.0
+Mahindra Xylo D4,Diesel,Manual,2489.0,93.7,7.0,4,2,2014,2018,14.95
+Mahindra Xylo D4 BSIII,Diesel,Manual,2498.0,112.0,8.0,3,2,2012,2013,14.0
+Mahindra Xylo E4,Diesel,Manual,2498.0,112.0,7.0,4,3,2009,2011,14.0
+Mahindra Xylo E4 BS III,Diesel,Manual,2498.0,112.0,7.0,2,2,2013,2014,11.68
+Mahindra Xylo E8 ABS Airbag,Diesel,Manual,2498.0,112.0,7.0,2,2,2010,2011,14.0
+Mahindra Xylo H4,Diesel,Manual,2179.0,118.3,7.0,2,2,2014,2016,14.02
+Mahindra Xylo H9,Diesel,Manual,2179.0,118.3,8.0,2,2,2014,2015,14.02
+Maruti 800 AC,Petrol,Manual,796.0,37.0,4.0,37,16,1994,2013,16.1
+Maruti 800 AC BSII,Petrol,Manual,796.0,37.0,4.0,2,2,2004,2007,16.1
+Maruti 800 AC BSIII,Petrol,Manual,796.0,37.0,4.0,8,6,2002,2013,16.1
+Maruti 800 DX,Petrol,Manual,796.0,37.0,4.0,6,4,1996,1999,16.1
+Maruti 800 Std,Petrol,Manual,796.0,37.0,4.0,19,12,1995,2012,16.1
+Maruti 800 Std BSII,Petrol,Manual,796.0,37.0,4.0,3,2,2003,2004,16.1
+Maruti 800 Std BSIII,Petrol,Manual,796.0,37.0,4.0,2,2,2002,2004,16.1
+Maruti A-Star Vxi,Petrol,Manual,998.0,66.1,5.0,14,5,2009,2014,19.0
+Maruti Alto 800 Base,Petrol,Manual,796.0,47.3,5.0,4,3,2014,2016,22.74
+Maruti Alto 800 LX,Petrol,Manual,796.0,47.3,5.0,6,5,2013,2017,23.066666666666663
+Maruti Alto 800 LXI,Petrol,Manual,796.0,47.3,5.0,76,8,2012,2020,23.298289473684207
+Maruti Alto 800 LXI Airbag,Petrol,Manual,796.0,47.3,5.0,2,2,2013,2015,22.74
+Maruti Alto 800 LXI Anniversary Edition,Petrol,Manual,796.0,47.3,5.0,2,2,2013,2014,22.74
+Maruti Alto 800 LXI Optional,Petrol,Manual,796.0,47.3,5.0,4,3,2016,2018,24.7
+Maruti Alto 800 VXI,Petrol,Manual,796.0,47.3,5.0,27,7,2013,2020,23.487407407407407
+Maruti Alto 800 VXI BSIV,Petrol,Manual,796.0,47.3,5.0,2,2,2015,2016,24.7
+Maruti Alto 800 VXI Optional,Petrol,Manual,796.0,47.3,5.0,2,2,2017,2018,24.7
+Maruti Alto K10 2010-2014 VXI,Petrol,Manual,998.0,67.1,5.0,27,5,2010,2014,20.92
+Maruti Alto K10 Knightracer,Petrol,Manual,998.0,67.1,5.0,2,2,2012,2013,20.2
+Maruti Alto K10 LXI,Petrol,Manual,998.0,67.05,5.0,5,4,2014,2018,23.95
+Maruti Alto K10 LXI,Petrol,Manual,998.0,67.1,5.0,9,5,2010,2014,20.92
+Maruti Alto K10 VXI,Petrol,Manual,998.0,67.05,5.0,47,8,2011,2020,23.949999999999996
+Maruti Alto K10 VXI AGS,Petrol,Automatic,998.0,67.05,5.0,2,2,2015,2019,23.95
+Maruti Alto K10 VXI Airbag,Petrol,Manual,998.0,67.1,5.0,4,3,2016,2019,23.95
+Maruti Alto LX,Petrol,Manual,796.0,46.3,5.0,43,12,2000,2012,19.7
+Maruti Alto LX BSIII,Petrol,Manual,796.0,46.3,5.0,10,6,2005,2010,19.7
+Maruti Alto LXI,Petrol,Manual,796.0,46.3,5.0,9,4,2002,2005,19.7
+Maruti Alto LXi,Petrol,Manual,796.0,46.3,5.0,69,8,2006,2014,19.7
+Maruti Alto LXi BSIII,Petrol,Manual,796.0,46.3,5.0,20,6,2005,2010,19.7
+Maruti Alto STD,Petrol,Manual,796.0,46.3,5.0,3,3,2008,2010,19.7
+Maruti Alto Std,Petrol,Manual,796.0,46.3,5.0,3,3,2008,2011,19.7
+Maruti Baleno Alpha,Petrol,Manual,1197.0,81.8,5.0,4,4,2016,2020,21.01
+Maruti Baleno Alpha 1.2,Petrol,Manual,1197.0,83.1,5.0,7,5,2015,2019,21.4
+Maruti Baleno Alpha 1.3,Diesel,Manual,1248.0,74.0,5.0,8,3,2016,2018,27.39
+Maruti Baleno Delta,Petrol,Manual,1197.0,81.8,5.0,4,2,2017,2020,21.01
+Maruti Baleno Delta 1.2,Petrol,Manual,1197.0,83.1,5.0,16,5,2015,2019,21.4
+Maruti Baleno Delta 1.3,Diesel,Manual,1248.0,74.0,5.0,6,4,2015,2018,27.39
+Maruti Baleno RS 1.0 Petrol,Petrol,Manual,998.0,100.5,5.0,3,2,2018,2019,21.1
+Maruti Baleno Sigma 1.2,Petrol,Manual,1197.0,83.1,5.0,3,2,2017,2019,21.399999999999995
+Maruti Baleno Sigma 1.3,Diesel,Manual,1248.0,74.0,5.0,3,3,2015,2017,27.39
+Maruti Baleno Zeta 1.2,Petrol,Manual,1197.0,83.1,5.0,4,2,2017,2018,21.4
+Maruti Baleno Zeta 1.3,Diesel,Manual,1248.0,74.0,5.0,4,4,2015,2018,27.39
+Maruti Baleno Zeta Automatic,Petrol,Automatic,1197.0,83.1,5.0,6,4,2016,2019,21.399999999999995
+Maruti Celerio LDi,Diesel,Manual,793.0,47.0,5.0,2,2,2015,2016,27.62
+Maruti Celerio LXI,Petrol,Manual,998.0,67.04,5.0,3,2,2014,2017,23.100000000000005
+Maruti Celerio VDi,Diesel,Manual,793.0,47.0,5.0,2,2,2015,2016,27.62
+Maruti Celerio VXI,Petrol,Manual,998.0,67.04,5.0,17,6,2014,2020,22.92705882352941
+Maruti Celerio VXI AT,Petrol,Automatic,998.0,67.04,5.0,4,3,2014,2017,23.1
+Maruti Celerio ZXI,Petrol,Manual,998.0,67.04,5.0,8,5,2014,2020,22.7325
+Maruti Celerio ZXI Optional,Petrol,Manual,998.0,67.04,5.0,4,3,2014,2018,22.365000000000002
+Maruti Celerio ZXI Optional AMT BSIV,Petrol,Automatic,998.0,67.04,5.0,3,2,2016,2018,23.100000000000005
+Maruti Ciaz 1.3 Alpha,Diesel,Manual,1248.0,88.5,5.0,6,2,2017,2018,28.09
+Maruti Ciaz 1.4 Alpha,Petrol,Manual,1373.0,91.1,5.0,4,2,2017,2018,20.73
+Maruti Ciaz Alpha Diesel,Diesel,Manual,1248.0,88.5,5.0,3,2,2018,2019,28.09
+Maruti Ciaz RS ZDi Plus SHVS,Diesel,Manual,1248.0,88.5,5.0,2,2,2016,2017,28.09
+Maruti Ciaz S 1.3,Diesel,Manual,1248.0,88.5,5.0,2,2,2017,2018,28.09
+Maruti Ciaz VDI SHVS,Diesel,Manual,1248.0,88.5,5.0,2,2,2016,2017,28.09
+Maruti Ciaz VDi Plus,Diesel,Manual,1248.0,88.5,5.0,4,2,2014,2015,26.21
+Maruti Ciaz VDi Plus SHVS,Diesel,Manual,1248.0,88.5,5.0,3,2,2015,2016,28.09
+Maruti Ciaz ZDi,Diesel,Manual,1248.0,88.5,5.0,5,2,2014,2015,26.21
+Maruti Ciaz ZDi Plus SHVS,Diesel,Manual,1248.0,88.5,5.0,9,3,2015,2017,28.09
+Maruti Eeco 5 Seater AC BSIV,Petrol,Manual,1196.0,73.0,5.0,21,10,2010,2020,15.37
+Maruti Eeco 7 Seater Standard BSIV,Petrol,Manual,1196.0,73.0,7.0,11,6,2011,2019,15.37
+Maruti Ertiga BSIV VXI,Petrol,Manual,1373.0,91.1,7.0,5,2,2016,2017,17.5
+Maruti Ertiga LXI,Petrol,Manual,1373.0,93.7,7.0,2,2,2013,2015,16.02
+Maruti Ertiga SHVS VDI,Diesel,Manual,1248.0,88.5,7.0,17,5,2015,2019,24.52
+Maruti Ertiga SHVS ZDI,Diesel,Manual,1248.0,88.5,7.0,4,2,2016,2017,24.52
+Maruti Ertiga SHVS ZDI Plus,Diesel,Manual,1248.0,88.5,7.0,13,2,2016,2017,24.52
+Maruti Ertiga VDI,Diesel,Manual,1248.0,88.5,7.0,3,3,2015,2018,25.47
+Maruti Ertiga VDI,Diesel,Manual,1248.0,88.76,7.0,39,4,2012,2015,20.77
+Maruti Ertiga VXI,Petrol,Manual,1373.0,93.7,7.0,10,5,2012,2018,16.02
+Maruti Ertiga ZDI,Diesel,Manual,1248.0,88.8,7.0,20,5,2012,2016,20.77
+Maruti Ertiga ZDI Plus,Diesel,Manual,1248.0,88.5,7.0,5,3,2017,2019,25.47
+Maruti Ertiga ZXI,Petrol,Manual,1373.0,93.7,7.0,6,4,2012,2015,16.02
+Maruti Esteem LX - BSIII,Petrol,Manual,1298.0,85.0,5.0,3,2,1999,2006,15.9
+Maruti Gypsy King Soft Top MPI BSIV,Petrol,Manual,1298.0,80.0,8.0,3,3,2002,2019,11.96
+Maruti Ignis 1.2 AMT Zeta BSIV,Petrol,Automatic,1197.0,81.8,5.0,2,2,2018,2019,20.89
+Maruti Ignis 1.2 Delta BSIV,Petrol,Manual,1197.0,81.8,5.0,5,3,2017,2019,20.89
+Maruti Ignis 1.2 Zeta BSIV,Petrol,Manual,1197.0,81.8,5.0,4,3,2017,2019,20.89
+Maruti Omni 8 Seater BSII,Petrol,Manual,796.0,35.0,8.0,5,4,2008,2012,19.7
+Maruti Omni 8 Seater BSIV,Petrol,Manual,796.0,35.0,5.0,4,3,2008,2017,14.0
+Maruti Omni E MPI STD BS IV,Petrol,Manual,796.0,34.2,8.0,13,4,2014,2018,16.8
+Maruti Omni MPI STD BSIV,Petrol,Manual,796.0,34.2,5.0,4,4,2013,2016,16.8
+Maruti Ritz LDi,Diesel,Manual,1248.0,73.9,5.0,5,2,2010,2011,21.1
+Maruti Ritz LDi,Diesel,Manual,1248.0,73.94,5.0,6,3,2012,2016,23.2
+Maruti Ritz LXI,Petrol,Manual,1197.0,85.8,5.0,3,2,2010,2011,21.1
+Maruti Ritz LXi,Petrol,Manual,1197.0,85.8,5.0,4,2,2015,2016,18.5
+Maruti Ritz VDi,Diesel,Manual,1248.0,73.9,5.0,20,5,2009,2013,21.1
+Maruti Ritz VDi,Diesel,Manual,1248.0,73.94,5.0,20,5,2012,2016,23.2
+Maruti Ritz VDi ABS,Diesel,Manual,1248.0,73.9,5.0,2,2,2009,2011,21.1
+Maruti Ritz VXi,Petrol,Manual,1197.0,85.8,5.0,7,6,2009,2015,18.5
+Maruti Ritz VXi (ABS) BS IV,Petrol,Manual,1197.0,85.8,5.0,2,2,2010,2011,18.5
+Maruti Ritz ZDi,Diesel,Manual,1248.0,73.94,5.0,2,2,2013,2014,23.2
+Maruti Ritz ZXi,Petrol,Manual,1197.0,85.8,5.0,3,2,2012,2013,18.5
+Maruti S-Cross 2017-2020 Delta DDiS 200 SH,Diesel,Manual,1248.0,88.5,5.0,4,3,2016,2019,25.1
+Maruti S-Cross 2017-2020 Zeta DDiS 200 SH,Diesel,Manual,1248.0,88.5,5.0,9,3,2017,2019,25.1
+Maruti SX4 Celebration Diesel,Diesel,Manual,1248.0,88.8,5.0,2,2,2011,2012,21.5
+Maruti SX4 S Cross 2015-2017 DDiS 200 Alpha,Diesel,Manual,1248.0,88.5,5.0,2,2,2015,2016,23.65
+Maruti SX4 S Cross 2015-2017 DDiS 200 Sigma,Diesel,Manual,1248.0,88.5,5.0,2,2,2016,2017,23.65
+Maruti SX4 S Cross 2015-2017 DDiS 200 Zeta,Diesel,Manual,1248.0,88.5,5.0,7,3,2015,2017,23.65
+Maruti SX4 Vxi BSIII,Petrol,Manual,1586.0,104.68,5.0,5,3,2007,2009,15.0
+Maruti SX4 Vxi BSIV,Petrol,Manual,1586.0,103.3,5.0,3,2,2011,2012,15.5
+Maruti SX4 ZDI,Diesel,Manual,1248.0,88.8,5.0,2,2,2011,2012,21.5
+Maruti SX4 ZDI Leather,Diesel,Manual,1248.0,88.8,5.0,3,2,2011,2012,21.5
+Maruti SX4 ZXI AT,Petrol,Automatic,1586.0,103.3,5.0,3,2,2009,2011,12.6
+Maruti SX4 Zxi BSIII,Petrol,Manual,1586.0,104.68,5.0,3,2,2009,2010,15.0
+Maruti Swift AMT VXI,Petrol,Automatic,1197.0,81.8,5.0,5,3,2018,2020,21.526
+Maruti Swift AMT ZDI,Diesel,Automatic,1248.0,74.0,5.0,2,2,2018,2019,28.4
+Maruti Swift AMT ZXI,Petrol,Automatic,1197.0,81.8,5.0,3,2,2018,2019,21.736666666666668
+Maruti Swift Dzire 1.2 Lxi BSIV,Petrol,Manual,1197.0,85.8,5.0,2,2,2009,2012,17.5
+Maruti Swift Dzire 1.2 Vxi BSIV,Petrol,Manual,1197.0,85.8,5.0,4,2,2010,2012,17.5
+Maruti Swift Dzire AMT VDI,Diesel,Automatic,1248.0,74.02,5.0,2,2,2017,2019,28.4
+Maruti Swift Dzire AMT VXI,Petrol,Automatic,1197.0,81.8,5.0,6,3,2017,2019,21.21
+Maruti Swift Dzire AMT VXI BS IV,Petrol,Automatic,1197.0,81.8,5.0,2,2,2018,2019,22.0
+Maruti Swift Dzire AMT ZDI Plus,Diesel,Automatic,1248.0,74.02,5.0,4,2,2017,2018,28.4
+Maruti Swift Dzire LDI,Diesel,Manual,1248.0,74.0,5.0,11,3,2013,2016,25.139999999999997
+Maruti Swift Dzire LDI,Diesel,Manual,1248.0,74.02,5.0,4,3,2017,2019,28.4
+Maruti Swift Dzire LDi,Diesel,Manual,1248.0,73.9,5.0,8,4,2008,2012,19.3
+Maruti Swift Dzire LXI,Petrol,Manual,1197.0,83.14,5.0,2,2,2015,2017,20.85
+Maruti Swift Dzire Tour LDI,Diesel,Manual,1248.0,74.0,5.0,4,4,2013,2018,23.4
+Maruti Swift Dzire Tour S CNG,Petrol,Manual,1197.0,85.8,5.0,3,2,2017,2018,19.0
+Maruti Swift Dzire VDI,Diesel,Manual,1248.0,74.0,5.0,81,6,2012,2017,24.73901234567901
+Maruti Swift Dzire VDI,Diesel,Manual,1248.0,74.02,5.0,37,4,2014,2019,28.4
+Maruti Swift Dzire VDI Optional,Diesel,Manual,1248.0,74.0,5.0,6,4,2015,2018,26.59
+Maruti Swift Dzire VDi,Diesel,Manual,1248.0,73.9,5.0,33,4,2009,2012,19.3
+Maruti Swift Dzire VXI,Petrol,Manual,1197.0,83.14,5.0,17,3,2015,2017,20.85
+Maruti Swift Dzire VXI,Petrol,Manual,1197.0,85.8,5.0,20,4,2012,2015,19.1
+Maruti Swift Dzire VXI 1.2,Petrol,Manual,1197.0,81.8,5.0,8,4,2017,2020,21.21
+Maruti Swift Dzire VXI 1.2 BS IV,Petrol,Manual,1197.0,81.8,5.0,3,2,2017,2018,22.0
+Maruti Swift Dzire VXi,Petrol,Manual,1298.0,85.8,5.0,17,6,2008,2014,17.5
+Maruti Swift Dzire Vdi BSIV,Diesel,Manual,1248.0,73.9,5.0,7,4,2010,2017,19.3
+Maruti Swift Dzire ZDI,Diesel,Manual,1248.0,74.0,5.0,16,6,2012,2017,24.994999999999997
+Maruti Swift Dzire ZDI,Diesel,Manual,1248.0,74.02,5.0,7,4,2013,2019,28.4
+Maruti Swift Dzire ZDI Plus,Diesel,Manual,1248.0,74.02,5.0,5,3,2017,2019,28.4
+Maruti Swift Dzire ZDi,Diesel,Manual,1248.0,73.9,5.0,14,5,2008,2012,19.3
+Maruti Swift Dzire ZXI,Petrol,Manual,1197.0,83.14,5.0,3,3,2015,2017,20.85
+Maruti Swift Dzire ZXi,Petrol,Manual,1298.0,85.8,5.0,2,2,2011,2012,17.5
+Maruti Swift LDI,Diesel,Manual,1248.0,74.0,5.0,3,3,2013,2018,26.566666666666663
+Maruti Swift LXI,Petrol,Manual,1197.0,81.8,5.0,4,3,2017,2020,21.21
+Maruti Swift LXI Option,Petrol,Manual,1197.0,81.8,5.0,2,2,2014,2018,20.4
+Maruti Swift Ldi BSIII,Diesel,Manual,1248.0,75.0,5.0,5,2,2007,2008,17.8
+Maruti Swift Ldi BSIV,Diesel,Manual,1248.0,75.0,5.0,5,3,2007,2010,17.8
+Maruti Swift VDI,Diesel,Manual,1248.0,74.0,5.0,60,7,2011,2019,24.366666666666667
+Maruti Swift VDI BSIV,Diesel,Manual,1248.0,74.0,5.0,34,6,2007,2017,25.2
+Maruti Swift VDI Optional,Diesel,Manual,1248.0,74.0,5.0,13,3,2015,2017,25.199999999999996
+Maruti Swift VVT VXI,Petrol,Manual,1197.0,81.8,5.0,3,2,2012,2017,22.0
+Maruti Swift VXI,Petrol,Manual,1197.0,81.8,5.0,15,5,2012,2020,21.315333333333335
+Maruti Swift VXI,Petrol,Manual,1197.0,85.8,5.0,9,3,2011,2013,18.6
+Maruti Swift VXI BSIII,Petrol,Manual,1298.0,88.2,5.0,2,2,2007,2008,16.1
+Maruti Swift VXI BSIV,Petrol,Manual,1197.0,81.8,5.0,4,3,2015,2018,22.0
+Maruti Swift VXI Optional,Petrol,Manual,1197.0,81.8,5.0,16,3,2015,2017,20.4
+Maruti Swift VXI with ABS,Petrol,Manual,1197.0,85.0,5.0,2,2,2007,2009,16.6
+Maruti Swift VXi BSIV,Petrol,Manual,1197.0,85.0,5.0,2,2,2006,2009,16.1
+Maruti Swift Vdi BSIII,Diesel,Manual,1248.0,75.0,5.0,18,5,2007,2011,17.8
+Maruti Swift ZDI BSIV,Diesel,Manual,1248.0,74.0,5.0,2,2,2015,2017,25.2
+Maruti Swift ZDI Plus,Diesel,Manual,1248.0,74.0,5.0,2,2,2013,2018,28.4
+Maruti Swift ZDi,Diesel,Manual,1248.0,74.0,5.0,8,2,2013,2014,22.9
+Maruti Swift ZXI,Petrol,Manual,1197.0,85.8,5.0,5,3,2012,2014,18.6
+Maruti Swift ZXI ABS,Petrol,Manual,1298.0,88.2,5.0,3,3,2005,2011,16.1
+Maruti Swift ZXI Plus,Petrol,Manual,1197.0,81.8,5.0,3,2,2018,2020,21.736666666666668
+Maruti Vitara Brezza LDi Option,Diesel,Manual,1248.0,88.5,5.0,7,3,2016,2018,24.3
+Maruti Vitara Brezza VDi,Diesel,Manual,1248.0,88.5,5.0,11,4,2016,2020,24.3
+Maruti Vitara Brezza VDi Option,Diesel,Manual,1248.0,88.5,5.0,10,3,2016,2018,24.3
+Maruti Vitara Brezza ZDi,Diesel,Manual,1248.0,88.5,5.0,12,4,2016,2019,24.3
+Maruti Vitara Brezza ZDi AMT,Diesel,Automatic,1248.0,88.5,5.0,3,2,2018,2020,24.3
+Maruti Vitara Brezza ZDi Plus,Diesel,Manual,1248.0,88.5,5.0,12,3,2016,2019,24.3
+Maruti Vitara Brezza ZDi Plus Dual Tone,Diesel,Manual,1248.0,88.5,5.0,13,3,2016,2018,24.300000000000004
+Maruti Wagon R AMT VXI,Petrol,Automatic,998.0,67.0,5.0,9,3,2015,2018,20.51
+Maruti Wagon R LX,Petrol,Manual,998.0,67.1,5.0,3,2,2005,2006,18.9
+Maruti Wagon R LX BSIII,Petrol,Manual,1061.0,64.0,5.0,5,5,2006,2010,17.3
+Maruti Wagon R LX Minor,Petrol,Manual,998.0,67.1,5.0,2,2,2009,2013,18.9
+Maruti Wagon R LX Minor,Petrol,Manual,1061.0,67.0,5.0,3,2,2007,2010,18.9
+Maruti Wagon R LXI,Petrol,Manual,998.0,67.05,5.0,4,4,2008,2020,21.79
+Maruti Wagon R LXI,Petrol,Manual,998.0,67.1,5.0,18,4,2003,2006,18.9
+Maruti Wagon R LXI BS IV,Petrol,Manual,998.0,67.04,5.0,7,4,2013,2016,20.51
+Maruti Wagon R LXI BS IV,Petrol,Manual,998.0,67.1,5.0,7,4,2010,2017,18.9
+Maruti Wagon R LXI BSIII,Petrol,Manual,998.0,67.1,5.0,5,4,2010,2017,18.9
+Maruti Wagon R LXI Minor,Petrol,Manual,1061.0,67.0,5.0,26,4,2007,2010,18.9
+Maruti Wagon R LXI Optional,Petrol,Manual,998.0,67.04,5.0,6,4,2015,2018,20.51
+Maruti Wagon R Stingray VXI,Petrol,Manual,998.0,67.04,5.0,7,4,2013,2016,20.51
+Maruti Wagon R VXI,Petrol,Manual,998.0,67.05,5.0,4,3,2009,2018,21.79
+Maruti Wagon R VXI,Petrol,Manual,998.0,67.1,5.0,11,7,2002,2010,18.9
+Maruti Wagon R VXI 1.2,Petrol,Manual,1197.0,81.8,5.0,5,3,2014,2019,20.52
+Maruti Wagon R VXI BS IV,Petrol,Manual,998.0,67.04,5.0,32,6,2013,2018,20.51
+Maruti Wagon R VXI BS IV,Petrol,Manual,998.0,67.1,5.0,11,4,2008,2012,18.9
+Maruti Wagon R VXI BS IV with ABS,Petrol,Manual,998.0,67.1,5.0,3,3,2010,2013,18.9
+Maruti Wagon R VXI BSIII,Petrol,Manual,998.0,67.1,5.0,5,3,2011,2013,18.9
+Maruti Wagon R VXI Minor,Petrol,Manual,1061.0,67.0,5.0,4,2,2007,2010,18.9
+Maruti Wagon R VXI Opt 1.2,Petrol,Manual,1197.0,81.8,5.0,2,2,2016,2017,20.52
+Maruti Wagon R VXI Optional,Petrol,Manual,998.0,67.04,5.0,14,4,2015,2018,20.51
+Maruti Zen D,Diesel,Manual,1527.0,58.0,5.0,3,3,2002,2006,20.8
+Maruti Zen Estilo 1.1 LX BSIII,Petrol,Manual,1061.0,64.0,5.0,3,2,2007,2009,18.2
+Maruti Zen Estilo 1.1 LXI BSIII,Petrol,Manual,1061.0,64.0,5.0,3,2,2007,2008,18.2
+Maruti Zen Estilo 1.1 VXI BSIII,Petrol,Manual,1061.0,64.0,5.0,2,2,2007,2008,18.2
+Maruti Zen Estilo LX BSIV,Petrol,Manual,998.0,67.1,5.0,2,2,2010,2011,19.0
+Maruti Zen Estilo LXI BS IV,Petrol,Manual,998.0,67.1,5.0,6,4,2009,2013,19.0
+Maruti Zen Estilo LXI BSIII,Petrol,Manual,998.0,67.1,5.0,5,3,2007,2010,18.2
+Maruti Zen Estilo VXI BSIV,Petrol,Manual,998.0,67.1,5.0,5,4,2010,2014,19.0
+Maruti Zen LX,Petrol,Manual,993.0,60.0,5.0,5,5,1999,2005,17.3
+Maruti Zen LXI,Petrol,Manual,993.0,60.0,5.0,11,8,1997,2006,17.3
+Maruti Zen LXi - BS III,Petrol,Manual,993.0,60.0,5.0,2,2,2004,2005,17.3
+Maruti Zen VXI,Petrol,Manual,993.0,60.0,5.0,2,2,1998,2003,17.3
+Mercedes-Benz B Class B200 CDI Sport,Diesel,Automatic,2143.0,134.1,5.0,2,2,2015,2016,19.7
+Mercedes-Benz E-Class E 220 CDI Avantgarde,Diesel,Automatic,2148.0,170.0,5.0,2,2,2011,2013,10.0
+Mercedes-Benz E-Class E 250 Elegance,Petrol,Automatic,2497.0,204.0,5.0,2,2,2010,2011,10.93
+Mercedes-Benz M-Class ML 350 CDI,Diesel,Automatic,2987.0,254.8,5.0,2,2,2013,2014,11.74
+Mercedes-Benz New C-Class 220 CDI AT,Diesel,Automatic,2143.0,170.0,5.0,3,2,2012,2013,14.839999999999998
+Mitsubishi Lancer 2.0 GLd,Diesel,Manual,1998.0,68.0,5.0,2,2,1999,2008,14.8
+Mitsubishi Lancer 2.0 LXd,Diesel,Manual,1998.0,68.0,5.0,2,2,1999,2000,14.8
+Mitsubishi Pajero Sport 4X4,Diesel,Manual,2477.0,175.56,7.0,3,2,2013,2015,13.5
+Nissan Micra Active XL Petrol,Petrol,Manual,1198.0,67.04,5.0,3,3,2014,2017,19.49
+Nissan Micra XV CVT,Petrol,Automatic,1198.0,76.0,5.0,5,4,2013,2017,19.34
+Nissan Sunny Diesel XL,Diesel,Manual,1461.0,84.8,5.0,4,3,2012,2014,21.64
+Nissan Sunny Diesel XV,Diesel,Manual,1461.0,84.8,5.0,5,3,2012,2014,21.854000000000003
+Nissan Sunny XL,Petrol,Manual,1498.0,97.7,5.0,4,3,2011,2014,16.95
+Nissan Sunny XV,Petrol,Manual,1498.0,97.7,5.0,4,3,2011,2013,16.95
+Nissan Sunny XV D,Diesel,Manual,1461.0,84.8,5.0,2,2,2015,2017,22.71
+Nissan Terrano XE 85 PS,Diesel,Manual,1461.0,83.8,5.0,2,2,2014,2016,20.45
+Nissan Terrano XL 110 PS,Diesel,Manual,1461.0,108.5,5.0,3,3,2014,2016,19.01
+Nissan Terrano XL 85 PS,Diesel,Manual,1461.0,83.8,5.0,6,2,2014,2015,20.45
+Nissan Terrano XL D Option,Diesel,Manual,1461.0,83.14,5.0,3,2,2016,2018,19.87
+Nissan Terrano XL Plus 85 PS,Diesel,Manual,1461.0,83.8,5.0,3,3,2013,2015,20.45
+Renault Captur 1.5 Diesel RXT,Diesel,Manual,1461.0,108.45,5.0,2,2,2017,2018,20.37
+Renault Duster 110PS Diesel RxL,Diesel,Manual,1461.0,108.45,5.0,12,5,2012,2016,19.062500000000004
+Renault Duster 110PS Diesel RxZ,Diesel,Manual,1461.0,108.45,5.0,18,6,2012,2018,19.141111111111112
+Renault Duster 85PS Diesel RxE,Diesel,Manual,1461.0,83.8,5.0,6,4,2014,2017,20.16
+Renault Duster 85PS Diesel RxL,Diesel,Manual,1461.0,83.8,5.0,6,4,2014,2017,20.16
+Renault Duster 85PS Diesel RxL Optional,Diesel,Manual,1461.0,83.8,5.0,8,2,2012,2013,20.46
+Renault Duster 85PS Diesel RxL Plus,Diesel,Manual,1461.0,83.8,5.0,2,2,2013,2015,20.45
+Renault KWID 1.0,Petrol,Manual,999.0,67.0,5.0,3,2,2016,2018,23.01
+Renault KWID 1.0 RXT Optional,Petrol,Manual,999.0,67.0,5.0,18,4,2016,2019,23.01
+Renault KWID Climber 1.0 MT,Petrol,Manual,999.0,67.0,5.0,4,2,2017,2018,23.01
+Renault KWID RXL,Petrol,Manual,799.0,53.3,5.0,14,5,2015,2019,25.169999999999998
+Renault KWID RXT,Petrol,Manual,799.0,53.3,5.0,29,4,2015,2018,25.17
+Renault KWID RXT Optional,Petrol,Manual,799.0,53.3,5.0,14,3,2016,2019,25.169999999999998
+Renault Lodgy 85PS RxE 7 Seater,Diesel,Manual,1461.0,83.8,7.0,4,3,2015,2018,21.04
+Renault Pulse RxL,Diesel,Manual,1461.0,63.12,5.0,3,2,2012,2013,23.08
+Skoda Fabia 1.2 TDI Active Plus,Diesel,Manual,1199.0,75.0,5.0,2,2,2012,2013,20.86
+Skoda Octavia Ambiente 1.9 TDI MT,Diesel,Manual,1896.0,66.0,5.0,3,2,2003,2007,18.7
+Skoda Octavia Ambition 2.0 TDI MT,Diesel,Manual,1968.0,141.0,5.0,2,2,2014,2015,20.6
+Skoda Octavia Classic 1.9 TDI MT,Diesel,Manual,1896.0,66.0,5.0,2,2,2006,2007,18.7
+Skoda Rapid 1.5 TDI AT Style Plus,Diesel,Automatic,1498.0,103.52,5.0,3,2,2016,2017,21.66
+Skoda Rapid 1.5 TDI Ambition,Diesel,Manual,1498.0,103.52,5.0,3,2,2014,2015,21.14
+Skoda Rapid 1.6 MPI AT Elegance,Petrol,Automatic,1598.0,103.5,5.0,2,2,2013,2016,14.3
+Skoda Rapid 1.6 TDI Elegance,Diesel,Manual,1598.0,103.5,5.0,3,2,2011,2012,20.5
+Skoda Rapid Ultima 1.6 TDI Elegance,Diesel,Manual,1598.0,103.5,5.0,2,2,2012,2013,20.5
+Tata Aria Pride,Diesel,Manual,2179.0,138.1,7.0,2,2,2011,2013,13.7
+Tata Bolt Quadrajet XE,Diesel,Manual,1248.0,74.0,5.0,4,3,2016,2019,22.95
+Tata Bolt Revotron XE,Petrol,Manual,1193.0,88.7,5.0,2,2,2015,2017,17.57
+Tata Hexa XE,Diesel,Manual,2179.0,147.94,7.0,5,3,2017,2019,17.6
+Tata Hexa XM,Diesel,Manual,2179.0,153.86,7.0,3,2,2017,2018,17.6
+Tata Hexa XT,Diesel,Manual,2179.0,153.86,7.0,6,2,2017,2018,17.6
+Tata Indica GLS BS IV,Petrol,Manual,1193.0,65.3,5.0,5,2,2007,2009,15.3
+Tata Indica V2 2001-2011 DLS BSIII,Diesel,Manual,1396.0,52.8,5.0,4,3,2007,2009,17.88
+Tata Indica V2 DL BSIII,Diesel,Manual,1396.0,52.8,5.0,3,3,2006,2011,17.88
+Tata Indica V2 DLE BSII,Diesel,Manual,1396.0,53.5,5.0,3,2,2007,2009,17.2
+Tata Indica V2 DLE BSIII,Diesel,Manual,1396.0,52.8,5.0,4,3,2007,2011,17.88
+Tata Indica V2 DLS,Diesel,Manual,1396.0,53.5,5.0,6,4,2007,2011,17.2
+Tata Indica V2 DLS TC,Diesel,Manual,1405.0,62.0,5.0,10,5,2004,2009,16.8
+Tata Indica V2 DLX,Diesel,Manual,1396.0,53.5,5.0,2,2,2007,2008,17.2
+Tata Indica V2 DLX TC,Diesel,Manual,1405.0,68.0,5.0,2,2,2006,2008,16.8
+Tata Indica V2 GLX BSIII,Petrol,Manual,1396.0,70.0,5.0,2,2,2008,2012,15.3
+Tata Indica V2 LSi,Petrol,Manual,1193.0,64.4,5.0,2,2,2008,2012,16.84
+Tata Indica V2 eLS,Diesel,Manual,1396.0,69.0,5.0,4,4,2014,2018,25.0
+Tata Indica V2 eLX,Diesel,Manual,1396.0,69.0,5.0,3,2,2012,2014,25.0
+Tata Indica Vista Aqua 1.3 Quadrajet,Diesel,Manual,1248.0,75.0,5.0,2,2,2010,2011,18.0
+Tata Indica Vista Aqua 1.3 Quadrajet BSIV,Diesel,Manual,1248.0,75.0,5.0,3,2,2011,2012,18.4
+Tata Indica Vista Aqua 1.4 TDI,Diesel,Manual,1405.0,71.0,5.0,9,3,2009,2011,17.0
+Tata Indica Vista Aura 1.2 Safire (ABS) 90hp BS IV,Petrol,Manual,1172.0,65.0,5.0,2,2,2010,2011,16.5
+Tata Indica Vista Aura 1.3 Quadrajet (ABS) BS IV,Diesel,Manual,1248.0,75.0,5.0,2,2,2010,2011,18.4
+Tata Indica Vista Quadrajet LS,Diesel,Manual,1248.0,74.0,5.0,4,4,2012,2015,22.3
+Tata Indica Vista Quadrajet VX,Diesel,Manual,1248.0,74.0,5.0,6,2,2012,2013,22.3
+Tata Indica Vista TDI LS,Diesel,Manual,1405.0,70.0,5.0,13,5,2011,2015,19.284615384615385
+Tata Indica Vista TDI LX,Diesel,Manual,1405.0,70.0,5.0,12,4,2011,2014,19.275000000000002
+Tata Indica Vista Terra 1.4 TDI,Diesel,Manual,1405.0,71.0,5.0,6,3,2009,2011,17.0
+Tata Indigo CR4,Diesel,Manual,1396.0,70.0,5.0,11,3,2011,2013,23.569999999999997
+Tata Indigo CS LE (TDI) BS-III,Diesel,Manual,1396.0,69.0,5.0,3,2,2008,2013,19.09
+Tata Indigo CS LS (TDI) BS III,Diesel,Manual,1396.0,69.0,5.0,9,4,2009,2013,19.09
+Tata Indigo CS LS (TDI) BS-III,Diesel,Manual,1405.0,69.01,5.0,10,4,2013,2016,19.09
+Tata Indigo CS LX (TDI) BS III,Diesel,Manual,1396.0,69.0,5.0,10,5,2008,2013,19.09
+Tata Indigo CS LX (TDI) BS-III,Diesel,Manual,1405.0,69.01,5.0,6,5,2013,2017,19.09
+Tata Indigo CS eGLS BS IV,Petrol,Manual,1193.0,64.1,5.0,2,2,2013,2017,15.64
+Tata Indigo CS eLX BS IV,Diesel,Manual,1396.0,69.0,5.0,6,3,2010,2012,23.03
+Tata Indigo CS eLX BS IV,Diesel,Manual,1396.0,69.01,5.0,4,2,2014,2017,25.0
+Tata Indigo GLX,Petrol,Manual,1396.0,85.0,5.0,2,2,2005,2011,12.8
+Tata Indigo LS,Diesel,Manual,1405.0,70.0,5.0,9,8,2004,2012,16.700000000000003
+Tata Indigo LX,Diesel,Manual,1405.0,70.0,5.0,11,7,2004,2012,16.754545454545454
+Tata Indigo TDI,Diesel,Manual,1405.0,70.0,5.0,3,3,2008,2012,19.61
+Tata Indigo eCS LX BSIV,Diesel,Manual,1396.0,69.0,5.0,5,3,2011,2013,23.03
+Tata Indigo eCS VX BSIV,Diesel,Manual,1396.0,69.0,5.0,4,2,2012,2013,25.0
+Tata Manza Aqua Quadrajet BS IV,Diesel,Manual,1248.0,88.8,5.0,4,2,2010,2012,21.12
+Tata Manza Aqua Safire,Petrol,Manual,1368.0,90.0,5.0,3,3,2009,2011,15.0
+Tata Manza Aura (ABS) Quadrajet,Diesel,Manual,1248.0,90.0,5.0,5,3,2009,2011,18.8
+Tata Manza Aura (ABS) Quadrajet BS IV,Diesel,Manual,1248.0,88.8,5.0,8,3,2010,2012,21.12
+Tata Manza Aura Quadrajet,Diesel,Manual,1248.0,90.0,5.0,6,3,2009,2011,18.8
+Tata Nano Cx,Petrol,Manual,624.0,35.0,4.0,4,2,2009,2011,26.0
+Tata Nano Lx BSIV,Petrol,Manual,624.0,37.48,4.0,3,2,2010,2012,25.399999999999995
+Tata Nano Twist XT,Petrol,Manual,624.0,37.5,4.0,2,2,2014,2015,25.4
+Tata Nano XE,Petrol,Manual,624.0,37.48,4.0,2,2,2015,2017,23.9
+Tata Nano XTA,Petrol,Automatic,624.0,37.48,4.0,3,3,2015,2018,21.899999999999995
+Tata New Safari 3L Dicor LX 4x2,Diesel,Manual,2956.0,138.1,7.0,3,2,2007,2012,13.93
+Tata New Safari DICOR 2.2 EX 4x2,Diesel,Manual,2179.0,138.1,7.0,14,5,2008,2015,11.570000000000002
+Tata New Safari DICOR 2.2 LX 4x2,Diesel,Manual,2179.0,138.1,7.0,3,3,2007,2012,11.57
+Tata New Safari DICOR 2.2 VX 4x2,Diesel,Manual,2179.0,138.0,7.0,4,4,2009,2012,13.93
+Tata New Safari DICOR 2.2 VX 4x2 BS IV,Diesel,Manual,2179.0,138.1,7.0,3,2,2011,2012,13.93
+Tata Nexon 1.2 Revotron XM,Petrol,Manual,1198.0,108.5,5.0,8,2,2018,2020,17.0
+Tata Nexon 1.2 Revotron XZ Plus,Petrol,Manual,1198.0,108.5,5.0,5,2,2018,2020,17.0
+Tata Nexon 1.5 Revotorq XZ Plus,Diesel,Manual,1497.0,108.5,5.0,6,2,2017,2018,21.5
+Tata Safari DICOR 2.2 EX 4x2,Diesel,Manual,2179.0,138.03,7.0,10,5,2010,2017,13.930000000000001
+Tata Safari DICOR 2.2 LX 4x2,Diesel,Manual,2179.0,138.03,7.0,5,3,2011,2014,13.930000000000001
+Tata Safari Storme EX,Diesel,Manual,2179.0,138.1,7.0,2,2,2013,2014,14.0
+Tata Safari Storme EX,Diesel,Manual,2179.0,147.94,7.0,6,3,2015,2017,14.1
+Tata Safari Storme LX,Diesel,Manual,2179.0,138.1,7.0,3,2,2013,2014,14.0
+Tata Safari Storme LX,Diesel,Manual,2179.0,147.94,5.0,3,2,2016,2018,14.1
+Tata Safari Storme VX,Diesel,Manual,2179.0,138.1,7.0,2,2,2014,2015,14.0
+Tata Sumo EX 10/7 Str BSIII,Diesel,Manual,1948.0,68.0,10.0,2,2,2008,2012,12.2
+Tata Sumo Gold EX,Diesel,Manual,2956.0,83.83,7.0,4,3,2014,2018,15.3
+Tata Sumo Gold EX BSIII,Diesel,Manual,2956.0,69.01,7.0,2,2,2015,2017,14.07
+Tata Tiago 1.05 Revotorq XE,Diesel,Manual,1047.0,69.0,5.0,2,2,2017,2018,27.28
+Tata Tiago 1.05 Revotorq XT,Diesel,Manual,1047.0,69.0,5.0,2,2,2016,2017,27.28
+Tata Tiago 1.05 Revotorq XZ,Diesel,Manual,1047.0,69.0,5.0,3,2,2016,2018,27.28
+Tata Tiago 1.05 Revotorq XZ WO Alloy,Diesel,Manual,1047.0,69.0,5.0,2,2,2016,2017,27.28
+Tata Tiago 1.2 Revotron XE,Petrol,Manual,1199.0,84.0,5.0,5,3,2016,2019,23.84
+Tata Tiago 1.2 Revotron XM,Petrol,Manual,1199.0,84.0,5.0,4,3,2016,2018,23.84
+Tata Tiago 1.2 Revotron XT,Petrol,Manual,1199.0,84.0,5.0,10,4,2016,2019,23.84
+Tata Tiago 1.2 Revotron XZ,Petrol,Manual,1199.0,84.0,5.0,19,4,2016,2019,23.84
+Tata Tiago 1.2 Revotron XZ WO Alloy,Petrol,Manual,1199.0,84.0,5.0,2,2,2017,2018,23.84
+Tata Tiago NRG Petrol,Petrol,Manual,1199.0,83.81,5.0,2,2,2018,2019,24.0
+Tata Tiago XT,Petrol,Manual,1199.0,84.48,5.0,3,3,2017,2019,23.84
+Tata Tigor 1.2 Revotron XT,Petrol,Manual,1199.0,84.0,5.0,5,3,2017,2019,20.3
+Tata Tigor 1.2 Revotron XZ,Petrol,Manual,1199.0,84.0,5.0,5,3,2017,2019,20.3
+Tata Tigor 1.2 Revotron XZ Option,Petrol,Manual,1199.0,84.0,5.0,4,2,2017,2018,20.3
+Tata Tigor 1.2 Revotron XZA,Petrol,Automatic,1199.0,84.0,5.0,2,2,2017,2018,20.3
+Tata Zest Quadrajet 1.3 75PS XE,Diesel,Manual,1248.0,74.0,5.0,5,3,2015,2019,22.95
+Tata Zest Quadrajet 1.3 75PS XM,Diesel,Manual,1248.0,74.0,5.0,5,3,2016,2018,22.95
+Tata Zest Quadrajet 1.3 XM,Diesel,Manual,1248.0,88.7,5.0,5,2,2015,2016,23.0
+Tata Zest Quadrajet 1.3 XMS,Diesel,Manual,1248.0,88.7,5.0,2,2,2014,2015,23.0
+Tata Zest Quadrajet 1.3 XT,Diesel,Manual,1248.0,88.7,5.0,4,2,2017,2018,20.65
+Tata Zest Revotron 1.2 XT,Petrol,Manual,1193.0,88.7,5.0,10,6,2014,2020,17.57
+Tata Zest Revotron 1.2T XM,Petrol,Manual,1193.0,88.7,5.0,4,2,2015,2016,17.57
+Tata Zest Revotron 1.2T XMS,Petrol,Manual,1193.0,88.7,5.0,5,4,2015,2019,17.57
+Toyota Corolla AE,Petrol,Manual,1794.0,125.0,5.0,4,3,2003,2006,13.4
+Toyota Corolla Altis 1.8 J,Petrol,Manual,1798.0,138.0,5.0,2,2,2009,2010,14.53
+Toyota Corolla Altis 1.8 VL AT,Petrol,Automatic,1794.0,138.1,5.0,4,3,2009,2017,14.53
+Toyota Corolla Altis Diesel D4DG,Diesel,Manual,1364.0,87.2,5.0,6,3,2010,2012,21.429999999999996
+Toyota Corolla H2,Petrol,Manual,1794.0,125.0,5.0,2,2,2006,2008,13.4
+Toyota Etios Cross 1.2L G,Petrol,Manual,1197.0,78.8,5.0,2,2,2015,2016,18.16
+Toyota Etios G,Petrol,Manual,1496.0,88.73,5.0,4,4,2011,2016,16.985
+Toyota Etios GD,Diesel,Manual,1364.0,67.04,5.0,4,2,2013,2014,23.59
+Toyota Etios GD,Diesel,Manual,1364.0,67.05,5.0,6,2,2015,2016,23.59
+Toyota Etios Liva 1.4 GD,Diesel,Manual,1364.0,67.04,5.0,3,3,2012,2014,23.59
+Toyota Etios Liva GD,Diesel,Manual,1364.0,67.04,5.0,3,2,2014,2015,23.59
+Toyota Etios Liva GD,Diesel,Manual,1364.0,67.06,5.0,5,2,2013,2014,23.59
+Toyota Etios VX,Petrol,Manual,1496.0,88.7,5.0,3,2,2011,2012,17.6
+Toyota Fortuner 2.8 4WD AT BSIV,Diesel,Automatic,2755.0,174.5,7.0,5,4,2016,2020,15.039999999999997
+Toyota Fortuner 3.0 Diesel,Diesel,Manual,2982.0,171.0,7.0,10,3,2010,2012,11.5
+Toyota Fortuner 4x4 AT,Diesel,Automatic,2982.0,168.5,7.0,2,2,2016,2017,12.55
+Toyota Fortuner 4x4 MT,Diesel,Manual,2982.0,168.5,7.0,5,2,2014,2015,12.55
+Toyota Innova 2.5 E Diesel MS 7-seater,Diesel,Manual,2494.0,102.0,7.0,2,2,2007,2010,12.8
+Toyota Innova 2.5 E Diesel MS 8-seater,Diesel,Manual,2494.0,102.0,8.0,2,2,2007,2008,12.8
+Toyota Innova 2.5 E Diesel PS 7-Seater,Diesel,Manual,2494.0,102.0,7.0,2,2,2007,2010,12.8
+Toyota Innova 2.5 G (Diesel) 7 Seater,Diesel,Manual,2494.0,100.0,7.0,3,2,2012,2013,12.99
+Toyota Innova 2.5 G (Diesel) 7 Seater,Diesel,Manual,2494.0,100.6,7.0,9,4,2013,2016,12.99
+Toyota Innova 2.5 G (Diesel) 7 Seater BS IV,Diesel,Manual,2494.0,100.0,7.0,2,2,2012,2013,12.99
+Toyota Innova 2.5 G (Diesel) 7 Seater BS IV,Diesel,Manual,2494.0,102.0,8.0,7,5,2006,2011,12.8
+Toyota Innova 2.5 G (Diesel) 8 Seater,Diesel,Manual,2494.0,100.0,8.0,3,2,2012,2013,12.99
+Toyota Innova 2.5 G (Diesel) 8 Seater,Diesel,Manual,2494.0,100.6,8.0,12,4,2013,2016,12.99
+Toyota Innova 2.5 G (Diesel) 8 Seater BS IV,Diesel,Manual,2494.0,102.0,8.0,11,6,2005,2011,12.8
+Toyota Innova 2.5 G2,Diesel,Manual,2494.0,102.0,8.0,2,2,2005,2006,12.8
+Toyota Innova 2.5 G4 Diesel 7-seater,Diesel,Manual,2494.0,102.0,7.0,3,3,2006,2011,12.800000000000002
+Toyota Innova 2.5 G4 Diesel 8-seater,Diesel,Manual,2494.0,102.0,8.0,4,3,2009,2011,12.8
+Toyota Innova 2.5 GX (Diesel) 7 Seater,Diesel,Manual,2494.0,100.6,7.0,4,4,2013,2016,12.99
+Toyota Innova 2.5 GX (Diesel) 8 Seater,Diesel,Manual,2494.0,100.6,8.0,5,3,2013,2016,12.99
+Toyota Innova 2.5 GX 7 STR,Diesel,Manual,2494.0,102.0,7.0,4,4,2009,2012,12.8
+Toyota Innova 2.5 GX 8 STR,Diesel,Manual,2494.0,102.0,8.0,3,2,2010,2012,12.800000000000002
+Toyota Innova 2.5 GX 8 STR BSIV,Diesel,Manual,2494.0,102.0,8.0,3,2,2011,2012,12.800000000000002
+Toyota Innova 2.5 V Diesel 7-seater,Diesel,Manual,2494.0,102.0,7.0,12,5,2007,2013,12.800000000000002
+Toyota Innova 2.5 V Diesel 8-seater,Diesel,Manual,2494.0,102.0,8.0,7,4,2006,2012,12.8
+Toyota Innova 2.5 VX (Diesel) 7 Seater,Diesel,Manual,2494.0,100.6,7.0,11,3,2013,2015,12.990000000000002
+Toyota Innova 2.5 VX (Diesel) 8 Seater,Diesel,Manual,2494.0,100.6,8.0,7,4,2013,2016,12.99
+Toyota Innova 2.5 VX 7 STR,Diesel,Manual,2494.0,102.0,7.0,4,3,2010,2012,12.8
+Toyota Innova 2.5 Z Diesel 7 Seater BS IV,Diesel,Manual,2494.0,100.6,7.0,2,2,2014,2015,12.99
+Toyota Innova Crysta 2.4 GX MT 8S BSIV,Diesel,Manual,2393.0,147.8,8.0,2,2,2016,2018,13.68
+Toyota Innova Crysta 2.4 GX MT BSIV,Diesel,Manual,2393.0,147.8,7.0,3,2,2016,2017,13.68
+Toyota Innova Crysta 2.4 VX MT,Diesel,Manual,2393.0,147.51,7.0,2,2,2016,2017,13.68
+Toyota Innova Crysta 2.4 VX MT 8S BSIV,Diesel,Manual,2393.0,147.8,8.0,4,3,2016,2018,13.68
+Toyota Innova Crysta 2.4 VX MT BSIV,Diesel,Manual,2393.0,147.8,7.0,6,2,2016,2018,13.68
+Toyota Innova Crysta 2.4 ZX MT BSIV,Diesel,Manual,2393.0,147.8,7.0,4,2,2016,2017,13.68
+Toyota Innova Crysta 2.8 GX AT 8S BSIV,Diesel,Automatic,2755.0,171.5,8.0,2,2,2018,2019,11.36
+Toyota Innova Crysta 2.8 GX AT BSIV,Diesel,Automatic,2755.0,171.5,7.0,5,3,2016,2018,11.36
+Toyota Innova Crysta 2.8 ZX AT BSIV,Diesel,Automatic,2755.0,171.5,7.0,7,2,2016,2017,11.36
+Toyota Platinum Etios 1.4 GXD,Diesel,Manual,1364.0,67.05,5.0,4,2,2017,2018,23.59
+Volkswagen Ameo 1.2 MPI Comfortline,Petrol,Manual,1198.0,73.75,5.0,3,2,2016,2017,17.0
+Volkswagen Ameo 1.5 TDI Comfortline,Diesel,Manual,1498.0,108.62,5.0,8,3,2017,2020,21.66
+Volkswagen Ameo 1.5 TDI Highline 16 Alloy,Diesel,Manual,1498.0,108.495,5.0,3,2,2016,2017,22.0
+Volkswagen CrossPolo 1.5 TDI,Diesel,Manual,1498.0,88.5,5.0,2,2,2013,2014,20.14
+Volkswagen Jetta 2.0 TDI Comfortline,Diesel,Manual,1896.0,105.0,5.0,2,2,2010,2011,15.0
+Volkswagen Jetta 2.0L TDI Highline,Diesel,Manual,1968.0,138.1,5.0,2,2,2011,2013,19.33
+Volkswagen Jetta 2.0L TDI Highline AT,Diesel,Automatic,1968.0,138.03,5.0,2,2,2013,2016,16.96
+Volkswagen Polo 1.2 MPI Comfortline,Petrol,Manual,1199.0,74.0,5.0,5,2,2016,2019,16.2
+Volkswagen Polo 1.5 TDI Comfortline,Diesel,Manual,1498.0,88.0,5.0,2,2,2016,2019,20.14
+Volkswagen Polo 1.5 TDI Comfortline,Diesel,Manual,1498.0,88.8,5.0,4,2,2014,2015,20.14
+Volkswagen Polo 1.5 TDI Highline,Diesel,Manual,1498.0,88.8,5.0,6,3,2014,2016,20.14
+Volkswagen Polo 2015-2019 1.0 MPI Comfortline,Petrol,Manual,999.0,75.0,5.0,2,2,2018,2019,18.78
+Volkswagen Polo 2015-2019 1.0 MPI Trendline,Petrol,Manual,999.0,75.0,5.0,2,2,2018,2019,18.78
+Volkswagen Polo Diesel Comfortline 1.2L,Diesel,Manual,1199.0,73.9,5.0,5,3,2011,2013,22.07
+Volkswagen Polo Diesel Highline 1.2L,Diesel,Manual,1199.0,73.9,5.0,13,4,2010,2013,22.07
+Volkswagen Polo Diesel Trendline 1.2L,Diesel,Manual,1199.0,73.9,5.0,5,4,2010,2013,22.07
+Volkswagen Polo GT TDI,Diesel,Manual,1598.0,103.6,5.0,3,2,2012,2014,18.169999999999998
+Volkswagen Polo GT TSI,Petrol,Automatic,1197.0,103.6,5.0,3,3,2013,2016,17.203333333333333
+Volkswagen Polo Petrol Comfortline 1.2L,Petrol,Manual,1198.0,73.9,5.0,4,3,2011,2013,16.47
+Volkswagen Polo Petrol Highline 1.2L,Petrol,Manual,1198.0,73.9,5.0,3,3,2011,2013,16.47
+Volkswagen Vento 1.5 TDI Comfortline,Diesel,Manual,1498.0,108.6,5.0,2,2,2015,2017,22.27
+Volkswagen Vento 1.5 TDI Highline,Diesel,Manual,1498.0,103.2,5.0,2,2,2014,2015,20.34
+Volkswagen Vento Diesel Comfortline,Diesel,Manual,1598.0,103.6,5.0,6,2,2011,2012,20.54
+Volkswagen Vento Diesel Highline,Diesel,Manual,1598.0,103.6,5.0,25,3,2011,2013,20.54
+Volkswagen Vento Diesel Trendline,Diesel,Manual,1598.0,103.6,5.0,3,2,2010,2011,20.54
+Volkswagen Vento Petrol Highline,Petrol,Manual,1598.0,103.6,5.0,3,2,2011,2012,15.04
+Volvo S60 D4 SUMMUM,Diesel,Automatic,1984.0,181.0,5.0,2,2,2014,2016,9.0

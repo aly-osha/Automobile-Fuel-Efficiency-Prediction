@@ -1,0 +1,19 @@
+GLOBAL DATASET BUILD SUMMARY
+============================================================
+
+Master records: 32158
+Model-ready records: 32027
+Additional duplicate occurrences: 131
+
+REGIONAL SUMMARY
+        records  minimum_year  maximum_year  mean_engine_size  mean_mpg  median_mpg  minimum_mpg  maximum_mpg
+region                                                                                                       
+Canada    27625          1995          2026              3.29     21.05       20.45         8.55         58.8
+India      3661          1994          2020              1.50     44.36       44.17        21.17         66.8
+USA         872          2024          2024              3.20     21.95       21.00         9.00         39.0
+
+DUPLICATE REPORT
+C:\Users\ASUS\Projects\ML_projects\Automobile_Fuel_Efficiency\outputs/global/dataset_audit/final_build\duplicate_report.csv
+
+REGIONAL REPORT
+C:\Users\ASUS\Projects\ML_projects\Automobile_Fuel_Efficiency\outputs/global/dataset_audit/final_build\regional_summary.csv

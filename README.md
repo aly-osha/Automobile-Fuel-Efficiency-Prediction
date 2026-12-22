@@ -1,186 +1,55 @@
 # Automobile Fuel Efficiency Prediction
 
-A Machine Learning project that predicts automobile fuel efficiency (Miles Per Gallon) using vehicle specifications and Multiple Linear Regression.
+Predict combined vehicle fuel efficiency in US miles per gallon (MPG) for vehicles from India, Canada, and the USA. The repository includes the processed datasets, model training scripts, a saved model, and a Streamlit application.
 
-## Project Overview
+## Run the application
 
-Fuel efficiency is an important factor when evaluating an automobile. This project uses historical automobile data to build a regression model that predicts a vehicle's fuel efficiency based on its technical characteristics.
-
-The project implements **Multiple Linear Regression**, a supervised machine learning algorithm.
-
-## Objectives
-
-- Explore and understand the automobile dataset.
-- Clean and preprocess the data.
-- Handle missing values.
-- Train a Multiple Linear Regression model.
-- Evaluate prediction performance using regression metrics.
-- Visualize actual and predicted fuel efficiency.
-- Save the trained model for future predictions.
-
-## Machine Learning Details
-
-| Item | Description |
-|---|---|
-| Project | Automobile Fuel Efficiency Prediction |
-| Category | Regression |
-| Learning type | Supervised Learning |
-| Algorithm | Multiple Linear Regression |
-| Dataset | UCI Auto MPG |
-| Target variable | MPG |
-| Evaluation | MAE, MSE, RMSE, R² |
-
-## Dataset
-
-**Source:** [UCI Machine Learning Repository - Auto MPG](https://archive.ics.uci.edu/dataset/9/auto+mpg)
-
-The dataset contains 398 automobile records, covering model years 1970 to 1982.
-
-### Features
-
-| Feature | Description |
-|---|---|
-| cylinders | Number of engine cylinders |
-| displacement | Engine displacement |
-| horsepower | Engine horsepower |
-| weight | Vehicle weight |
-| acceleration | Vehicle acceleration |
-| model_year | Vehicle model year |
-| origin | Country/region of vehicle origin |
-| car_name | Automobile name |
-
-**Target:** `mpg` (Miles Per Gallon)
-
-The `car_name` field is excluded from model training. The `origin` field is one-hot encoded.
-
-The original dataset contains six missing values in the horsepower column.
-
-## Technologies Used
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Joblib
-
-## Project Structure
-
-```text
-Automobile_Fuel_Efficiency/
-│
-├── dataset/
-│   ├── auto-mpg.data
-│   └── auto-mpg.names
-│
-├── models/
-│
-├── outputs/
-│   └── visualizations/
-│
-├── src/
-│   ├── data_exploration.py
-│   ├── preprocessing.py
-│   ├── model_training.py
-│   └── model_visualization.py
-│
-├── .gitignore
-├── README.md
-└── requirements.txt
-```
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd Automobile_Fuel_Efficiency
-```
-
-### 2. Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-### 3. Activate the virtual environment
-
-Windows PowerShell:
+Use Python 3.10 or newer. From the project root in PowerShell:
 
 ```powershell
+python -m venv .venv
 .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+streamlit run app/streamlit_app.py
 ```
 
-### 4. Install dependencies
+Open the local URL printed by Streamlit. The processed datasets and compressed model bundle are included, so you can launch without retraining.
 
-```bash
-pip install -r requirements.txt
+## Retrain the model
+
+To rerun the baseline evaluation and rebuild the final model:
+
+```powershell
+python src/unified/train_random_forest.py
+python src/unified/build_final_model.py
+streamlit run app/streamlit_app.py
 ```
 
-## Running the Project
+To rebuild the datasets first, run:
 
-Run the scripts from the project root directory.
-
-### Step 1: Data Exploration
-
-```bash
-python src/data_exploration.py
+```powershell
+python src/unified/harmonize_categories.py
+python src/unified/build_global_dataset.py
+python src/unified/build_enhanced_global_dataset.py
 ```
 
-### Step 2: Data Preprocessing
+The app predicts MPG from model year, engine size, make, model, transmission, fuel type, and region. It also shows equivalent km/L and L/100 km values. Navigation includes model evaluation and dataset insights.
 
-```bash
-python src/preprocessing.py
+## Data and model
+
+The baseline model-ready data contains 32,027 records: Canada (27,613), India (3,651), and USA (763). India claimed km/L is converted using 1 km/L = 2.35215 US MPG. Canada combined L/100 km is converted using MPG = 235.215 / (L/100 km). USA combined MPG is retained.
+
+The selected estimator is a Random Forest pipeline with imputation and one-hot encoding. Its grouped holdout metrics are MAE 0.6615 MPG, RMSE 1.2847 MPG, and R² 0.9817. These pooled metrics require care: the regional sources use different fuel-economy measurement methods and coverage varies substantially by region.
+
+## Project layout
+
+```text
+app/                       Streamlit application
+dataset/                   Regional raw and processed source data
+models/final/              Saved final model and metadata
+outputs/global/            Evaluation results used by the app
+src/unified/               Data preparation, training, and analysis scripts
+archive/                   Historical scripts and experiment artifacts
 ```
 
-### Step 3: Model Training
-
-```bash
-python src/model_training.py
-```
-
-### Step 4: Model Visualization
-
-```bash
-python src/model_visualization.py
-```
-
-The visualization script will be added in a later development stage.
-
-## Model Evaluation
-
-The initial model was trained using 318 records and evaluated using 80 testing records.
-
-| Evaluation Metric | Result |
-|---|---:|
-| Mean Absolute Error (MAE) | 2.2882 |
-| Mean Squared Error (MSE) | 8.3387 |
-| Root Mean Squared Error (RMSE) | 2.8877 |
-| R² Score | 0.8449 |
-
-The model achieved an R² score of 0.8449 on the test dataset, explaining approximately 84.49% of the variation in the observed MPG values.
-
-These are initial results and may change if the preprocessing or modelling approach is improved.
-
-## Development Progress
-
-- [x] Project setup and dataset collection
-- [x] Data exploration
-- [x] Data preprocessing
-- [x] Linear Regression model training
-- [x] Initial model evaluation
-- [ ] Model visualization
-- [ ] Prediction testing
-- [ ] Final documentation
-
-## Author
-
-Developed as a Machine Learning academic project.
-
-## License and Dataset Attribution
-
-The automobile dataset is provided by the UCI Machine Learning Repository. Refer to the original dataset page for its documentation and usage terms.
-
-Dataset: https://archive.ics.uci.edu/dataset/9/auto+mpg
+Install dependencies with `python -m pip install -r requirements.txt`. Core packages are pandas, NumPy, scikit-learn, joblib, Matplotlib, Seaborn, and Streamlit.

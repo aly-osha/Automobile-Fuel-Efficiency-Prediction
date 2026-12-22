@@ -1,0 +1,10 @@
+Metric,Value
+Total_Records,6616
+Total_Columns,9
+Missing_Values,0
+Exact_Duplicate_Rows,2947
+Hybrid_Labelled_Records,223
+Repeated_Configurations,1284
+Configurations_With_Different_Mileage,16
+Potential_Mileage_Outliers,1
+Configurations_Across_Years,868
